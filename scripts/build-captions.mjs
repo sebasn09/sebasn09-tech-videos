@@ -4,6 +4,11 @@
  *   - data/whisper-raw.json  relative timing of the words inside each segment
  *   - the audio file         real pauses, used to anchor each segment
  *
+ * When a word was transcribed in pieces, write them after it: "end-to-end" is
+ * split at its hyphens, and "APIs<A/P/IS>" is shown as "APIs". Each "/" is a
+ * pause of the voice inside the word, so the line spans one more segment.
+ * "Por_qué" keeps two words together when they were transcribed as one.
+ *
  * Usage: node scripts/build-captions.mjs <episode-dir> <audio-file>
  * Requires ffmpeg in the PATH.
  */
@@ -59,9 +64,15 @@ for (const [start, end] of silences) {
 if (whisper.at(-1).endMs > cursor) {
   segments.push([cursor, whisper.at(-1).endMs]);
 }
-if (segments.length !== lines.length) {
+const PIECES = /^(.*)<(.+)>$/;
+const innerPauses = (line) =>
+  line
+    .split(/\s+/)
+    .reduce((n, w) => n + (w.match(PIECES)?.[2].split("/").length ?? 1) - 1, 0);
+const expected = lines.reduce((n, line) => n + 1 + innerPauses(line), 0);
+if (segments.length !== expected) {
   throw new Error(
-    `The audio has ${segments.length} spoken segments but script.txt has ${lines.length} lines.`,
+    `The audio has ${segments.length} spoken segments but script.txt describes ${expected}.`,
   );
 }
 
@@ -72,24 +83,39 @@ const normalize = (s) =>
     .replace(/[^a-z0-9]/g, "");
 
 let index = 0;
-const captions = lines.flatMap((line, lineIndex) => {
-  const [segStart, segEnd] = segments[lineIndex];
-  const words = line.split(/\s+/).map((text) => {
-    // "Blue-Green" is one word in the script but two in the transcript.
-    const parts = text.split("-").map((part) => {
+let segmentIndex = 0;
+const captions = lines.flatMap((source) => {
+  // Transcribed pieces of the line, grouped by the segment they belong to.
+  const groups = [[]];
+  const words = source.split(/\s+/).map((raw) => {
+    const [, text, spoken] = raw.match(PIECES) ?? [null, raw, null];
+    const pieces = (spoken?.split("/") ?? text.split("-")).map((part, i) => {
       const heard = whisper[index++];
       if (!heard || normalize(heard.text) !== normalize(part)) {
         console.warn(`Corrected "${heard?.text.trim()}" -> "${part}"`);
       }
-      return heard;
+      if (spoken && i > 0) {
+        groups.push([]);
+      }
+      const piece = { startMs: heard.startMs, endMs: heard.endMs };
+      groups.at(-1).push(piece);
+      return piece;
     });
-    return { text, startMs: parts[0].startMs, endMs: parts.at(-1).endMs };
+    return { text: text.replaceAll("_", " "), pieces };
   });
 
-  const from = words[0].startMs;
-  const scale = (segEnd - segStart) / (words.at(-1).endMs - from);
-  const remap = (ms) => Math.round(segStart + (ms - from) * scale);
+  // Fits the pieces of each group into the real limits of its segment.
+  for (const group of groups) {
+    const [segStart, segEnd] = segments[segmentIndex++];
+    const from = group[0].startMs;
+    const scale = (segEnd - segStart) / (group.at(-1).endMs - from);
+    for (const piece of group) {
+      piece.startMs = Math.round(segStart + (piece.startMs - from) * scale);
+      piece.endMs = Math.round(segStart + (piece.endMs - from) * scale);
+    }
+  }
 
+  const line = words.map((word) => word.text).join(" ");
   const pages = Math.ceil(line.length / MAX_CHARS_PER_PAGE);
   const target = line.length / pages;
   let length = 0;
@@ -107,8 +133,8 @@ const captions = lines.flatMap((line, lineIndex) => {
     if (breakAfter) {
       page++;
     }
-    const startMs = remap(word.startMs);
-    const endMs = remap(word.endMs);
+    const { startMs } = word.pieces[0];
+    const { endMs } = word.pieces.at(-1);
     return {
       text: ` ${word.text}`,
       startMs,

@@ -1,0 +1,821 @@
+[
+  {
+    "text": "porque",
+    "startMs": 340,
+    "endMs": 580,
+    "timestampMs": 460,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 580,
+    "endMs": 740,
+    "timestampMs": 660,
+    "confidence": null
+  },
+  {
+    "text": " deberíamos",
+    "startMs": 740,
+    "endMs": 1480,
+    "timestampMs": 1110,
+    "confidence": null
+  },
+  {
+    "text": " automatizar",
+    "startMs": 1480,
+    "endMs": 2320,
+    "timestampMs": 1900,
+    "confidence": null
+  },
+  {
+    "text": " todas",
+    "startMs": 2320,
+    "endMs": 2680,
+    "timestampMs": 2500,
+    "confidence": null
+  },
+  {
+    "text": " nuestras",
+    "startMs": 2680,
+    "endMs": 3060,
+    "timestampMs": 2870,
+    "confidence": null
+  },
+  {
+    "text": " pruebas",
+    "startMs": 3060,
+    "endMs": 3680,
+    "timestampMs": 3370,
+    "confidence": null
+  },
+  {
+    "text": " desde",
+    "startMs": 3680,
+    "endMs": 3900,
+    "timestampMs": 3790,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 3900,
+    "endMs": 4220,
+    "timestampMs": 4060,
+    "confidence": null
+  },
+  {
+    "text": " interfaz",
+    "startMs": 4220,
+    "endMs": 4520,
+    "timestampMs": 4370,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 4520,
+    "endMs": 4700,
+    "timestampMs": 4610,
+    "confidence": null
+  },
+  {
+    "text": " usuario.",
+    "startMs": 4700,
+    "endMs": 5200,
+    "timestampMs": 4950,
+    "confidence": null
+  },
+  {
+    "text": " La",
+    "startMs": 6020,
+    "endMs": 6200,
+    "timestampMs": 6110,
+    "confidence": null
+  },
+  {
+    "text": " pirámide",
+    "startMs": 6200,
+    "endMs": 6600,
+    "timestampMs": 6400,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 6600,
+    "endMs": 7000,
+    "timestampMs": 6800,
+    "confidence": null
+  },
+  {
+    "text": " testing",
+    "startMs": 7000,
+    "endMs": 7520,
+    "timestampMs": 7260,
+    "confidence": null
+  },
+  {
+    "text": " nos",
+    "startMs": 7520,
+    "endMs": 7800,
+    "timestampMs": 7660,
+    "confidence": null
+  },
+  {
+    "text": " ayuda",
+    "startMs": 7800,
+    "endMs": 8000,
+    "timestampMs": 7900,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 8000,
+    "endMs": 8260,
+    "timestampMs": 8130,
+    "confidence": null
+  },
+  {
+    "text": " distribuir",
+    "startMs": 8260,
+    "endMs": 8740,
+    "timestampMs": 8500,
+    "confidence": null
+  },
+  {
+    "text": " las",
+    "startMs": 8740,
+    "endMs": 8960,
+    "timestampMs": 8850,
+    "confidence": null
+  },
+  {
+    "text": " pruebas",
+    "startMs": 8960,
+    "endMs": 9240,
+    "timestampMs": 9100,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 9240,
+    "endMs": 9480,
+    "timestampMs": 9360,
+    "confidence": null
+  },
+  {
+    "text": " manera",
+    "startMs": 9480,
+    "endMs": 9740,
+    "timestampMs": 9610,
+    "confidence": null
+  },
+  {
+    "text": " eficiente.",
+    "startMs": 9740,
+    "endMs": 10460,
+    "timestampMs": 10100,
+    "confidence": null
+  },
+  {
+    "text": " En",
+    "startMs": 10980,
+    "endMs": 11080,
+    "timestampMs": 11030,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 11080,
+    "endMs": 11380,
+    "timestampMs": 11230,
+    "confidence": null
+  },
+  {
+    "text": " base",
+    "startMs": 11380,
+    "endMs": 11880,
+    "timestampMs": 11630,
+    "confidence": null
+  },
+  {
+    "text": " están",
+    "startMs": 11880,
+    "endMs": 12060,
+    "timestampMs": 11970,
+    "confidence": null
+  },
+  {
+    "text": " las",
+    "startMs": 12060,
+    "endMs": 12260,
+    "timestampMs": 12160,
+    "confidence": null
+  },
+  {
+    "text": " pruebas",
+    "startMs": 12260,
+    "endMs": 12580,
+    "timestampMs": 12420,
+    "confidence": null
+  },
+  {
+    "text": " unitarias.",
+    "startMs": 12580,
+    "endMs": 13260,
+    "timestampMs": 12920,
+    "confidence": null
+  },
+  {
+    "text": " Verifican",
+    "startMs": 13720,
+    "endMs": 14320,
+    "timestampMs": 14020,
+    "confidence": null
+  },
+  {
+    "text": " pequeñas",
+    "startMs": 14320,
+    "endMs": 14800,
+    "timestampMs": 14560,
+    "confidence": null
+  },
+  {
+    "text": " piezas",
+    "startMs": 14800,
+    "endMs": 15140,
+    "timestampMs": 14970,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 15140,
+    "endMs": 15580,
+    "timestampMs": 15360,
+    "confidence": null
+  },
+  {
+    "text": " código",
+    "startMs": 15580,
+    "endMs": 15900,
+    "timestampMs": 15740,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 15900,
+    "endMs": 16160,
+    "timestampMs": 16030,
+    "confidence": null
+  },
+  {
+    "text": " forma",
+    "startMs": 16160,
+    "endMs": 16380,
+    "timestampMs": 16270,
+    "confidence": null
+  },
+  {
+    "text": " aislada",
+    "startMs": 16380,
+    "endMs": 16880,
+    "timestampMs": 16630,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 17240,
+    "endMs": 17480,
+    "timestampMs": 17360,
+    "confidence": null
+  },
+  {
+    "text": " generalmente",
+    "startMs": 17480,
+    "endMs": 18240,
+    "timestampMs": 17860,
+    "confidence": null
+  },
+  {
+    "text": " son",
+    "startMs": 18240,
+    "endMs": 18580,
+    "timestampMs": 18410,
+    "confidence": null
+  },
+  {
+    "text": " rápidas",
+    "startMs": 18580,
+    "endMs": 18940,
+    "timestampMs": 18760,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 18940,
+    "endMs": 19120,
+    "timestampMs": 19030,
+    "confidence": null
+  },
+  {
+    "text": " ejecutar.",
+    "startMs": 19120,
+    "endMs": 19620,
+    "timestampMs": 19370,
+    "confidence": null
+  },
+  {
+    "text": " En",
+    "startMs": 20420,
+    "endMs": 20540,
+    "timestampMs": 20480,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 20540,
+    "endMs": 20860,
+    "timestampMs": 20700,
+    "confidence": null
+  },
+  {
+    "text": " centro",
+    "startMs": 20860,
+    "endMs": 21380,
+    "timestampMs": 21120,
+    "confidence": null
+  },
+  {
+    "text": " están",
+    "startMs": 21380,
+    "endMs": 21600,
+    "timestampMs": 21490,
+    "confidence": null
+  },
+  {
+    "text": " las",
+    "startMs": 21600,
+    "endMs": 21800,
+    "timestampMs": 21700,
+    "confidence": null
+  },
+  {
+    "text": " pruebas",
+    "startMs": 21800,
+    "endMs": 22060,
+    "timestampMs": 21930,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 22060,
+    "endMs": 22320,
+    "timestampMs": 22190,
+    "confidence": null
+  },
+  {
+    "text": " integración.",
+    "startMs": 22320,
+    "endMs": 22880,
+    "timestampMs": 22600,
+    "confidence": null
+  },
+  {
+    "text": " Comprueban",
+    "startMs": 23640,
+    "endMs": 24140,
+    "timestampMs": 23890,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 24140,
+    "endMs": 24500,
+    "timestampMs": 24320,
+    "confidence": null
+  },
+  {
+    "text": " diferentes",
+    "startMs": 24500,
+    "endMs": 25040,
+    "timestampMs": 24770,
+    "confidence": null
+  },
+  {
+    "text": " componentes,",
+    "startMs": 25040,
+    "endMs": 25780,
+    "timestampMs": 25410,
+    "confidence": null
+  },
+  {
+    "text": " A,",
+    "startMs": 26060,
+    "endMs": 26400,
+    "timestampMs": 26230,
+    "confidence": null
+  },
+  {
+    "text": " P,",
+    "startMs": 26440,
+    "endMs": 26940,
+    "timestampMs": 26690,
+    "confidence": null
+  },
+  {
+    "text": " IS",
+    "startMs": 27100,
+    "endMs": 27680,
+    "timestampMs": 27390,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 27680,
+    "endMs": 28040,
+    "timestampMs": 27860,
+    "confidence": null
+  },
+  {
+    "text": " bases",
+    "startMs": 28040,
+    "endMs": 28280,
+    "timestampMs": 28160,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 28280,
+    "endMs": 28580,
+    "timestampMs": 28430,
+    "confidence": null
+  },
+  {
+    "text": " datos,",
+    "startMs": 28580,
+    "endMs": 28800,
+    "timestampMs": 28690,
+    "confidence": null
+  },
+  {
+    "text": " funcionen",
+    "startMs": 29220,
+    "endMs": 29780,
+    "timestampMs": 29500,
+    "confidence": null
+  },
+  {
+    "text": " correctamente",
+    "startMs": 29780,
+    "endMs": 30520,
+    "timestampMs": 30150,
+    "confidence": null
+  },
+  {
+    "text": " entre",
+    "startMs": 30520,
+    "endMs": 30820,
+    "timestampMs": 30670,
+    "confidence": null
+  },
+  {
+    "text": " sí.",
+    "startMs": 30820,
+    "endMs": 31240,
+    "timestampMs": 31030,
+    "confidence": null
+  },
+  {
+    "text": " En",
+    "startMs": 31700,
+    "endMs": 31820,
+    "timestampMs": 31760,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 31820,
+    "endMs": 32080,
+    "timestampMs": 31950,
+    "confidence": null
+  },
+  {
+    "text": " cima",
+    "startMs": 32080,
+    "endMs": 32580,
+    "timestampMs": 32330,
+    "confidence": null
+  },
+  {
+    "text": " están",
+    "startMs": 32580,
+    "endMs": 32780,
+    "timestampMs": 32680,
+    "confidence": null
+  },
+  {
+    "text": " las",
+    "startMs": 32780,
+    "endMs": 33020,
+    "timestampMs": 32900,
+    "confidence": null
+  },
+  {
+    "text": " pruebas",
+    "startMs": 33020,
+    "endMs": 33600,
+    "timestampMs": 33310,
+    "confidence": null
+  },
+  {
+    "text": " end",
+    "startMs": 33600,
+    "endMs": 33740,
+    "timestampMs": 33670,
+    "confidence": null
+  },
+  {
+    "text": "-to",
+    "startMs": 33740,
+    "endMs": 33900,
+    "timestampMs": 33820,
+    "confidence": null
+  },
+  {
+    "text": "-end.",
+    "startMs": 33900,
+    "endMs": 34600,
+    "timestampMs": 34250,
+    "confidence": null
+  },
+  {
+    "text": " Simulan",
+    "startMs": 35120,
+    "endMs": 35660,
+    "timestampMs": 35390,
+    "confidence": null
+  },
+  {
+    "text": " recorridos",
+    "startMs": 35660,
+    "endMs": 36400,
+    "timestampMs": 36030,
+    "confidence": null
+  },
+  {
+    "text": " completos",
+    "startMs": 36400,
+    "endMs": 36780,
+    "timestampMs": 36590,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 36780,
+    "endMs": 36960,
+    "timestampMs": 36870,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 36960,
+    "endMs": 37220,
+    "timestampMs": 37090,
+    "confidence": null
+  },
+  {
+    "text": " usuario",
+    "startMs": 37220,
+    "endMs": 38060,
+    "timestampMs": 37640,
+    "confidence": null
+  },
+  {
+    "text": " dentro",
+    "startMs": 38060,
+    "endMs": 38320,
+    "timestampMs": 38190,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 38320,
+    "endMs": 38440,
+    "timestampMs": 38380,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 38440,
+    "endMs": 38640,
+    "timestampMs": 38540,
+    "confidence": null
+  },
+  {
+    "text": " aplicación.",
+    "startMs": 38640,
+    "endMs": 39440,
+    "timestampMs": 39040,
+    "confidence": null
+  },
+  {
+    "text": " Herramientas",
+    "startMs": 39940,
+    "endMs": 40660,
+    "timestampMs": 40300,
+    "confidence": null
+  },
+  {
+    "text": " como",
+    "startMs": 40660,
+    "endMs": 41140,
+    "timestampMs": 40900,
+    "confidence": null
+  },
+  {
+    "text": " PiTest,",
+    "startMs": 41140,
+    "endMs": 41940,
+    "timestampMs": 41540,
+    "confidence": null
+  },
+  {
+    "text": " Jest",
+    "startMs": 42200,
+    "endMs": 42700,
+    "timestampMs": 42450,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 42700,
+    "endMs": 43040,
+    "timestampMs": 42870,
+    "confidence": null
+  },
+  {
+    "text": " PlayWrite",
+    "startMs": 43040,
+    "endMs": 43480,
+    "timestampMs": 43260,
+    "confidence": null
+  },
+  {
+    "text": " nos",
+    "startMs": 43820,
+    "endMs": 44100,
+    "timestampMs": 43960,
+    "confidence": null
+  },
+  {
+    "text": " ayudan",
+    "startMs": 44100,
+    "endMs": 44420,
+    "timestampMs": 44260,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 44420,
+    "endMs": 44900,
+    "timestampMs": 44660,
+    "confidence": null
+  },
+  {
+    "text": " automatizar",
+    "startMs": 44900,
+    "endMs": 45640,
+    "timestampMs": 45270,
+    "confidence": null
+  },
+  {
+    "text": " estos",
+    "startMs": 45640,
+    "endMs": 46100,
+    "timestampMs": 45870,
+    "confidence": null
+  },
+  {
+    "text": " distintos",
+    "startMs": 46100,
+    "endMs": 46440,
+    "timestampMs": 46270,
+    "confidence": null
+  },
+  {
+    "text": " niveles.",
+    "startMs": 46440,
+    "endMs": 47000,
+    "timestampMs": 46720,
+    "confidence": null
+  },
+  {
+    "text": " El",
+    "startMs": 47620,
+    "endMs": 47960,
+    "timestampMs": 47790,
+    "confidence": null
+  },
+  {
+    "text": " objetivo",
+    "startMs": 47960,
+    "endMs": 48600,
+    "timestampMs": 48280,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 48600,
+    "endMs": 48800,
+    "timestampMs": 48700,
+    "confidence": null
+  },
+  {
+    "text": " es",
+    "startMs": 48800,
+    "endMs": 49000,
+    "timestampMs": 48900,
+    "confidence": null
+  },
+  {
+    "text": " tener",
+    "startMs": 49000,
+    "endMs": 49260,
+    "timestampMs": 49130,
+    "confidence": null
+  },
+  {
+    "text": " más",
+    "startMs": 49260,
+    "endMs": 49480,
+    "timestampMs": 49370,
+    "confidence": null
+  },
+  {
+    "text": " pruebas,",
+    "startMs": 49480,
+    "endMs": 50040,
+    "timestampMs": 49760,
+    "confidence": null
+  },
+  {
+    "text": " sino",
+    "startMs": 50280,
+    "endMs": 50580,
+    "timestampMs": 50430,
+    "confidence": null
+  },
+  {
+    "text": " tener",
+    "startMs": 50580,
+    "endMs": 50860,
+    "timestampMs": 50720,
+    "confidence": null
+  },
+  {
+    "text": " las",
+    "startMs": 50860,
+    "endMs": 51060,
+    "timestampMs": 50960,
+    "confidence": null
+  },
+  {
+    "text": " pruebas",
+    "startMs": 51060,
+    "endMs": 51400,
+    "timestampMs": 51230,
+    "confidence": null
+  },
+  {
+    "text": " adecuadas",
+    "startMs": 51400,
+    "endMs": 52200,
+    "timestampMs": 51800,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 52200,
+    "endMs": 52340,
+    "timestampMs": 52270,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 52340,
+    "endMs": 52560,
+    "timestampMs": 52450,
+    "confidence": null
+  },
+  {
+    "text": " nivel",
+    "startMs": 52560,
+    "endMs": 53000,
+    "timestampMs": 52780,
+    "confidence": null
+  },
+  {
+    "text": " correcto.",
+    "startMs": 53000,
+    "endMs": 53629,
+    "timestampMs": 53315,
+    "confidence": null
+  }
+]

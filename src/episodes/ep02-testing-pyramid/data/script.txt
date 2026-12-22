@@ -1,0 +1,13 @@
+¿Por_qué no deberíamos automatizar todas nuestras pruebas desde la interfaz de usuario?
+La pirámide de testing nos ayuda a distribuir las pruebas de manera eficiente.
+En la base están las pruebas unitarias.
+Verifican pequeñas piezas de código de forma aislada
+y generalmente son rápidas de ejecutar.
+En el centro están las pruebas de integración.
+Comprueban que diferentes componentes,
+APIs<A/P/IS> y bases de datos, funcionen correctamente entre sí.
+En la cima están las pruebas end-to-end.
+Simulan recorridos completos de un usuario dentro de la aplicación.
+Herramientas como Pytest, Jest y Playwright nos ayudan a automatizar estos distintos niveles.
+El objetivo no es tener más pruebas,
+sino tener las pruebas adecuadas en el nivel correcto.
