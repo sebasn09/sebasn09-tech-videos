@@ -1,0 +1,695 @@
+[
+  {
+    "text": "¿Cómo",
+    "startMs": 140,
+    "endMs": 660,
+    "timestampMs": 400,
+    "confidence": null
+  },
+  {
+    "text": " actualizan",
+    "startMs": 660,
+    "endMs": 1240,
+    "timestampMs": 950,
+    "confidence": null
+  },
+  {
+    "text": " las",
+    "startMs": 1240,
+    "endMs": 1620,
+    "timestampMs": 1430,
+    "confidence": null
+  },
+  {
+    "text": " grandes",
+    "startMs": 1620,
+    "endMs": 2180,
+    "timestampMs": 1900,
+    "confidence": null
+  },
+  {
+    "text": " empresas",
+    "startMs": 2180,
+    "endMs": 2500,
+    "timestampMs": 2340,
+    "confidence": null
+  },
+  {
+    "text": " sus",
+    "startMs": 2500,
+    "endMs": 2820,
+    "timestampMs": 2660,
+    "confidence": null
+  },
+  {
+    "text": " aplicaciones",
+    "startMs": 2820,
+    "endMs": 3620,
+    "timestampMs": 3220,
+    "confidence": null
+  },
+  {
+    "text": " sin",
+    "startMs": 3620,
+    "endMs": 3960,
+    "timestampMs": 3790,
+    "confidence": null
+  },
+  {
+    "text": " interrumpir",
+    "startMs": 3960,
+    "endMs": 4560,
+    "timestampMs": 4260,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 4560,
+    "endMs": 4920,
+    "timestampMs": 4740,
+    "confidence": null
+  },
+  {
+    "text": " servicio?",
+    "startMs": 4920,
+    "endMs": 5680,
+    "timestampMs": 5300,
+    "confidence": null
+  },
+  {
+    "text": " Existen",
+    "startMs": 5940,
+    "endMs": 6500,
+    "timestampMs": 6220,
+    "confidence": null
+  },
+  {
+    "text": " varias",
+    "startMs": 6500,
+    "endMs": 6920,
+    "timestampMs": 6710,
+    "confidence": null
+  },
+  {
+    "text": " técnicas",
+    "startMs": 6920,
+    "endMs": 7420,
+    "timestampMs": 7170,
+    "confidence": null
+  },
+  {
+    "text": " para",
+    "startMs": 7420,
+    "endMs": 7840,
+    "timestampMs": 7630,
+    "confidence": null
+  },
+  {
+    "text": " conseguir",
+    "startMs": 7840,
+    "endMs": 8180,
+    "timestampMs": 8010,
+    "confidence": null
+  },
+  {
+    "text": " despliegue",
+    "startMs": 8180,
+    "endMs": 8880,
+    "timestampMs": 8530,
+    "confidence": null
+  },
+  {
+    "text": " más",
+    "startMs": 8880,
+    "endMs": 9180,
+    "timestampMs": 9030,
+    "confidence": null
+  },
+  {
+    "text": " seguros.",
+    "startMs": 9180,
+    "endMs": 10120,
+    "timestampMs": 9650,
+    "confidence": null
+  },
+  {
+    "text": " Rolling",
+    "startMs": 10480,
+    "endMs": 11020,
+    "timestampMs": 10750,
+    "confidence": null
+  },
+  {
+    "text": " Update",
+    "startMs": 11020,
+    "endMs": 11760,
+    "timestampMs": 11390,
+    "confidence": null
+  },
+  {
+    "text": " reemplaza",
+    "startMs": 11760,
+    "endMs": 12860,
+    "timestampMs": 12310,
+    "confidence": null
+  },
+  {
+    "text": " las",
+    "startMs": 12860,
+    "endMs": 13260,
+    "timestampMs": 13060,
+    "confidence": null
+  },
+  {
+    "text": " instancias",
+    "startMs": 13260,
+    "endMs": 13760,
+    "timestampMs": 13510,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 13760,
+    "endMs": 13860,
+    "timestampMs": 13810,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 13860,
+    "endMs": 14180,
+    "timestampMs": 14020,
+    "confidence": null
+  },
+  {
+    "text": " versión",
+    "startMs": 14180,
+    "endMs": 14660,
+    "timestampMs": 14420,
+    "confidence": null
+  },
+  {
+    "text": " anterior",
+    "startMs": 14660,
+    "endMs": 14960,
+    "timestampMs": 14810,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 14960,
+    "endMs": 15260,
+    "timestampMs": 15110,
+    "confidence": null
+  },
+  {
+    "text": " manera",
+    "startMs": 15260,
+    "endMs": 15640,
+    "timestampMs": 15450,
+    "confidence": null
+  },
+  {
+    "text": " progresiva,",
+    "startMs": 15640,
+    "endMs": 16480,
+    "timestampMs": 16060,
+    "confidence": null
+  },
+  {
+    "text": " mientras",
+    "startMs": 17040,
+    "endMs": 17340,
+    "timestampMs": 17190,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 17340,
+    "endMs": 17620,
+    "timestampMs": 17480,
+    "confidence": null
+  },
+  {
+    "text": " aplicación",
+    "startMs": 17620,
+    "endMs": 18920,
+    "timestampMs": 18270,
+    "confidence": null
+  },
+  {
+    "text": " continúa",
+    "startMs": 18920,
+    "endMs": 19400,
+    "timestampMs": 19160,
+    "confidence": null
+  },
+  {
+    "text": " funcionando.",
+    "startMs": 19400,
+    "endMs": 20280,
+    "timestampMs": 19840,
+    "confidence": null
+  },
+  {
+    "text": " Blue",
+    "startMs": 20640,
+    "endMs": 20980,
+    "timestampMs": 20810,
+    "confidence": null
+  },
+  {
+    "text": " Green",
+    "startMs": 20980,
+    "endMs": 21800,
+    "timestampMs": 21390,
+    "confidence": null
+  },
+  {
+    "text": " mantiene",
+    "startMs": 21800,
+    "endMs": 22340,
+    "timestampMs": 22070,
+    "confidence": null
+  },
+  {
+    "text": " dos",
+    "startMs": 22340,
+    "endMs": 22680,
+    "timestampMs": 22510,
+    "confidence": null
+  },
+  {
+    "text": " entornos",
+    "startMs": 22680,
+    "endMs": 23360,
+    "timestampMs": 23020,
+    "confidence": null
+  },
+  {
+    "text": " separados",
+    "startMs": 23360,
+    "endMs": 24000,
+    "timestampMs": 23680,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 24000,
+    "endMs": 24280,
+    "timestampMs": 24140,
+    "confidence": null
+  },
+  {
+    "text": " redirige",
+    "startMs": 24280,
+    "endMs": 24840,
+    "timestampMs": 24560,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 24840,
+    "endMs": 25060,
+    "timestampMs": 24950,
+    "confidence": null
+  },
+  {
+    "text": " tráfico",
+    "startMs": 25060,
+    "endMs": 25640,
+    "timestampMs": 25350,
+    "confidence": null
+  },
+  {
+    "text": " hacia",
+    "startMs": 25640,
+    "endMs": 25800,
+    "timestampMs": 25720,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 25800,
+    "endMs": 26060,
+    "timestampMs": 25930,
+    "confidence": null
+  },
+  {
+    "text": " nueva",
+    "startMs": 26060,
+    "endMs": 26500,
+    "timestampMs": 26280,
+    "confidence": null
+  },
+  {
+    "text": " versión",
+    "startMs": 26500,
+    "endMs": 26820,
+    "timestampMs": 26660,
+    "confidence": null
+  },
+  {
+    "text": " cuando",
+    "startMs": 26820,
+    "endMs": 27200,
+    "timestampMs": 27010,
+    "confidence": null
+  },
+  {
+    "text": " está",
+    "startMs": 27200,
+    "endMs": 27480,
+    "timestampMs": 27340,
+    "confidence": null
+  },
+  {
+    "text": " lista.",
+    "startMs": 27480,
+    "endMs": 27700,
+    "timestampMs": 27590,
+    "confidence": null
+  },
+  {
+    "text": " Canary",
+    "startMs": 28500,
+    "endMs": 29160,
+    "timestampMs": 28830,
+    "confidence": null
+  },
+  {
+    "text": " Release",
+    "startMs": 29160,
+    "endMs": 30160,
+    "timestampMs": 29660,
+    "confidence": null
+  },
+  {
+    "text": " expone",
+    "startMs": 30160,
+    "endMs": 30540,
+    "timestampMs": 30350,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 30540,
+    "endMs": 30740,
+    "timestampMs": 30640,
+    "confidence": null
+  },
+  {
+    "text": " nueva",
+    "startMs": 30740,
+    "endMs": 31260,
+    "timestampMs": 31000,
+    "confidence": null
+  },
+  {
+    "text": " versión",
+    "startMs": 31260,
+    "endMs": 31600,
+    "timestampMs": 31430,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 31600,
+    "endMs": 31740,
+    "timestampMs": 31670,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 31740,
+    "endMs": 32040,
+    "timestampMs": 31890,
+    "confidence": null
+  },
+  {
+    "text": " pequeño",
+    "startMs": 32040,
+    "endMs": 32440,
+    "timestampMs": 32240,
+    "confidence": null
+  },
+  {
+    "text": " porcentaje",
+    "startMs": 32440,
+    "endMs": 33140,
+    "timestampMs": 32790,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 33140,
+    "endMs": 33380,
+    "timestampMs": 33260,
+    "confidence": null
+  },
+  {
+    "text": " usuarios",
+    "startMs": 33380,
+    "endMs": 34180,
+    "timestampMs": 33780,
+    "confidence": null
+  },
+  {
+    "text": " antes",
+    "startMs": 34180,
+    "endMs": 34400,
+    "timestampMs": 34290,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 34400,
+    "endMs": 34620,
+    "timestampMs": 34510,
+    "confidence": null
+  },
+  {
+    "text": " extenderla",
+    "startMs": 34620,
+    "endMs": 35180,
+    "timestampMs": 34900,
+    "confidence": null
+  },
+  {
+    "text": " al",
+    "startMs": 35180,
+    "endMs": 35440,
+    "timestampMs": 35310,
+    "confidence": null
+  },
+  {
+    "text": " resto.",
+    "startMs": 35440,
+    "endMs": 35700,
+    "timestampMs": 35570,
+    "confidence": null
+  },
+  {
+    "text": " Y",
+    "startMs": 36220,
+    "endMs": 36320,
+    "timestampMs": 36270,
+    "confidence": null
+  },
+  {
+    "text": " si",
+    "startMs": 36320,
+    "endMs": 36560,
+    "timestampMs": 36440,
+    "confidence": null
+  },
+  {
+    "text": " algo",
+    "startMs": 36560,
+    "endMs": 36860,
+    "timestampMs": 36710,
+    "confidence": null
+  },
+  {
+    "text": " falla,",
+    "startMs": 36860,
+    "endMs": 37380,
+    "timestampMs": 37120,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 37620,
+    "endMs": 37840,
+    "timestampMs": 37730,
+    "confidence": null
+  },
+  {
+    "text": " rollback",
+    "startMs": 37840,
+    "endMs": 38460,
+    "timestampMs": 38150,
+    "confidence": null
+  },
+  {
+    "text": " automático",
+    "startMs": 38460,
+    "endMs": 39460,
+    "timestampMs": 38960,
+    "confidence": null
+  },
+  {
+    "text": " permite",
+    "startMs": 39460,
+    "endMs": 39960,
+    "timestampMs": 39710,
+    "confidence": null
+  },
+  {
+    "text": " regresar",
+    "startMs": 39960,
+    "endMs": 40440,
+    "timestampMs": 40200,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 40440,
+    "endMs": 40600,
+    "timestampMs": 40520,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 40600,
+    "endMs": 40960,
+    "timestampMs": 40780,
+    "confidence": null
+  },
+  {
+    "text": " versión",
+    "startMs": 40960,
+    "endMs": 41500,
+    "timestampMs": 41230,
+    "confidence": null
+  },
+  {
+    "text": " estable",
+    "startMs": 41500,
+    "endMs": 41840,
+    "timestampMs": 41670,
+    "confidence": null
+  },
+  {
+    "text": " cuando",
+    "startMs": 41840,
+    "endMs": 42140,
+    "timestampMs": 41990,
+    "confidence": null
+  },
+  {
+    "text": " se",
+    "startMs": 42140,
+    "endMs": 42460,
+    "timestampMs": 42300,
+    "confidence": null
+  },
+  {
+    "text": " detectan",
+    "startMs": 42460,
+    "endMs": 43000,
+    "timestampMs": 42730,
+    "confidence": null
+  },
+  {
+    "text": " problemas.",
+    "startMs": 43000,
+    "endMs": 43500,
+    "timestampMs": 43250,
+    "confidence": null
+  },
+  {
+    "text": " El",
+    "startMs": 44120,
+    "endMs": 44260,
+    "timestampMs": 44190,
+    "confidence": null
+  },
+  {
+    "text": " Objetivo",
+    "startMs": 44260,
+    "endMs": 44500,
+    "timestampMs": 44380,
+    "confidence": null
+  },
+  {
+    "text": " Reducir",
+    "startMs": 45600,
+    "endMs": 46260,
+    "timestampMs": 45930,
+    "confidence": null
+  },
+  {
+    "text": " riesgos",
+    "startMs": 46260,
+    "endMs": 46860,
+    "timestampMs": 46560,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 46860,
+    "endMs": 47220,
+    "timestampMs": 47040,
+    "confidence": null
+  },
+  {
+    "text": " mantener",
+    "startMs": 47220,
+    "endMs": 47460,
+    "timestampMs": 47340,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 47460,
+    "endMs": 47840,
+    "timestampMs": 47650,
+    "confidence": null
+  },
+  {
+    "text": " servicio",
+    "startMs": 47880,
+    "endMs": 48300,
+    "timestampMs": 48090,
+    "confidence": null
+  },
+  {
+    "text": " disponible",
+    "startMs": 48300,
+    "endMs": 48900,
+    "timestampMs": 48600,
+    "confidence": null
+  },
+  {
+    "text": " durante",
+    "startMs": 48900,
+    "endMs": 49480,
+    "timestampMs": 49190,
+    "confidence": null
+  },
+  {
+    "text": " cada",
+    "startMs": 49480,
+    "endMs": 49840,
+    "timestampMs": 49660,
+    "confidence": null
+  },
+  {
+    "text": " actualización.",
+    "startMs": 49840,
+    "endMs": 50300,
+    "timestampMs": 50070,
+    "confidence": null
+  }
+]

@@ -1,0 +1,14 @@
+¿Cómo actualizan las grandes empresas sus aplicaciones sin interrumpir el servicio?
+Existen varias técnicas para conseguir despliegues más seguros.
+Rolling Update.
+Reemplaza las instancias de la versión anterior de manera progresiva,
+mientras la aplicación
+continúa funcionando.
+Blue-Green.
+Mantiene dos entornos separados y redirige el tráfico hacia la nueva versión cuando está lista.
+Canary Release.
+Expone la nueva versión a un pequeño porcentaje de usuarios antes de extenderla al resto.
+Y si algo falla,
+el rollback automático permite regresar a una versión estable cuando se detectan problemas.
+El objetivo:
+reducir riesgos y mantener el servicio disponible durante cada actualización.

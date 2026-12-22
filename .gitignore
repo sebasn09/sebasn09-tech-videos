@@ -5,3 +5,16 @@ dist
 
 # Ignore the output video from Git but not videos you import into src/.
 out
+
+# Local builds, logs and secrets
+build
+*.log
+*.tmp
+.env.*
+Thumbs.db
+
+# Agent skills: third-party copies and machine-specific links.
+# Their source and version are recorded in skills-lock.json.
+.agents/
+.claude/skills/
+.claude/settings.local.json
