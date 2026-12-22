@@ -1,0 +1,8 @@
+# Text files use LF on every system, so Prettier gives the same result.
+* text=auto eol=lf
+
+# Never converted.
+*.mp3 binary
+*.mp4 binary
+*.png binary
+*.woff2 binary

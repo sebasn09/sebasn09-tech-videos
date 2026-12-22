@@ -1,0 +1,75 @@
+/** Every `step` frames from 10, plus the last frame of the episode. */
+const every = (step, last) => {
+  const frames = [];
+  for (let frame = 10; frame < last; frame += step) {
+    frames.push(frame);
+  }
+  return [...frames, last];
+};
+
+/**
+ * What the scripts need to know about each episode:
+ *   - captionsAudio     the file whose pauses anchor the captions. It is not
+ *                       always the one that plays: EP02 uses the original
+ *                       recording, and its levelled copy gives other timings.
+ *   - regressionFrames  frames compared by scripts/visual-regression.mjs. The
+ *                       ones of EP01 and EP02 were chosen by hand; the others
+ *                       are regular samples. All of them cover every scene.
+ */
+export const EPISODES = [
+  {
+    id: "ep01",
+    composition: "Ep01-Deployments",
+    dir: "src/episodes/ep01-deployments",
+    captionsAudio: "public/audio.mp3",
+    // prettier-ignore
+    regressionFrames: [
+      0, 60, 125, 163, 200, 245, 300, 350, 450, 560, 606, 690, 760, 860, 960,
+      1034, 1068, 1108, 1172, 1195, 1278, 1330, 1410, 1476, 1500, 1525,
+    ],
+  },
+  {
+    id: "ep02",
+    composition: "Ep02-TestingPyramid",
+    dir: "src/episodes/ep02-testing-pyramid",
+    captionsAudio: "public/ep02-testing-pyramid.mp3",
+    // prettier-ignore
+    regressionFrames: [
+      0, 60, 130, 163, 195, 250, 300, 350, 395, 430, 500, 560, 640, 720, 760,
+      830, 910, 1000, 1050, 1090, 1130, 1195, 1290, 1350, 1400, 1470, 1500,
+      1530, 1560, 1608,
+    ],
+  },
+  {
+    id: "ep03",
+    composition: "Ep03-GitWorkflow",
+    dir: "src/episodes/ep03-git-workflow",
+    captionsAudio: "public/ep03-git-workflow-leveled.mp3",
+    regressionFrames: every(55, 1643),
+  },
+  {
+    id: "ep04",
+    composition: "Ep04-DevSecOps",
+    dir: "src/episodes/ep04-devsecops",
+    captionsAudio: "public/ep04-devsecops-leveled.mp3",
+    regressionFrames: every(55, 1735),
+  },
+  {
+    id: "ep05",
+    composition: "Ep05-Kubernetes",
+    dir: "src/episodes/ep05-kubernetes",
+    captionsAudio: "public/ep05-kubernetes-leveled.mp3",
+    regressionFrames: every(55, 1655),
+  },
+];
+
+/** Episodes with the given ids, or all of them when there are none. */
+export const selectEpisodes = (ids) => {
+  const unknown = ids.filter((id) => !EPISODES.some((e) => e.id === id));
+  if (unknown.length > 0) {
+    throw new Error(
+      `Unknown episode: ${unknown.join(", ")}. Use ${EPISODES.map((e) => e.id).join(", ")}.`,
+    );
+  }
+  return EPISODES.filter((e) => ids.length === 0 || ids.includes(e.id));
+};

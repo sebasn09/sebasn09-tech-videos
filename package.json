@@ -31,7 +31,10 @@
     "dev": "remotion studio",
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
-    "lint": "eslint src && tsc"
+    "lint": "eslint src && tsc",
+    "captions": "node scripts/build-captions.mjs",
+    "captions:check": "node scripts/build-captions.mjs --check",
+    "regression": "node scripts/visual-regression.mjs"
   },
   "allowScripts": {
     "esbuild": false

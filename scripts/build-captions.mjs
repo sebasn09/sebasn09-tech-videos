@@ -11,12 +11,18 @@
  * A "|" at the end of a word forces a page break after it.
  * "Por_qué" keeps two words together when they were transcribed as one.
  *
- * Usage: node scripts/build-captions.mjs <episode-dir> <audio-file>
+ * The audio of each episode is fixed in scripts/episodes.mjs.
+ *
+ * Usage: node scripts/build-captions.mjs <episode-id>   e.g. ep02
+ *        node scripts/build-captions.mjs --check [episode-id]
+ * With --check nothing is written: it fails if captions.json would change.
  * Requires ffmpeg in the PATH.
  */
 import { spawnSync } from "node:child_process";
 import { readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { EPISODES, selectEpisodes } from "./episodes.mjs";
 
 const MAX_CHARS_PER_PAGE = 38;
 /** Words that should not be left hanging at the end of a page. */
@@ -25,14 +31,30 @@ const NO_BREAK_AFTER = new Set(
     " ",
   ),
 );
-const [episodeDir, audioFile] = process.argv.slice(2);
-if (!episodeDir || !audioFile) {
+const args = process.argv.slice(2);
+const check = args.includes("--check");
+const ids = args.filter((arg) => arg !== "--check");
+if (ids.length > 1 || (ids.length === 0 && !check)) {
   throw new Error(
-    "Usage: node scripts/build-captions.mjs <episode-dir> <audio-file>",
+    "Usage: node scripts/build-captions.mjs [--check] <episode-id>",
   );
 }
+if (ids.length === 0) {
+  // Checks every episode, each one in its own process.
+  const script = fileURLToPath(import.meta.url);
+  const failed = EPISODES.filter(
+    ({ id }) =>
+      spawnSync(process.execPath, [script, "--check", id], {
+        stdio: "inherit",
+      }).status !== 0,
+  );
+  process.exit(failed.length > 0 ? 1 : 0);
+}
 
-const dataDir = path.join(episodeDir, "data");
+const [episode] = selectEpisodes(ids);
+const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
+const audioFile = path.join(root, episode.captionsAudio);
+const dataDir = path.join(root, episode.dir, "data");
 const lines = readFileSync(path.join(dataDir, "script.txt"), "utf8")
   .split(/\r?\n/)
   .map((l) => l.trim())
@@ -85,6 +107,7 @@ const normalize = (s) =>
     .normalize("NFD")
     .replace(/[^a-z0-9]/g, "");
 
+const corrections = [];
 let index = 0;
 let segmentIndex = 0;
 const captions = lines.flatMap((source) => {
@@ -105,7 +128,7 @@ const captions = lines.flatMap((source) => {
     const pieces = parts.map(({ part, afterPause }) => {
       const heard = whisper[index++];
       if (!heard || normalize(heard.text) !== normalize(part)) {
-        console.warn(`Corrected "${heard?.text.trim()}" -> "${part}"`);
+        corrections.push(`Corrected "${heard?.text.trim()}" -> "${part}"`);
       }
       if (afterPause) {
         groups.push([]);
@@ -176,10 +199,18 @@ if (index !== whisper.length) {
   throw new Error(`Used ${index} of ${whisper.length} transcribed words.`);
 }
 
-writeFileSync(
-  path.join(dataDir, "captions.json"),
-  JSON.stringify(captions, null, 2) + "\n",
-);
+const output = path.join(dataDir, "captions.json");
+const json = JSON.stringify(captions, null, 2) + "\n";
+if (check) {
+  const same = readFileSync(output, "utf8").replaceAll("\r\n", "\n") === json;
+  console.log(
+    `${episode.id}: ${same ? "identical" : "DIFFERENT"} (${captions.length} words, ${episode.captionsAudio})`,
+  );
+  process.exit(same ? 0 : 1);
+}
+
+writeFileSync(output, json);
+corrections.forEach((correction) => console.warn(correction));
 let text = "";
 for (const c of captions) {
   text += c.text;
