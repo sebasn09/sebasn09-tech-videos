@@ -1,0 +1,773 @@
+[
+  {
+    "text": " ¿Qué",
+    "startMs": 200,
+    "endMs": 360,
+    "timestampMs": 280,
+    "confidence": null
+  },
+  {
+    "text": " sucede",
+    "startMs": 360,
+    "endMs": 786,
+    "timestampMs": 573,
+    "confidence": null
+  },
+  {
+    "text": " cuando",
+    "startMs": 786,
+    "endMs": 1087,
+    "timestampMs": 937,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 1087,
+    "endMs": 1353,
+    "timestampMs": 1220,
+    "confidence": null
+  },
+  {
+    "text": " aplicación",
+    "startMs": 1353,
+    "endMs": 1939,
+    "timestampMs": 1646,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " llega",
+    "startMs": 1939,
+    "endMs": 2152,
+    "timestampMs": 2046,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 2152,
+    "endMs": 2471,
+    "timestampMs": 2312,
+    "confidence": null
+  },
+  {
+    "text": " producción",
+    "startMs": 2471,
+    "endMs": 2790,
+    "timestampMs": 2631,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 2790,
+    "endMs": 2879,
+    "timestampMs": 2835,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 2879,
+    "endMs": 3021,
+    "timestampMs": 2950,
+    "confidence": null
+  },
+  {
+    "text": " nube?",
+    "startMs": 3021,
+    "endMs": 3678,
+    "timestampMs": 3350,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Los",
+    "startMs": 4287,
+    "endMs": 4486,
+    "timestampMs": 4387,
+    "confidence": null
+  },
+  {
+    "text": " contenedores",
+    "startMs": 4486,
+    "endMs": 5363,
+    "timestampMs": 4925,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " empaquetan",
+    "startMs": 5363,
+    "endMs": 5860,
+    "timestampMs": 5612,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 5860,
+    "endMs": 6119,
+    "timestampMs": 5990,
+    "confidence": null
+  },
+  {
+    "text": " aplicación",
+    "startMs": 6119,
+    "endMs": 6756,
+    "timestampMs": 6438,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " junto",
+    "startMs": 7021,
+    "endMs": 7269,
+    "timestampMs": 7145,
+    "confidence": null
+  },
+  {
+    "text": " con",
+    "startMs": 7269,
+    "endMs": 7375,
+    "timestampMs": 7322,
+    "confidence": null
+  },
+  {
+    "text": " las",
+    "startMs": 7375,
+    "endMs": 7570,
+    "timestampMs": 7473,
+    "confidence": null
+  },
+  {
+    "text": " dependencias",
+    "startMs": 7570,
+    "endMs": 8172,
+    "timestampMs": 7871,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " necesarias",
+    "startMs": 8172,
+    "endMs": 8739,
+    "timestampMs": 8456,
+    "confidence": null
+  },
+  {
+    "text": " para",
+    "startMs": 8739,
+    "endMs": 8987,
+    "timestampMs": 8863,
+    "confidence": null
+  },
+  {
+    "text": " ejecutarla.",
+    "startMs": 8987,
+    "endMs": 10102,
+    "timestampMs": 9545,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Kubernetes",
+    "startMs": 10904,
+    "endMs": 11726,
+    "timestampMs": 11315,
+    "confidence": null
+  },
+  {
+    "text": " permite",
+    "startMs": 11726,
+    "endMs": 12177,
+    "timestampMs": 11952,
+    "confidence": null
+  },
+  {
+    "text": " administrar",
+    "startMs": 12177,
+    "endMs": 12711,
+    "timestampMs": 12444,
+    "confidence": null
+  },
+  {
+    "text": " aplicaciones",
+    "startMs": 12711,
+    "endMs": 13574,
+    "timestampMs": 13143,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " mediante",
+    "startMs": 13574,
+    "endMs": 13964,
+    "timestampMs": 13769,
+    "confidence": null
+  },
+  {
+    "text": " unidades",
+    "startMs": 13964,
+    "endMs": 14580,
+    "timestampMs": 14272,
+    "confidence": null
+  },
+  {
+    "text": " llamadas",
+    "startMs": 14580,
+    "endMs": 15524,
+    "timestampMs": 15052,
+    "confidence": null
+  },
+  {
+    "text": " pods,",
+    "startMs": 15524,
+    "endMs": 15996,
+    "timestampMs": 15760,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " que",
+    "startMs": 16431,
+    "endMs": 16660,
+    "timestampMs": 16546,
+    "confidence": null
+  },
+  {
+    "text": " contienen",
+    "startMs": 16660,
+    "endMs": 17347,
+    "timestampMs": 17004,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " uno",
+    "startMs": 17347,
+    "endMs": 17735,
+    "timestampMs": 17541,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 17735,
+    "endMs": 18017,
+    "timestampMs": 17876,
+    "confidence": null
+  },
+  {
+    "text": " varios",
+    "startMs": 18017,
+    "endMs": 18334,
+    "timestampMs": 18176,
+    "confidence": null
+  },
+  {
+    "text": " contenedores.",
+    "startMs": 18334,
+    "endMs": 19303,
+    "timestampMs": 18819,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Los",
+    "startMs": 19918,
+    "endMs": 20265,
+    "timestampMs": 20092,
+    "confidence": null
+  },
+  {
+    "text": " servicios",
+    "startMs": 20265,
+    "endMs": 20688,
+    "timestampMs": 20477,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " proporcionan",
+    "startMs": 20951,
+    "endMs": 21694,
+    "timestampMs": 21323,
+    "confidence": null
+  },
+  {
+    "text": " puntos",
+    "startMs": 21694,
+    "endMs": 21955,
+    "timestampMs": 21825,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 21955,
+    "endMs": 22216,
+    "timestampMs": 22086,
+    "confidence": null
+  },
+  {
+    "text": " acceso",
+    "startMs": 22216,
+    "endMs": 22537,
+    "timestampMs": 22377,
+    "confidence": null
+  },
+  {
+    "text": " estables",
+    "startMs": 22537,
+    "endMs": 23060,
+    "timestampMs": 22799,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " y",
+    "startMs": 23348,
+    "endMs": 23595,
+    "timestampMs": 23472,
+    "confidence": null
+  },
+  {
+    "text": " permiten",
+    "startMs": 23595,
+    "endMs": 24001,
+    "timestampMs": 23798,
+    "confidence": null
+  },
+  {
+    "text": " distribuir",
+    "startMs": 24001,
+    "endMs": 24371,
+    "timestampMs": 24186,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " el",
+    "startMs": 24371,
+    "endMs": 24548,
+    "timestampMs": 24460,
+    "confidence": null
+  },
+  {
+    "text": " tráfico",
+    "startMs": 24548,
+    "endMs": 24936,
+    "timestampMs": 24742,
+    "confidence": null
+  },
+  {
+    "text": " entre",
+    "startMs": 25130,
+    "endMs": 25624,
+    "timestampMs": 25377,
+    "confidence": null
+  },
+  {
+    "text": " diferentes",
+    "startMs": 25624,
+    "endMs": 25924,
+    "timestampMs": 25774,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " instancias",
+    "startMs": 25924,
+    "endMs": 26365,
+    "timestampMs": 26145,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 26365,
+    "endMs": 26453,
+    "timestampMs": 26409,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 26453,
+    "endMs": 26630,
+    "timestampMs": 26542,
+    "confidence": null
+  },
+  {
+    "text": " aplicación.",
+    "startMs": 26630,
+    "endMs": 27671,
+    "timestampMs": 27151,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Cuando",
+    "startMs": 28484,
+    "endMs": 28840,
+    "timestampMs": 28662,
+    "confidence": null
+  },
+  {
+    "text": " aumenta",
+    "startMs": 28840,
+    "endMs": 29026,
+    "timestampMs": 28933,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 29026,
+    "endMs": 29280,
+    "timestampMs": 29153,
+    "confidence": null
+  },
+  {
+    "text": " demanda,",
+    "startMs": 29280,
+    "endMs": 29838,
+    "timestampMs": 29559,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " el",
+    "startMs": 30180,
+    "endMs": 30347,
+    "timestampMs": 30264,
+    "confidence": null
+  },
+  {
+    "text": " autoescalado",
+    "startMs": 30347,
+    "endMs": 31107,
+    "timestampMs": 30727,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " puede",
+    "startMs": 31367,
+    "endMs": 31678,
+    "timestampMs": 31523,
+    "confidence": null
+  },
+  {
+    "text": " incrementar",
+    "startMs": 31678,
+    "endMs": 32354,
+    "timestampMs": 32016,
+    "confidence": null
+  },
+  {
+    "text": " automáticamente",
+    "startMs": 32354,
+    "endMs": 33213,
+    "timestampMs": 32784,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " la",
+    "startMs": 33213,
+    "endMs": 33541,
+    "timestampMs": 33377,
+    "confidence": null
+  },
+  {
+    "text": " cantidad",
+    "startMs": 33541,
+    "endMs": 33669,
+    "timestampMs": 33605,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 33797,
+    "endMs": 33962,
+    "timestampMs": 33880,
+    "confidence": null
+  },
+  {
+    "text": " réplicas.",
+    "startMs": 33962,
+    "endMs": 34784,
+    "timestampMs": 34373,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Si",
+    "startMs": 35342,
+    "endMs": 35498,
+    "timestampMs": 35420,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 35498,
+    "endMs": 35655,
+    "timestampMs": 35577,
+    "confidence": null
+  },
+  {
+    "text": " instancia",
+    "startMs": 35655,
+    "endMs": 36142,
+    "timestampMs": 35899,
+    "confidence": null
+  },
+  {
+    "text": " falla,",
+    "startMs": 36142,
+    "endMs": 36577,
+    "timestampMs": 36360,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Kubernetes",
+    "startMs": 36911,
+    "endMs": 37354,
+    "timestampMs": 37133,
+    "confidence": null
+  },
+  {
+    "text": " puede",
+    "startMs": 37354,
+    "endMs": 37616,
+    "timestampMs": 37485,
+    "confidence": null
+  },
+  {
+    "text": " reemplazarla",
+    "startMs": 37616,
+    "endMs": 38463,
+    "timestampMs": 38040,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " para",
+    "startMs": 38463,
+    "endMs": 38806,
+    "timestampMs": 38635,
+    "confidence": null
+  },
+  {
+    "text": " recuperar",
+    "startMs": 38806,
+    "endMs": 39249,
+    "timestampMs": 39028,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 39249,
+    "endMs": 39592,
+    "timestampMs": 39421,
+    "confidence": null
+  },
+  {
+    "text": " estado",
+    "startMs": 39592,
+    "endMs": 39915,
+    "timestampMs": 39754,
+    "confidence": null
+  },
+  {
+    "text": " deseado.",
+    "startMs": 39915,
+    "endMs": 40721,
+    "timestampMs": 40318,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Mientras",
+    "startMs": 41270,
+    "endMs": 41843,
+    "timestampMs": 41557,
+    "confidence": null
+  },
+  {
+    "text": " tanto,",
+    "startMs": 41843,
+    "endMs": 42094,
+    "timestampMs": 41969,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " los",
+    "startMs": 42381,
+    "endMs": 42703,
+    "timestampMs": 42542,
+    "confidence": null
+  },
+  {
+    "text": " logs",
+    "startMs": 42703,
+    "endMs": 43080,
+    "timestampMs": 42892,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 43080,
+    "endMs": 43277,
+    "timestampMs": 43179,
+    "confidence": null
+  },
+  {
+    "text": " las",
+    "startMs": 43277,
+    "endMs": 43474,
+    "timestampMs": 43376,
+    "confidence": null
+  },
+  {
+    "text": " métricas",
+    "startMs": 43474,
+    "endMs": 44191,
+    "timestampMs": 43833,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " permiten",
+    "startMs": 44469,
+    "endMs": 44845,
+    "timestampMs": 44657,
+    "confidence": null
+  },
+  {
+    "text": " observar",
+    "startMs": 44845,
+    "endMs": 45204,
+    "timestampMs": 45025,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 45204,
+    "endMs": 45401,
+    "timestampMs": 45303,
+    "confidence": null
+  },
+  {
+    "text": " comportamiento",
+    "startMs": 45401,
+    "endMs": 46047,
+    "timestampMs": 45724,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " del",
+    "startMs": 46047,
+    "endMs": 46424,
+    "timestampMs": 46236,
+    "confidence": null
+  },
+  {
+    "text": " sistema",
+    "startMs": 46424,
+    "endMs": 46657,
+    "timestampMs": 46541,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 46800,
+    "endMs": 47052,
+    "timestampMs": 46926,
+    "confidence": null
+  },
+  {
+    "text": " detectar",
+    "startMs": 47052,
+    "endMs": 47769,
+    "timestampMs": 47411,
+    "confidence": null
+  },
+  {
+    "text": " problemas.",
+    "startMs": 47769,
+    "endMs": 48594,
+    "timestampMs": 48182,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " El",
+    "startMs": 49305,
+    "endMs": 49643,
+    "timestampMs": 49474,
+    "confidence": null
+  },
+  {
+    "text": " objetivo",
+    "startMs": 49643,
+    "endMs": 50093,
+    "timestampMs": 49868,
+    "confidence": null
+  },
+  {
+    "text": " es",
+    "startMs": 50093,
+    "endMs": 50524,
+    "timestampMs": 50309,
+    "confidence": null
+  },
+  {
+    "text": " construir",
+    "startMs": 50524,
+    "endMs": 50768,
+    "timestampMs": 50646,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " aplicaciones",
+    "startMs": 50768,
+    "endMs": 51461,
+    "timestampMs": 51115,
+    "confidence": null
+  },
+  {
+    "text": " más",
+    "startMs": 51461,
+    "endMs": 51724,
+    "timestampMs": 51593,
+    "confidence": null
+  },
+  {
+    "text": " disponibles,",
+    "startMs": 51724,
+    "endMs": 52549,
+    "timestampMs": 52137,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " escalables",
+    "startMs": 52838,
+    "endMs": 53535,
+    "timestampMs": 53187,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 53631,
+    "endMs": 53775,
+    "timestampMs": 53703,
+    "confidence": null
+  },
+  {
+    "text": " resilientes.",
+    "startMs": 53967,
+    "endMs": 54783,
+    "timestampMs": 54375,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

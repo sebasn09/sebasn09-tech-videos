@@ -1,0 +1,17 @@
+¿Qué sucede cuando una aplicación llega a producción en la nube?
+Los contenedores empaquetan la aplicación
+junto con las dependencias necesarias para ejecutarla.
+Kubernetes permite administrar aplicaciones mediante unidades llamadas pods,
+que contienen| uno o varios contenedores.
+Los servicios
+proporcionan puntos de acceso estables
+y permiten distribuir| el tráfico entre diferentes| instancias de la aplicación.
+Cuando aumenta la demanda,
+el autoescalado
+puede incrementar automáticamente la cantidad de réplicas.
+Si una instancia falla,
+Kubernetes puede reemplazarla para recuperar el estado deseado.
+Mientras tanto,| los logs y las métricas
+permiten observar el comportamiento del sistema y detectar problemas.
+El objetivo es construir aplicaciones más disponibles,
+escalables y resilientes.

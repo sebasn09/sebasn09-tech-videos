@@ -19,7 +19,20 @@ export const MetricChart: React.FC<{
   /** Seconds covered by the horizontal axis. */
   readonly range: readonly [number, number];
   readonly now: number;
-}> = ({ x, y, width, height, label, value, threshold, range, now }) => {
+  /** Color of the threshold and what exceeds it. Amber means a failure. */
+  readonly limitColor?: string;
+}> = ({
+  x,
+  y,
+  width,
+  height,
+  label,
+  value,
+  threshold,
+  range,
+  now,
+  limitColor = COLORS.warning,
+}) => {
   const clipId = useId();
   const [start, end] = range;
   const toX = (time: number) => ((time - start) / (end - start)) * width;
@@ -55,7 +68,7 @@ export const MetricChart: React.FC<{
       </text>
       <path
         d={`M 0 ${limit} H ${width}`}
-        stroke={COLORS.warning}
+        stroke={limitColor}
         strokeWidth={3}
         strokeDasharray="12 12"
         opacity={0.7}
@@ -74,7 +87,7 @@ export const MetricChart: React.FC<{
         />
         <polyline
           points={points}
-          stroke={COLORS.warning}
+          stroke={limitColor}
           clipPath={`url(#${clipId}-bad)`}
         />
       </g>
@@ -82,7 +95,7 @@ export const MetricChart: React.FC<{
         cx={toX(last)}
         cy={toY(value(last))}
         r={11}
-        fill={failing ? COLORS.warning : COLORS.text}
+        fill={failing ? limitColor : COLORS.text}
       />
     </g>
   );
