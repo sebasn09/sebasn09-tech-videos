@@ -1,0 +1,863 @@
+[
+  {
+    "text": "¿Qué",
+    "startMs": 180,
+    "endMs": 400,
+    "timestampMs": 290,
+    "confidence": null
+  },
+  {
+    "text": " pasaría",
+    "startMs": 400,
+    "endMs": 840,
+    "timestampMs": 620,
+    "confidence": null
+  },
+  {
+    "text": " si",
+    "startMs": 840,
+    "endMs": 1060,
+    "timestampMs": 950,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 1060,
+    "endMs": 1380,
+    "timestampMs": 1220,
+    "confidence": null
+  },
+  {
+    "text": " vulnerabilidad",
+    "startMs": 1380,
+    "endMs": 2480,
+    "timestampMs": 1930,
+    "confidence": null
+  },
+  {
+    "text": " llegara",
+    "startMs": 2480,
+    "endMs": 2820,
+    "timestampMs": 2650,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 2820,
+    "endMs": 3180,
+    "timestampMs": 3000,
+    "confidence": null
+  },
+  {
+    "text": " producción",
+    "startMs": 3180,
+    "endMs": 3720,
+    "timestampMs": 3450,
+    "confidence": null
+  },
+  {
+    "text": " sin",
+    "startMs": 3720,
+    "endMs": 3920,
+    "timestampMs": 3820,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 3920,
+    "endMs": 4260,
+    "timestampMs": 4090,
+    "confidence": null
+  },
+  {
+    "text": " nadie",
+    "startMs": 4260,
+    "endMs": 4460,
+    "timestampMs": 4360,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 4460,
+    "endMs": 4740,
+    "timestampMs": 4600,
+    "confidence": null
+  },
+  {
+    "text": " detectara?",
+    "startMs": 4740,
+    "endMs": 5240,
+    "timestampMs": 4990,
+    "confidence": null
+  },
+  {
+    "text": " DEVSEC",
+    "startMs": 6240,
+    "endMs": 6900,
+    "timestampMs": 6570,
+    "confidence": null
+  },
+  {
+    "text": " OPS",
+    "startMs": 6900,
+    "endMs": 7640,
+    "timestampMs": 7270,
+    "confidence": null
+  },
+  {
+    "text": " integra",
+    "startMs": 7640,
+    "endMs": 8020,
+    "timestampMs": 7830,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 8020,
+    "endMs": 8420,
+    "timestampMs": 8220,
+    "confidence": null
+  },
+  {
+    "text": " seguridad",
+    "startMs": 8420,
+    "endMs": 8800,
+    "timestampMs": 8610,
+    "confidence": null
+  },
+  {
+    "text": " durante",
+    "startMs": 8800,
+    "endMs": 9260,
+    "timestampMs": 9030,
+    "confidence": null
+  },
+  {
+    "text": " todo",
+    "startMs": 9260,
+    "endMs": 9520,
+    "timestampMs": 9390,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 9520,
+    "endMs": 9720,
+    "timestampMs": 9620,
+    "confidence": null
+  },
+  {
+    "text": " ciclo",
+    "startMs": 9720,
+    "endMs": 9980,
+    "timestampMs": 9850,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 9980,
+    "endMs": 10400,
+    "timestampMs": 10190,
+    "confidence": null
+  },
+  {
+    "text": " desarrollo",
+    "startMs": 10400,
+    "endMs": 10660,
+    "timestampMs": 10530,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 10660,
+    "endMs": 10980,
+    "timestampMs": 10820,
+    "confidence": null
+  },
+  {
+    "text": " software.",
+    "startMs": 10980,
+    "endMs": 11240,
+    "timestampMs": 11110,
+    "confidence": null
+  },
+  {
+    "text": " El",
+    "startMs": 12160,
+    "endMs": 12360,
+    "timestampMs": 12260,
+    "confidence": null
+  },
+  {
+    "text": " análisis",
+    "startMs": 12360,
+    "endMs": 12940,
+    "timestampMs": 12650,
+    "confidence": null
+  },
+  {
+    "text": " estático,",
+    "startMs": 12940,
+    "endMs": 13580,
+    "timestampMs": 13260,
+    "confidence": null
+  },
+  {
+    "text": " conocido",
+    "startMs": 13820,
+    "endMs": 14420,
+    "timestampMs": 14120,
+    "confidence": null
+  },
+  {
+    "text": " como",
+    "startMs": 14420,
+    "endMs": 14960,
+    "timestampMs": 14690,
+    "confidence": null
+  },
+  {
+    "text": " C",
+    "startMs": 14960,
+    "endMs": 15020,
+    "timestampMs": 14990,
+    "confidence": null
+  },
+  {
+    "text": "-A",
+    "startMs": 15020,
+    "endMs": 15440,
+    "timestampMs": 15230,
+    "confidence": null
+  },
+  {
+    "text": "-S",
+    "startMs": 15440,
+    "endMs": 15780,
+    "timestampMs": 15610,
+    "confidence": null
+  },
+  {
+    "text": "-E",
+    "startMs": 15780,
+    "endMs": 16020,
+    "timestampMs": 15900,
+    "confidence": null
+  },
+  {
+    "text": "-T,",
+    "startMs": 16020,
+    "endMs": 16220,
+    "timestampMs": 16120,
+    "confidence": null
+  },
+  {
+    "text": " examina",
+    "startMs": 16820,
+    "endMs": 17280,
+    "timestampMs": 17050,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 17280,
+    "endMs": 17540,
+    "timestampMs": 17410,
+    "confidence": null
+  },
+  {
+    "text": " código",
+    "startMs": 17540,
+    "endMs": 17860,
+    "timestampMs": 17700,
+    "confidence": null
+  },
+  {
+    "text": " fuente",
+    "startMs": 17860,
+    "endMs": 18280,
+    "timestampMs": 18070,
+    "confidence": null
+  },
+  {
+    "text": " para",
+    "startMs": 18280,
+    "endMs": 18520,
+    "timestampMs": 18400,
+    "confidence": null
+  },
+  {
+    "text": " identificar",
+    "startMs": 18520,
+    "endMs": 19280,
+    "timestampMs": 18900,
+    "confidence": null
+  },
+  {
+    "text": " posibles",
+    "startMs": 19280,
+    "endMs": 19960,
+    "timestampMs": 19620,
+    "confidence": null
+  },
+  {
+    "text": " vulnerabilidades.",
+    "startMs": 19960,
+    "endMs": 20860,
+    "timestampMs": 20410,
+    "confidence": null
+  },
+  {
+    "text": " El",
+    "startMs": 21460,
+    "endMs": 21660,
+    "timestampMs": 21560,
+    "confidence": null
+  },
+  {
+    "text": " análisis",
+    "startMs": 21660,
+    "endMs": 22060,
+    "timestampMs": 21860,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 22060,
+    "endMs": 22280,
+    "timestampMs": 22170,
+    "confidence": null
+  },
+  {
+    "text": " composición",
+    "startMs": 22280,
+    "endMs": 22820,
+    "timestampMs": 22550,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 22820,
+    "endMs": 23220,
+    "timestampMs": 23020,
+    "confidence": null
+  },
+  {
+    "text": " software,",
+    "startMs": 23220,
+    "endMs": 23540,
+    "timestampMs": 23380,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 23840,
+    "endMs": 24360,
+    "timestampMs": 24100,
+    "confidence": null
+  },
+  {
+    "text": " S",
+    "startMs": 24360,
+    "endMs": 24480,
+    "timestampMs": 24420,
+    "confidence": null
+  },
+  {
+    "text": "-C",
+    "startMs": 24480,
+    "endMs": 25000,
+    "timestampMs": 24740,
+    "confidence": null
+  },
+  {
+    "text": "-A,",
+    "startMs": 25000,
+    "endMs": 25700,
+    "timestampMs": 25350,
+    "confidence": null
+  },
+  {
+    "text": " identifica",
+    "startMs": 25840,
+    "endMs": 26580,
+    "timestampMs": 26210,
+    "confidence": null
+  },
+  {
+    "text": " riesgos",
+    "startMs": 26580,
+    "endMs": 27020,
+    "timestampMs": 26800,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 27020,
+    "endMs": 27120,
+    "timestampMs": 27070,
+    "confidence": null
+  },
+  {
+    "text": " las",
+    "startMs": 27120,
+    "endMs": 27360,
+    "timestampMs": 27240,
+    "confidence": null
+  },
+  {
+    "text": " librerías",
+    "startMs": 27360,
+    "endMs": 28060,
+    "timestampMs": 27710,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 28060,
+    "endMs": 28360,
+    "timestampMs": 28210,
+    "confidence": null
+  },
+  {
+    "text": " dependencias",
+    "startMs": 28360,
+    "endMs": 29000,
+    "timestampMs": 28680,
+    "confidence": null
+  },
+  {
+    "text": " externas.",
+    "startMs": 29120,
+    "endMs": 30080,
+    "timestampMs": 29600,
+    "confidence": null
+  },
+  {
+    "text": " El",
+    "startMs": 30280,
+    "endMs": 30500,
+    "timestampMs": 30390,
+    "confidence": null
+  },
+  {
+    "text": " escaneo",
+    "startMs": 30500,
+    "endMs": 31000,
+    "timestampMs": 30750,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 31000,
+    "endMs": 31160,
+    "timestampMs": 31080,
+    "confidence": null
+  },
+  {
+    "text": " imágenes",
+    "startMs": 31160,
+    "endMs": 31920,
+    "timestampMs": 31540,
+    "confidence": null
+  },
+  {
+    "text": " Docker",
+    "startMs": 31920,
+    "endMs": 32640,
+    "timestampMs": 32280,
+    "confidence": null
+  },
+  {
+    "text": " permite",
+    "startMs": 32640,
+    "endMs": 33020,
+    "timestampMs": 32830,
+    "confidence": null
+  },
+  {
+    "text": " detectar",
+    "startMs": 33020,
+    "endMs": 33580,
+    "timestampMs": 33300,
+    "confidence": null
+  },
+  {
+    "text": " vulnerabilidades",
+    "startMs": 33580,
+    "endMs": 34560,
+    "timestampMs": 34070,
+    "confidence": null
+  },
+  {
+    "text": " conocidas",
+    "startMs": 34560,
+    "endMs": 35140,
+    "timestampMs": 34850,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 35140,
+    "endMs": 35260,
+    "timestampMs": 35200,
+    "confidence": null
+  },
+  {
+    "text": " los",
+    "startMs": 35260,
+    "endMs": 35520,
+    "timestampMs": 35390,
+    "confidence": null
+  },
+  {
+    "text": " contenedores.",
+    "startMs": 35520,
+    "endMs": 36000,
+    "timestampMs": 35760,
+    "confidence": null
+  },
+  {
+    "text": " La",
+    "startMs": 36920,
+    "endMs": 37100,
+    "timestampMs": 37010,
+    "confidence": null
+  },
+  {
+    "text": " detección",
+    "startMs": 37100,
+    "endMs": 37540,
+    "timestampMs": 37320,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 37540,
+    "endMs": 37820,
+    "timestampMs": 37680,
+    "confidence": null
+  },
+  {
+    "text": " secretos",
+    "startMs": 37820,
+    "endMs": 38660,
+    "timestampMs": 38240,
+    "confidence": null
+  },
+  {
+    "text": " ayuda",
+    "startMs": 38660,
+    "endMs": 38980,
+    "timestampMs": 38820,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 38980,
+    "endMs": 39440,
+    "timestampMs": 39210,
+    "confidence": null
+  },
+  {
+    "text": " encontrar",
+    "startMs": 39440,
+    "endMs": 39780,
+    "timestampMs": 39610,
+    "confidence": null
+  },
+  {
+    "text": " contraseñas,",
+    "startMs": 39780,
+    "endMs": 40780,
+    "timestampMs": 40280,
+    "confidence": null
+  },
+  {
+    "text": " tokens",
+    "startMs": 41060,
+    "endMs": 41760,
+    "timestampMs": 41410,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 41760,
+    "endMs": 42040,
+    "timestampMs": 41900,
+    "confidence": null
+  },
+  {
+    "text": " claves",
+    "startMs": 42040,
+    "endMs": 42420,
+    "timestampMs": 42230,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 42420,
+    "endMs": 42700,
+    "timestampMs": 42560,
+    "confidence": null
+  },
+  {
+    "text": " fueron",
+    "startMs": 42700,
+    "endMs": 43020,
+    "timestampMs": 42860,
+    "confidence": null
+  },
+  {
+    "text": " incluidos",
+    "startMs": 43020,
+    "endMs": 43800,
+    "timestampMs": 43410,
+    "confidence": null
+  },
+  {
+    "text": " accidentalmente",
+    "startMs": 43800,
+    "endMs": 44600,
+    "timestampMs": 44200,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 44600,
+    "endMs": 44720,
+    "timestampMs": 44660,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 44720,
+    "endMs": 45000,
+    "timestampMs": 44860,
+    "confidence": null
+  },
+  {
+    "text": " código.",
+    "startMs": 45000,
+    "endMs": 45000,
+    "timestampMs": 45000,
+    "confidence": null
+  },
+  {
+    "text": " Si",
+    "startMs": 45880,
+    "endMs": 46020,
+    "timestampMs": 45950,
+    "confidence": null
+  },
+  {
+    "text": " se",
+    "startMs": 46020,
+    "endMs": 46340,
+    "timestampMs": 46180,
+    "confidence": null
+  },
+  {
+    "text": " detecta",
+    "startMs": 46340,
+    "endMs": 46680,
+    "timestampMs": 46510,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 46680,
+    "endMs": 46880,
+    "timestampMs": 46780,
+    "confidence": null
+  },
+  {
+    "text": " riesgo",
+    "startMs": 46880,
+    "endMs": 47320,
+    "timestampMs": 47100,
+    "confidence": null
+  },
+  {
+    "text": " crítico,",
+    "startMs": 47320,
+    "endMs": 47920,
+    "timestampMs": 47620,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 48120,
+    "endMs": 48600,
+    "timestampMs": 48360,
+    "confidence": null
+  },
+  {
+    "text": " pipeline",
+    "startMs": 48600,
+    "endMs": 49160,
+    "timestampMs": 48880,
+    "confidence": null
+  },
+  {
+    "text": " puede",
+    "startMs": 49160,
+    "endMs": 49400,
+    "timestampMs": 49280,
+    "confidence": null
+  },
+  {
+    "text": " detener",
+    "startMs": 49400,
+    "endMs": 49800,
+    "timestampMs": 49600,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 49800,
+    "endMs": 49980,
+    "timestampMs": 49890,
+    "confidence": null
+  },
+  {
+    "text": " despliegue",
+    "startMs": 49980,
+    "endMs": 50720,
+    "timestampMs": 50350,
+    "confidence": null
+  },
+  {
+    "text": " hasta",
+    "startMs": 50720,
+    "endMs": 50920,
+    "timestampMs": 50820,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 50920,
+    "endMs": 51160,
+    "timestampMs": 51040,
+    "confidence": null
+  },
+  {
+    "text": " sea",
+    "startMs": 51160,
+    "endMs": 51460,
+    "timestampMs": 51310,
+    "confidence": null
+  },
+  {
+    "text": " corregido.",
+    "startMs": 51460,
+    "endMs": 52000,
+    "timestampMs": 51730,
+    "confidence": null
+  },
+  {
+    "text": " Porque",
+    "startMs": 52620,
+    "endMs": 52760,
+    "timestampMs": 52690,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 52760,
+    "endMs": 53180,
+    "timestampMs": 52970,
+    "confidence": null
+  },
+  {
+    "text": " seguridad",
+    "startMs": 53180,
+    "endMs": 53740,
+    "timestampMs": 53460,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 53740,
+    "endMs": 53940,
+    "timestampMs": 53840,
+    "confidence": null
+  },
+  {
+    "text": " debería",
+    "startMs": 53940,
+    "endMs": 54400,
+    "timestampMs": 54170,
+    "confidence": null
+  },
+  {
+    "text": " ser",
+    "startMs": 54400,
+    "endMs": 54580,
+    "timestampMs": 54490,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 54580,
+    "endMs": 54840,
+    "timestampMs": 54710,
+    "confidence": null
+  },
+  {
+    "text": " último",
+    "startMs": 54840,
+    "endMs": 55280,
+    "timestampMs": 55060,
+    "confidence": null
+  },
+  {
+    "text": " paso,",
+    "startMs": 55280,
+    "endMs": 55520,
+    "timestampMs": 55400,
+    "confidence": null
+  },
+  {
+    "text": " sino",
+    "startMs": 55880,
+    "endMs": 56280,
+    "timestampMs": 56080,
+    "confidence": null
+  },
+  {
+    "text": " parte",
+    "startMs": 56280,
+    "endMs": 56540,
+    "timestampMs": 56410,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 56540,
+    "endMs": 56740,
+    "timestampMs": 56640,
+    "confidence": null
+  },
+  {
+    "text": " todo",
+    "startMs": 56740,
+    "endMs": 56920,
+    "timestampMs": 56830,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 56920,
+    "endMs": 57000,
+    "timestampMs": 56960,
+    "confidence": null
+  },
+  {
+    "text": " proceso.",
+    "startMs": 57240,
+    "endMs": 57861,
+    "timestampMs": 57551,
+    "confidence": null
+  }
+]

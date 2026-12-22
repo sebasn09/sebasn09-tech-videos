@@ -13,12 +13,15 @@ export const Pipeline: React.FC<{
   readonly height: number;
   readonly stages: readonly string[];
   readonly run: number;
-}> = ({ x, y, width, height, stages, run }) => {
+  /** Stage that stops the pipeline, drawn in amber with a cross. */
+  readonly blockedStage?: number;
+}> = ({ x, y, width, height, stages, run, blockedStage }) => {
   const box = (width - GAP * (stages.length - 1)) / stages.length;
   return (
     <g transform={`translate(${x} ${y})`}>
       {stages.map((stage, i) => {
         const done = Math.min(1, Math.max(0, run - i));
+        const blocked = i === blockedStage;
         const left = i * (box + GAP);
         return (
           <g key={stage} transform={`translate(${left} 0)`}>
@@ -37,7 +40,9 @@ export const Pipeline: React.FC<{
               height={height}
               rx={20}
               fill={COLORS.surface}
-              stroke={done > 0 ? COLORS.text : COLORS.line}
+              stroke={
+                blocked ? COLORS.warning : done > 0 ? COLORS.text : COLORS.line
+              }
               strokeWidth={4}
             />
             <text
@@ -51,7 +56,14 @@ export const Pipeline: React.FC<{
             >
               {stage}
             </text>
-            {done === 1 ? (
+            {blocked ? (
+              <path
+                d={`M ${box / 2 - 16} ${height - 58} l 32 32 m 0 -32 l -32 32`}
+                stroke={COLORS.warning}
+                strokeWidth={9}
+                strokeLinecap="round"
+              />
+            ) : done === 1 ? (
               <path
                 d={`M ${box / 2 - 20} ${height - 42} l 14 14 l 26 -30`}
                 fill="none"

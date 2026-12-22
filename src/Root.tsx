@@ -2,6 +2,7 @@ import { Composition } from "remotion";
 import { Episode as Ep01 } from "./episodes/ep01-deployments/Episode";
 import { Episode as Ep02 } from "./episodes/ep02-testing-pyramid/Episode";
 import { Episode as Ep03 } from "./episodes/ep03-git-workflow/Episode";
+import { Episode as Ep04 } from "./episodes/ep04-devsecops/Episode";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -26,6 +27,14 @@ export const RemotionRoot: React.FC = () => {
         id="Ep03-GitWorkflow"
         component={Ep03}
         durationInFrames={1644}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Ep04-DevSecOps"
+        component={Ep04}
+        durationInFrames={1736}
         fps={30}
         width={1080}
         height={1920}

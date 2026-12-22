@@ -7,6 +7,8 @@
  * When a word was transcribed in pieces, write them after it: "end-to-end" is
  * split at its hyphens, and "APIs<A/P/IS>" is shown as "APIs". Each "/" is a
  * pause of the voice inside the word, so the line spans one more segment.
+ * "DevSecOps<DEVSEC+OPS>" joins pieces that were spoken without a pause.
+ * A "|" at the end of a word forces a page break after it.
  * "Por_qué" keeps two words together when they were transcribed as one.
  *
  * Usage: node scripts/build-captions.mjs <episode-dir> <audio-file>
@@ -88,21 +90,31 @@ let segmentIndex = 0;
 const captions = lines.flatMap((source) => {
   // Transcribed pieces of the line, grouped by the segment they belong to.
   const groups = [[]];
-  const words = source.split(/\s+/).map((raw) => {
+  const words = source.split(/\s+/).map((token) => {
+    const forced = token.endsWith("|");
+    const raw = forced ? token.slice(0, -1) : token;
     const [, text, spoken] = raw.match(PIECES) ?? [null, raw, null];
-    const pieces = (spoken?.split("/") ?? text.split("-")).map((part, i) => {
+    const parts = spoken
+      ? spoken.split("/").flatMap((group, g) =>
+          group.split("+").map((part, i) => ({
+            part,
+            afterPause: g > 0 && i === 0,
+          })),
+        )
+      : text.split("-").map((part) => ({ part, afterPause: false }));
+    const pieces = parts.map(({ part, afterPause }) => {
       const heard = whisper[index++];
       if (!heard || normalize(heard.text) !== normalize(part)) {
         console.warn(`Corrected "${heard?.text.trim()}" -> "${part}"`);
       }
-      if (spoken && i > 0) {
+      if (afterPause) {
         groups.push([]);
       }
       const piece = { startMs: heard.startMs, endMs: heard.endMs };
       groups.at(-1).push(piece);
       return piece;
     });
-    return { text: text.replaceAll("_", " "), pieces };
+    return { text: text.replaceAll("_", " "), pieces, forced };
   });
 
   // Fits the pieces of each group into the real limits of its segment.
@@ -114,6 +126,17 @@ const captions = lines.flatMap((source) => {
       piece.startMs = Math.round(segStart + (piece.startMs - from) * scale);
       piece.endMs = Math.round(segStart + (piece.endMs - from) * scale);
     }
+  }
+
+  // A last word without duration shares the time given to the previous one.
+  const [previous, final] = words.slice(-2);
+  if (final && final.pieces.at(-1).endMs === final.pieces[0].startMs) {
+    const from = previous.pieces.at(-1).startMs;
+    const { length } = previous.text;
+    const share = length / (length + final.text.length);
+    const cut = Math.round(from + (final.pieces[0].startMs - from) * share);
+    previous.pieces.at(-1).endMs = cut;
+    final.pieces[0].startMs = cut;
   }
 
   const line = words.map((word) => word.text).join(" ");
@@ -128,6 +151,7 @@ const captions = lines.flatMap((source) => {
     const next = last ? 0 : words[i + 1].text.length;
     const breakAfter =
       last ||
+      word.forced ||
       (page < pages &&
         !NO_BREAK_AFTER.has(word.text.toLowerCase()) &&
         length + next / 2 >= target * page);

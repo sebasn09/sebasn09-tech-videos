@@ -1,0 +1,18 @@
+¿Qué pasaría si una vulnerabilidad llegara a producción sin que nadie la detectara?
+DevSecOps<DEVSEC+OPS>
+integra la seguridad durante todo el ciclo de desarrollo de software.
+El análisis estático,
+conocido como SAST,<C+A+S+E+T>
+examina el código fuente para identificar posibles vulnerabilidades.
+El análisis de composición de software,
+o SCA,<S+C+A>
+identifica riesgos en las librerías y dependencias externas.
+El escaneo de imágenes Docker
+permite detectar vulnerabilidades conocidas en los contenedores.
+La detección de secretos ayuda a encontrar contraseñas,
+tokens
+y claves que fueron incluidos accidentalmente en el código.
+Si se detecta un riesgo crítico,
+el pipeline
+puede detener el despliegue hasta que sea corregido.
+Porque la seguridad no debería ser el último paso,| sino parte de todo el proceso.
