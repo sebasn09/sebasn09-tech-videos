@@ -1,0 +1,16 @@
+¿Cómo pueden varios desarrolladores trabajar sobre el mismo proyecto
+sin interferir entre ellos?
+Existen diferentes modelos de colaboración con Git.
+Git_Flow
+organiza el desarrollo mediante ramas especializadas,
+como main,
+develop, feature,
+release y hotfix.
+Cada una cumple una función dentro del ciclo de desarrollo.
+Trunk-Based Development propone mantener una rama principal e integrar pequeños cambios con frecuencia,
+utilizando ramas de corta duración cuando sea necesario.
+Esto ayuda a reducir las divergencias y facilita la integración continua.
+Ambos enfoques pueden utilizar Pull Requests,
+revisiones de código y pruebas automatizadas.
+La mejor estrategia depende del equipo,
+la frecuencia de entrega y las necesidades del proyecto.

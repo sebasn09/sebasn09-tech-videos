@@ -61,7 +61,8 @@ for (const [start, end] of silences) {
   }
   cursor = end;
 }
-if (whisper.at(-1).endMs > cursor) {
+// A few milliseconds after the last silence are only rounding, not speech.
+if (whisper.at(-1).endMs > cursor + 50) {
   segments.push([cursor, whisper.at(-1).endMs]);
 }
 const PIECES = /^(.*)<(.+)>$/;
@@ -134,7 +135,9 @@ const captions = lines.flatMap((source) => {
       page++;
     }
     const { startMs } = word.pieces[0];
-    const { endMs } = word.pieces.at(-1);
+    // A very short word can be transcribed without duration.
+    const end = word.pieces.at(-1).endMs;
+    const endMs = end > startMs || last ? end : words[i + 1].pieces[0].startMs;
     return {
       text: ` ${word.text}`,
       startMs,

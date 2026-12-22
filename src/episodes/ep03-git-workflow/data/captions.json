@@ -1,0 +1,751 @@
+[
+  {
+    "text": " ¿Cómo",
+    "startMs": 280,
+    "endMs": 622,
+    "timestampMs": 451,
+    "confidence": null
+  },
+  {
+    "text": " pueden",
+    "startMs": 622,
+    "endMs": 1002,
+    "timestampMs": 812,
+    "confidence": null
+  },
+  {
+    "text": " varios",
+    "startMs": 1002,
+    "endMs": 1401,
+    "timestampMs": 1202,
+    "confidence": null
+  },
+  {
+    "text": " desarrolladores",
+    "startMs": 1401,
+    "endMs": 2142,
+    "timestampMs": 1772,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " trabajar",
+    "startMs": 2142,
+    "endMs": 2560,
+    "timestampMs": 2351,
+    "confidence": null
+  },
+  {
+    "text": " sobre",
+    "startMs": 2560,
+    "endMs": 2750,
+    "timestampMs": 2655,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 2750,
+    "endMs": 3035,
+    "timestampMs": 2893,
+    "confidence": null
+  },
+  {
+    "text": " mismo",
+    "startMs": 3035,
+    "endMs": 3529,
+    "timestampMs": 3282,
+    "confidence": null
+  },
+  {
+    "text": " proyecto",
+    "startMs": 3529,
+    "endMs": 3813,
+    "timestampMs": 3671,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " sin",
+    "startMs": 4072,
+    "endMs": 4457,
+    "timestampMs": 4265,
+    "confidence": null
+  },
+  {
+    "text": " interferir",
+    "startMs": 4457,
+    "endMs": 4879,
+    "timestampMs": 4668,
+    "confidence": null
+  },
+  {
+    "text": " entre",
+    "startMs": 4879,
+    "endMs": 5282,
+    "timestampMs": 5081,
+    "confidence": null
+  },
+  {
+    "text": " ellos?",
+    "startMs": 5282,
+    "endMs": 5724,
+    "timestampMs": 5503,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Existen",
+    "startMs": 6582,
+    "endMs": 7159,
+    "timestampMs": 6871,
+    "confidence": null
+  },
+  {
+    "text": " diferentes",
+    "startMs": 7159,
+    "endMs": 7695,
+    "timestampMs": 7427,
+    "confidence": null
+  },
+  {
+    "text": " modelos",
+    "startMs": 7695,
+    "endMs": 8045,
+    "timestampMs": 7870,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " de",
+    "startMs": 8045,
+    "endMs": 8272,
+    "timestampMs": 8159,
+    "confidence": null
+  },
+  {
+    "text": " colaboración",
+    "startMs": 8272,
+    "endMs": 8951,
+    "timestampMs": 8612,
+    "confidence": null
+  },
+  {
+    "text": " con",
+    "startMs": 8951,
+    "endMs": 9137,
+    "timestampMs": 9044,
+    "confidence": null
+  },
+  {
+    "text": " Git.",
+    "startMs": 9137,
+    "endMs": 9405,
+    "timestampMs": 9271,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Git Flow",
+    "startMs": 10157,
+    "endMs": 10820,
+    "timestampMs": 10489,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " organiza",
+    "startMs": 11077,
+    "endMs": 11443,
+    "timestampMs": 11260,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 11443,
+    "endMs": 11895,
+    "timestampMs": 11669,
+    "confidence": null
+  },
+  {
+    "text": " desarrollo",
+    "startMs": 11895,
+    "endMs": 12304,
+    "timestampMs": 12100,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " mediante",
+    "startMs": 12304,
+    "endMs": 12842,
+    "timestampMs": 12573,
+    "confidence": null
+  },
+  {
+    "text": " ramas",
+    "startMs": 12842,
+    "endMs": 13293,
+    "timestampMs": 13068,
+    "confidence": null
+  },
+  {
+    "text": " especializadas,",
+    "startMs": 13293,
+    "endMs": 14154,
+    "timestampMs": 13724,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " como",
+    "startMs": 14649,
+    "endMs": 15169,
+    "timestampMs": 14909,
+    "confidence": null
+  },
+  {
+    "text": " main,",
+    "startMs": 15169,
+    "endMs": 15575,
+    "timestampMs": 15372,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " develop,",
+    "startMs": 15866,
+    "endMs": 16669,
+    "timestampMs": 16268,
+    "confidence": null
+  },
+  {
+    "text": " feature,",
+    "startMs": 16767,
+    "endMs": 17472,
+    "timestampMs": 17120,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " release",
+    "startMs": 17761,
+    "endMs": 18411,
+    "timestampMs": 18086,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 18411,
+    "endMs": 18724,
+    "timestampMs": 18568,
+    "confidence": null
+  },
+  {
+    "text": " hotfix.",
+    "startMs": 18724,
+    "endMs": 19398,
+    "timestampMs": 19061,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Cada",
+    "startMs": 20004,
+    "endMs": 20330,
+    "timestampMs": 20167,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 20330,
+    "endMs": 20752,
+    "timestampMs": 20541,
+    "confidence": null
+  },
+  {
+    "text": " cumple",
+    "startMs": 20752,
+    "endMs": 21096,
+    "timestampMs": 20924,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 21096,
+    "endMs": 21441,
+    "timestampMs": 21269,
+    "confidence": null
+  },
+  {
+    "text": " función",
+    "startMs": 21441,
+    "endMs": 21863,
+    "timestampMs": 21652,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " dentro",
+    "startMs": 21863,
+    "endMs": 22208,
+    "timestampMs": 22036,
+    "confidence": null
+  },
+  {
+    "text": " del",
+    "startMs": 22208,
+    "endMs": 22457,
+    "timestampMs": 22333,
+    "confidence": null
+  },
+  {
+    "text": " ciclo",
+    "startMs": 22457,
+    "endMs": 22706,
+    "timestampMs": 22582,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 22706,
+    "endMs": 23128,
+    "timestampMs": 22917,
+    "confidence": null
+  },
+  {
+    "text": " desarrollo.",
+    "startMs": 23128,
+    "endMs": 23683,
+    "timestampMs": 23406,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Trunk-Based",
+    "startMs": 24825,
+    "endMs": 25888,
+    "timestampMs": 25357,
+    "confidence": null
+  },
+  {
+    "text": " Development",
+    "startMs": 25888,
+    "endMs": 26507,
+    "timestampMs": 26198,
+    "confidence": null
+  },
+  {
+    "text": " propone",
+    "startMs": 26507,
+    "endMs": 27067,
+    "timestampMs": 26787,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " mantener",
+    "startMs": 27067,
+    "endMs": 27357,
+    "timestampMs": 27212,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 27357,
+    "endMs": 27551,
+    "timestampMs": 27454,
+    "confidence": null
+  },
+  {
+    "text": " rama",
+    "startMs": 27551,
+    "endMs": 28092,
+    "timestampMs": 27822,
+    "confidence": null
+  },
+  {
+    "text": " principal",
+    "startMs": 28092,
+    "endMs": 28575,
+    "timestampMs": 28334,
+    "confidence": null
+  },
+  {
+    "text": " e",
+    "startMs": 28575,
+    "endMs": 28846,
+    "timestampMs": 28711,
+    "confidence": null
+  },
+  {
+    "text": " integrar",
+    "startMs": 28846,
+    "endMs": 29310,
+    "timestampMs": 29078,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " pequeños",
+    "startMs": 29310,
+    "endMs": 29832,
+    "timestampMs": 29571,
+    "confidence": null
+  },
+  {
+    "text": " cambios",
+    "startMs": 29832,
+    "endMs": 30160,
+    "timestampMs": 29996,
+    "confidence": null
+  },
+  {
+    "text": " con",
+    "startMs": 30160,
+    "endMs": 30334,
+    "timestampMs": 30247,
+    "confidence": null
+  },
+  {
+    "text": " frecuencia,",
+    "startMs": 30334,
+    "endMs": 31204,
+    "timestampMs": 30769,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " utilizando",
+    "startMs": 31550,
+    "endMs": 32084,
+    "timestampMs": 31817,
+    "confidence": null
+  },
+  {
+    "text": " ramas",
+    "startMs": 32084,
+    "endMs": 32335,
+    "timestampMs": 32210,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 32335,
+    "endMs": 32535,
+    "timestampMs": 32435,
+    "confidence": null
+  },
+  {
+    "text": " corta",
+    "startMs": 32535,
+    "endMs": 32769,
+    "timestampMs": 32652,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " duración",
+    "startMs": 32769,
+    "endMs": 33354,
+    "timestampMs": 33062,
+    "confidence": null
+  },
+  {
+    "text": " cuando",
+    "startMs": 33354,
+    "endMs": 33688,
+    "timestampMs": 33521,
+    "confidence": null
+  },
+  {
+    "text": " sea",
+    "startMs": 33688,
+    "endMs": 34222,
+    "timestampMs": 33955,
+    "confidence": null
+  },
+  {
+    "text": " necesario.",
+    "startMs": 34222,
+    "endMs": 35158,
+    "timestampMs": 34690,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Esto",
+    "startMs": 36137,
+    "endMs": 36574,
+    "timestampMs": 36356,
+    "confidence": null
+  },
+  {
+    "text": " ayuda",
+    "startMs": 36574,
+    "endMs": 36830,
+    "timestampMs": 36702,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 36830,
+    "endMs": 37012,
+    "timestampMs": 36921,
+    "confidence": null
+  },
+  {
+    "text": " reducir",
+    "startMs": 37012,
+    "endMs": 37395,
+    "timestampMs": 37204,
+    "confidence": null
+  },
+  {
+    "text": " las",
+    "startMs": 37395,
+    "endMs": 37559,
+    "timestampMs": 37477,
+    "confidence": null
+  },
+  {
+    "text": " divergencias",
+    "startMs": 37559,
+    "endMs": 38379,
+    "timestampMs": 37969,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " y",
+    "startMs": 38379,
+    "endMs": 38635,
+    "timestampMs": 38507,
+    "confidence": null
+  },
+  {
+    "text": " facilita",
+    "startMs": 38635,
+    "endMs": 38999,
+    "timestampMs": 38817,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 38999,
+    "endMs": 39054,
+    "timestampMs": 39027,
+    "confidence": null
+  },
+  {
+    "text": " integración",
+    "startMs": 39200,
+    "endMs": 39947,
+    "timestampMs": 39574,
+    "confidence": null
+  },
+  {
+    "text": " continua.",
+    "startMs": 39947,
+    "endMs": 40877,
+    "timestampMs": 40412,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Ambos",
+    "startMs": 41690,
+    "endMs": 42046,
+    "timestampMs": 41868,
+    "confidence": null
+  },
+  {
+    "text": " enfoques",
+    "startMs": 42046,
+    "endMs": 42798,
+    "timestampMs": 42422,
+    "confidence": null
+  },
+  {
+    "text": " pueden",
+    "startMs": 42798,
+    "endMs": 43254,
+    "timestampMs": 43026,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " utilizar",
+    "startMs": 43254,
+    "endMs": 43808,
+    "timestampMs": 43531,
+    "confidence": null
+  },
+  {
+    "text": " Pull",
+    "startMs": 43808,
+    "endMs": 44422,
+    "timestampMs": 44115,
+    "confidence": null
+  },
+  {
+    "text": " Requests,",
+    "startMs": 44422,
+    "endMs": 44719,
+    "timestampMs": 44571,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " revisiones",
+    "startMs": 44995,
+    "endMs": 45381,
+    "timestampMs": 45188,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 45381,
+    "endMs": 45767,
+    "timestampMs": 45574,
+    "confidence": null
+  },
+  {
+    "text": " código",
+    "startMs": 45767,
+    "endMs": 46239,
+    "timestampMs": 46003,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 46239,
+    "endMs": 46540,
+    "timestampMs": 46390,
+    "confidence": null
+  },
+  {
+    "text": " pruebas",
+    "startMs": 46540,
+    "endMs": 47054,
+    "timestampMs": 46797,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " automatizadas.",
+    "startMs": 47054,
+    "endMs": 47891,
+    "timestampMs": 47473,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " La",
+    "startMs": 48538,
+    "endMs": 48759,
+    "timestampMs": 48649,
+    "confidence": null
+  },
+  {
+    "text": " mejor",
+    "startMs": 48759,
+    "endMs": 48998,
+    "timestampMs": 48879,
+    "confidence": null
+  },
+  {
+    "text": " estrategia",
+    "startMs": 48998,
+    "endMs": 49844,
+    "timestampMs": 49421,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " depende",
+    "startMs": 49844,
+    "endMs": 50119,
+    "timestampMs": 49982,
+    "confidence": null
+  },
+  {
+    "text": " del",
+    "startMs": 50119,
+    "endMs": 50414,
+    "timestampMs": 50267,
+    "confidence": null
+  },
+  {
+    "text": " equipo,",
+    "startMs": 50414,
+    "endMs": 50873,
+    "timestampMs": 50644,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " la",
+    "startMs": 51200,
+    "endMs": 51392,
+    "timestampMs": 51296,
+    "confidence": null
+  },
+  {
+    "text": " frecuencia",
+    "startMs": 51392,
+    "endMs": 51833,
+    "timestampMs": 51613,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 51833,
+    "endMs": 52121,
+    "timestampMs": 51977,
+    "confidence": null
+  },
+  {
+    "text": " entrega",
+    "startMs": 52121,
+    "endMs": 52620,
+    "timestampMs": 52371,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 52620,
+    "endMs": 52774,
+    "timestampMs": 52697,
+    "confidence": null
+  },
+  {
+    "text": " las",
+    "startMs": 52774,
+    "endMs": 53023,
+    "timestampMs": 52899,
+    "confidence": null
+  },
+  {
+    "text": " necesidades",
+    "startMs": 53023,
+    "endMs": 53637,
+    "timestampMs": 53330,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " del",
+    "startMs": 53637,
+    "endMs": 53925,
+    "timestampMs": 53781,
+    "confidence": null
+  },
+  {
+    "text": " proyecto.",
+    "startMs": 53925,
+    "endMs": 54519,
+    "timestampMs": 54222,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]
