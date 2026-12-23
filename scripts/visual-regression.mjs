@@ -31,7 +31,11 @@ const { values: options, positionals } = parseArgs({
     fresh: { type: "boolean", default: false },
   },
 });
-const episodes = selectEpisodes(positionals);
+// A new episode has no frames until it is finished and tagged.
+const episodes = selectEpisodes(positionals).filter((e) => e.regressionFrames);
+if (episodes.length === 0) {
+  stop(`${positionals.join(", ")}: without regressionFrames in episodes.mjs.`);
+}
 
 const workDir = path.join(root, ".regression");
 

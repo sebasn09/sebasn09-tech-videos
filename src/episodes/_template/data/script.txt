@@ -1,0 +1,2 @@
+One line for each spoken segment,
+split where the voice pauses.

@@ -42,6 +42,9 @@ The lists are in `scripts/episodes.mjs`. Every scene has at least two frames.
 | EP04    | 33     | Every 55 frames from 10, plus the last one    |
 | EP05    | 31     | Every 55 frames from 10, plus the last one    |
 
+A new episode does not exist in `v0.5.0`, so it has no list until it is finished.
+See [New episode](new-episode.md#7-protect-it).
+
 ## Limits
 
 - It is a sample: 151 of 8,171 frames. A change that only affects other frames
@@ -49,6 +52,8 @@ The lists are in `scripts/episodes.mjs`. Every scene has at least two frames.
 - It does not check the audio or the encoding of the final MP4.
 - Both sides use the installed dependencies. To see the effect of an upgrade,
   render the reference before upgrading and do not use `--fresh` afterwards.
+- Do not run it at the same time as `build` or `render`: they share a cache, and one
+  of them can fail.
 - Images from different machines are not comparable, so they are not shared.
 
 ## Captions

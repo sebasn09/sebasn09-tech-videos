@@ -16,6 +16,7 @@ const every = (step, last) => {
  *   - regressionFrames  frames compared by scripts/visual-regression.mjs. The
  *                       ones of EP01 and EP02 were chosen by hand; the others
  *                       are regular samples. All of them cover every scene.
+ *                       Omit them until the episode is finished and tagged.
  */
 export const EPISODES = [
   {

@@ -4,5 +4,6 @@
 # Never converted.
 *.mp3 binary
 *.mp4 binary
+*.jpg binary
 *.png binary
 *.woff2 binary
