@@ -2,7 +2,9 @@
  * Combines three sources into the final captions of an episode:
  *   - data/script.txt        exact wording, one line per spoken segment (split at pauses)
  *   - data/whisper-raw.json  relative timing of the words inside each segment
- *   - the audio file         real pauses, used to anchor each segment
+ *   - the audio file         real pauses, used to anchor each segment. They are
+ *                            saved in data/pauses.json, which replaces the audio
+ *                            in a clone without the narrations
  *
  * When a word was transcribed in pieces, write them after it: "end-to-end" is
  * split at its hyphens, and "APIs<A/P/IS>" is shown as "APIs". Each "/" is a
@@ -16,13 +18,15 @@
  * Usage: node scripts/build-captions.mjs <episode-id>   e.g. ep02
  *        node scripts/build-captions.mjs --check [episode-id]
  * With --check nothing is written: it fails if captions.json would change.
- * Requires ffmpeg in the PATH.
+ * Requires ffmpeg in the PATH, unless there is no narration.
  */
 import { spawnSync } from "node:child_process";
-import { readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { findVoice } from "./audio.mjs";
 import { EPISODES, selectEpisodes } from "./episodes.mjs";
+import { root } from "./remotion.mjs";
 
 const MAX_CHARS_PER_PAGE = 38;
 /** Words that should not be left hanging at the end of a page. */
@@ -52,8 +56,6 @@ if (ids.length === 0) {
 }
 
 const [episode] = selectEpisodes(ids);
-const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
-const audioFile = path.join(root, episode.captionsAudio);
 const dataDir = path.join(root, episode.dir, "data");
 const lines = readFileSync(path.join(dataDir, "script.txt"), "utf8")
   .split(/\r?\n/)
@@ -63,19 +65,41 @@ const whisper = JSON.parse(
   readFileSync(path.join(dataDir, "whisper-raw.json"), "utf8"),
 );
 
-const { stderr, status } = spawnSync(
-  "ffmpeg",
-  // prettier-ignore
-  ["-hide_banner", "-nostdin", "-i", audioFile, "-af", "silencedetect=noise=-35dB:d=0.25", "-f", "null", "-"],
-  { encoding: "utf8" },
-);
-if (status !== 0) {
-  throw new Error(`ffmpeg failed:\n${stderr}`);
-}
+/** Length and pauses of a recording, in seconds. */
+const measurePauses = (file) => {
+  const { stderr, status, error } = spawnSync(
+    "ffmpeg",
+    // prettier-ignore
+    ["-hide_banner", "-nostdin", "-i", path.join(root, file), "-af", "silencedetect=noise=-35dB:d=0.25", "-f", "null", "-"],
+    { encoding: "utf8" },
+  );
+  if (error || status !== 0) {
+    throw new Error(`ffmpeg failed:\n${error ?? stderr}`);
+  }
+  const [, h, m, s] = stderr.match(/Duration: (\d+):(\d+):([\d.]+)/);
+  return {
+    seconds: Number(h) * 3600 + Number(m) * 60 + Number(s),
+    pauses: [
+      ...stderr.matchAll(
+        /silence_start: ([\d.]+)[\s\S]*?silence_end: ([\d.]+)/g,
+      ),
+    ].map(([, start, end]) => [Number(start), Number(end)]),
+  };
+};
 
-const silences = [
-  ...stderr.matchAll(/silence_start: ([\d.]+)[\s\S]*?silence_end: ([\d.]+)/g),
-].map((m) => [Number(m[1]) * 1000, Number(m[2]) * 1000]);
+const pausesFile = path.join(dataDir, "pauses.json");
+const voice = findVoice([episode.captionsAudio, episode.audio]);
+if (!voice && !existsSync(pausesFile)) {
+  throw new Error(`${episode.id} has neither a narration nor pauses.json.`);
+}
+const saved = existsSync(pausesFile)
+  ? JSON.parse(readFileSync(pausesFile, "utf8"))
+  : null;
+const measured = voice ? measurePauses(voice) : saved;
+const silences = measured.pauses.map(([start, end]) => [
+  start * 1000,
+  end * 1000,
+]);
 
 const segments = [];
 let cursor = whisper[0].startMs;
@@ -202,14 +226,24 @@ if (index !== whisper.length) {
 const output = path.join(dataDir, "captions.json");
 const json = JSON.stringify(captions, null, 2) + "\n";
 if (check) {
-  const same = readFileSync(output, "utf8").replaceAll("\r\n", "\n") === json;
+  const same =
+    readFileSync(output, "utf8").replaceAll("\r\n", "\n") === json &&
+    JSON.stringify(saved) === JSON.stringify(measured);
   console.log(
-    `${episode.id}: ${same ? "identical" : "DIFFERENT"} (${captions.length} words, ${episode.captionsAudio})`,
+    `${episode.id}: ${same ? "identical" : "DIFFERENT"} (${captions.length} words, ${voice ?? "saved pauses, without narration"})`,
   );
   process.exit(same ? 0 : 1);
 }
 
 writeFileSync(output, json);
+if (voice) {
+  // One pause per line, as Prettier leaves it.
+  const rows = measured.pauses.map(([start, end]) => `    [${start}, ${end}]`);
+  writeFileSync(
+    pausesFile,
+    `{\n  "seconds": ${measured.seconds},\n  "pauses": [\n${rows.join(",\n")}\n  ]\n}\n`,
+  );
+}
 corrections.forEach((correction) => console.warn(correction));
 let text = "";
 for (const c of captions) {

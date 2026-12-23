@@ -21,8 +21,9 @@ All of them are 1080x1920 at 30 fps.
 | 04  | `Ep04-DevSecOps`      | DevSecOps             | SAST, SCA, image scanning, secret detection and the security gate        | 58 s   |
 | 05  | `Ep05-Kubernetes`     | Kubernetes            | Containers, pods, services, autoscaling, recovery and observability      | 55 s   |
 
-The rendered videos are not in the repository. They can be generated with
-`npm run render`.
+The narrations and the finished videos are not in the repository. Without them the
+project still opens, and renders the same images with silence: see
+[Audio](docs/audio.md).
 
 ## Features
 
@@ -34,6 +35,8 @@ The rendered videos are not in the repository. They can be generated with
   Reels and Shorts.
 - **Visual regression.** 151 frames of the five episodes are compared, byte by byte,
   with a tagged version.
+- **Works without the private audio.** A clone makes its own silent placeholders, and
+  demo renders are kept apart from production ones.
 - **Reproducible output.** The render settings, the audio filters and the
   dependency versions are fixed in the repository.
 
@@ -71,7 +74,7 @@ src/components/       Shared diagrams, captions and animation helpers
 src/episodes/         One folder per episode, and _template
 scripts/              Rendering, audio, captions and regression
 tools/transcription/  Optional package with Whisper
-public/               Narrations, fonts and logo
+public/               Fonts, logo and local audio (not in Git)
 docs/                 Guides
 ```
 
@@ -96,7 +99,7 @@ flowchart LR
 Requirements:
 
 - **Node.js** `^20.19.0`, `^22.13.0` or `>=24`.
-- **ffmpeg** in the PATH, only for the audio and caption commands.
+- **ffmpeg** in the PATH, only to work with a narration: levelling and captions.
 - **Git** with the tags of the repository, only for the visual regression.
 
 From the root of the repository:
@@ -104,28 +107,40 @@ From the root of the repository:
 ```console
 npm ci
 npx remotion browser ensure
+npm run audio:setup
+npm run dev
 ```
 
-The second command downloads the headless browser that Remotion uses to render.
+The second command downloads the headless browser that Remotion uses to render. The
+third makes silent files in place of the private narrations, and never replaces an
+existing one. The last opens Remotion Studio. To render a video with silence:
+
+```console
+npm run render -- --demo ep01
+```
+
 Whisper is not installed: it is only needed to transcribe a new narration.
 
 ## Commands
 
-| Command                               | What it does                                                  |
-| ------------------------------------- | ------------------------------------------------------------- |
-| `npm run dev`                         | Opens Remotion Studio to preview the episodes                 |
-| `npm run render -- ep01`              | Renders one or more episodes to `out/`; `--all` for every one |
-| `npm run audio:level -- public/x.mp3` | Makes a levelled copy, `public/x-leveled.mp3`                 |
-| `npm run transcribe -- ep01`          | Transcribes a narration on the GPU (optional package)         |
-| `npm run captions -- ep01`            | Builds the captions of an episode                             |
-| `npm run captions:check`              | Fails if any captions would change                            |
-| `npm run regression`                  | Compares the episodes with `v0.5.0`                           |
-| `npm run lint`                        | ESLint and TypeScript                                         |
-| `npm run format:check`                | Prettier                                                      |
-| `npm run build`                       | Bundles the project, without rendering                        |
+| Command                               | What it does                                                   |
+| ------------------------------------- | -------------------------------------------------------------- |
+| `npm run dev`                         | Opens Remotion Studio to preview the episodes                  |
+| `npm run render -- --demo ep01`       | Demo with silence, to `out/<name>-demo.mp4`                    |
+| `npm run render -- ep01`              | Production, to `out/<name>.mp4`. Needs a narration             |
+| `npm run audio:setup`                 | Makes the missing silent files and shows what each episode has |
+| `npm run audio:level -- public/x.mp3` | Makes a levelled copy, `public/x-leveled.mp3`                  |
+| `npm run transcribe -- ep01`          | Transcribes a narration on the GPU (optional package)          |
+| `npm run captions -- ep01`            | Builds the captions of an episode                              |
+| `npm run captions:check`              | Fails if any captions would change                             |
+| `npm run regression`                  | Compares the episodes with `v0.5.0`                            |
+| `npm run lint`                        | ESLint and TypeScript                                          |
+| `npm run format:check`                | Prettier                                                       |
+| `npm run build`                       | Bundles the project, without rendering                         |
 
-`render`, `audio:level` and `transcribe` do not replace an existing file unless they
-get `--force`. The transcription package is installed on its own:
+Both renders accept several episodes or `--all`. `render` and `transcribe` replace an
+existing result only with `--force`; no command replaces a narration. The
+transcription package is installed on its own:
 
 ```console
 npm ci --prefix tools/transcription
@@ -133,6 +148,8 @@ npm ci --prefix tools/transcription
 
 ## Guides
 
+- [Audio](docs/audio.md): silence, demo and production, your own narration, and what can
+  be checked without the originals.
 - [New episode](docs/new-episode.md): from the template to the final video.
 - [Visual regression](docs/visual-regression.md): usage, selected frames and limits.
 - [Transcription](tools/transcription/README.md): installation and security advisories.
@@ -155,7 +172,8 @@ npm ci --prefix tools/transcription
 ## Credits
 
 - **Narration:** synthetic voice generated with [ElevenLabs](https://elevenlabs.io)
-  during a paid promotional subscription.
+  during a paid promotional subscription. Not
+  included in the repository.
 - **Logo:** created with the help of ChatGPT for the SebasN09 personal brand.
 - **Fonts:** [Inter](https://github.com/rsms/inter) and
   [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono), under the SIL Open Font
@@ -168,8 +186,7 @@ affiliated with them.
 
 ## License
 
-No licence has been granted yet, so all rights are reserved for now. The code, the
-visual identity and the narrations will be covered separately, and third-party
-resources keep their own licences. Remotion has
-[its own licence](https://www.remotion.dev/docs/license), and some companies need a paid
-one to use it.
+The source code and the documentation are under the [MIT License](LICENSE). The logo,
+the SebasN09 identity, the scripts and the narrations are **not**: all rights are
+reserved. Fonts and dependencies keep their own licences, and some companies need a
+paid licence to use Remotion. See [NOTICE.md](NOTICE.md).

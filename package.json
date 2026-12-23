@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Vertical videos about software engineering, made as code with Remotion and React",
   "repository": {},
-  "license": "UNLICENSED",
+  "license": "MIT",
   "engines": {
     "node": "^20.19.0 || ^22.13.0 || >=24"
   },
@@ -32,6 +32,7 @@
     "lint": "eslint src scripts && tsc",
     "format:check": "prettier --check .",
     "render": "node scripts/render.mjs",
+    "audio:setup": "node scripts/audio-setup.mjs",
     "audio:level": "node scripts/level-audio.mjs",
     "transcribe": "node scripts/transcribe.mjs",
     "captions": "node scripts/build-captions.mjs",

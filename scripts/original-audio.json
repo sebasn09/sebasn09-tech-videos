@@ -1,0 +1,11 @@
+{
+  "public/audio.mp3": "062fac1224d5c62c24057761287b9b88d5049e17925fb685fbae1b9e51ddc388",
+  "public/ep02-testing-pyramid-leveled.mp3": "7d2865417342b4079370b32e1a9b74c8e4b5df3944cc44554b7da678bcaaa7b7",
+  "public/ep02-testing-pyramid.mp3": "5e0afb8664bf48def996ded0d0fe4d92655eb4d5d42df7a21e0a30e5a76da120",
+  "public/ep03-git-workflow-leveled.mp3": "6c6c5b33278d886d1b534f2f7dbae21bbf3278e5cf030a3ecf91842801058fe1",
+  "public/ep03-git-workflow.mp3": "960fd5f72613b765b51b1a24185767049a93f6416cf909f9d5236458871fd5e0",
+  "public/ep04-devsecops-leveled.mp3": "1edc7d006e355ec12f0c9dec2d34a4fbc1156af0cd5d1e0f86f16714dba89cc4",
+  "public/ep04-devsecops.mp3": "d701bff9b6b1ec3632b350fd8a46b7b6f7791f9cbf90e9036f7650c97d65d14c",
+  "public/ep05-kubernetes-leveled.mp3": "48607b372ad4869dcd30c95b90d5f4ff201be3664934f1307a2ef35c5af5fc5b",
+  "public/ep05-kubernetes.mp3": "77b52b0341220cc205a6ae53af1074b59168f242959fdb443994b128c09cd2fd"
+}

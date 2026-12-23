@@ -6,7 +6,7 @@ working tree, on the same machine, and compares the images byte by byte.
 
 ## Usage
 
-Requires `npm ci`, the Git tags and the browser of Remotion
+Requires `npm ci`, `npm run audio:setup`, the Git tags and the browser of Remotion
 (`npx remotion browser ensure`). The script never downloads anything: it stops
 if something is missing.
 
@@ -49,7 +49,8 @@ See [New episode](new-episode.md#7-protect-it).
 
 - It is a sample: 151 of 8,171 frames. A change that only affects other frames
   is not detected.
-- It does not check the audio or the encoding of the final MP4.
+- It does not check the audio or the encoding of the final MP4. The frames are the same
+  with the narrations or with silence, so it works in a clone without them.
 - Both sides use the installed dependencies. To see the effect of an upgrade,
   render the reference before upgrading and do not use `--fresh` afterwards.
 - Do not run it at the same time as `build` or `render`: they share a cache, and one
@@ -59,5 +60,6 @@ See [New episode](new-episode.md#7-protect-it).
 ## Captions
 
 `npm run captions:check` regenerates the captions of every episode in memory and
-fails if any `captions.json` would change. It requires ffmpeg. The audio of each
+fails if any `captions.json` would change. With a narration it measures its pauses
+again, which requires ffmpeg; without it, it uses `data/pauses.json`. The audio of each
 episode is fixed as `captionsAudio` in `scripts/episodes.mjs`.

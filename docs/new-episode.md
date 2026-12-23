@@ -20,7 +20,8 @@ Save the recording as `public/ep06-topic.mp3` and make the levelled copy:
 npm run audio:level -- public/ep06-topic.mp3
 ```
 
-It creates `public/ep06-topic-leveled.mp3` and does not touch the original. Write
+It creates `public/ep06-topic-leveled.mp3` and does not touch the original. Git ignores
+both: keep your own backup. Write
 that name in the `audio` prop of `Episode.tsx`.
 
 Register the episode in `scripts/episodes.mjs`:
@@ -31,6 +32,7 @@ Register the episode in `scripts/episodes.mjs`:
   composition: "Ep06-Topic",
   output: "ep06-topic",
   dir: "src/episodes/ep06-topic",
+  audio: "public/ep06-topic-leveled.mp3",
   captionsAudio: "public/ep06-topic-leveled.mp3",
 },
 ```
@@ -47,6 +49,9 @@ each segment between pauses, and build the captions:
 ```console
 npm run captions -- ep06
 ```
+
+It also saves the pauses of the voice in `data/pauses.json`, so the captions can be
+checked without the audio.
 
 The script corrects the wording of Whisper with yours. If it stops, the number of
 lines or words does not match what it heard. These marks help:

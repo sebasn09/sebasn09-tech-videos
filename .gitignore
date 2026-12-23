@@ -19,5 +19,8 @@ Thumbs.db
 .claude/skills/
 .claude/settings.local.json
 
+# Narrations and silent placeholders. They are never published.
+public/*.mp3
+
 # Images of the visual regression test, rendered on each machine.
 .regression/

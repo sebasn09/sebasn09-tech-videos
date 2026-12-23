@@ -12,6 +12,7 @@ import { createRequire } from "node:module";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { parseArgs } from "node:util";
+import { findVoice } from "./audio.mjs";
 import { selectEpisodes } from "./episodes.mjs";
 import { remotion, root, stop } from "./remotion.mjs";
 
@@ -22,10 +23,16 @@ const { values: options, positionals } = parseArgs({
 if (positionals.length !== 1) {
   stop("Usage: npm run transcribe -- [--force] <episode-id>");
 }
-const [{ dir, captionsAudio }] = selectEpisodes(positionals);
+const [{ id, dir, audio, captionsAudio }] = selectEpisodes(positionals);
 const output = path.join(root, dir, "data", "whisper-raw.json");
 if (existsSync(output) && !options.force) {
   stop(`${output} already exists. Use --force to replace it.`);
+}
+
+const original = captionsAudio.replace("-leveled.mp3", ".mp3");
+const voice = findVoice([original, audio]);
+if (!voice) {
+  stop(`${id} has no narration. Add it as ${original}.`);
 }
 
 // Remotion looks for Whisper from the folder where it runs.
@@ -39,10 +46,9 @@ try {
     "Whisper is not installed. Run `npm ci --prefix tools/transcription` first.",
   );
 }
-const audio = path.join(root, captionsAudio.replace("-leveled.mp3", ".mp3"));
 const hook = pathToFileURL(path.join(tool, "resolve-onnx.mjs")).href;
 // prettier-ignore
 remotion([
-  "whisper", "transcribe", audio,
+  "whisper", "transcribe", path.join(root, voice),
   "--language", "es", "--model", "small", "--output", output,
 ], { cwd: tool, stdio: "inherit", nodeArgs: ["--import", hook] });

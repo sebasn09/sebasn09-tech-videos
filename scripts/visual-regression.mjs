@@ -12,6 +12,7 @@
  */
 import { createHash } from "node:crypto";
 import {
+  copyFileSync,
   existsSync,
   mkdirSync,
   readdirSync,
@@ -21,6 +22,7 @@ import {
 } from "node:fs";
 import path from "node:path";
 import { parseArgs } from "node:util";
+import { audioKind } from "./audio.mjs";
 import { selectEpisodes } from "./episodes.mjs";
 import { remotion, requireBrowser, root, run, stop } from "./remotion.mjs";
 
@@ -47,6 +49,12 @@ process.on("exit", () => {
 });
 
 requireBrowser();
+const missing = episodes.filter(({ audio }) => audioKind(audio) === "missing");
+if (missing.length > 0) {
+  stop(
+    `Without audio: ${missing.map(({ id }) => id).join(", ")}. Run \`npm run audio:setup\` first.`,
+  );
+}
 
 /** Bundles the sources of `source` and renders the frames into `target`. */
 const render = (source, target, name) => {
@@ -121,6 +129,10 @@ if (options.fresh || !ready) {
   rmSync(source, { recursive: true, force: true });
   run("git", ["clone", "--quiet", "--no-checkout", root, source]);
   run("git", ["checkout", "--quiet", commit], { cwd: source });
+  // The narrations are not in Git. The frames do not depend on them.
+  for (const { audio } of episodes) {
+    copyFileSync(path.join(root, audio), path.join(source, audio));
+  }
   render(source, reference, "reference");
 } else {
   console.log(`Reusing the reference ${options.ref} (${commit.slice(0, 7)})`);

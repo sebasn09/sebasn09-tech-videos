@@ -10,6 +10,7 @@ const every = (step, last) => {
 /**
  * What the scripts need to know about each episode:
  *   - output            name of the MP4 that scripts/render.mjs writes in out/.
+ *   - audio             the file that plays in the video.
  *   - captionsAudio     the file whose pauses anchor the captions. It is not
  *                       always the one that plays: EP02 uses the original
  *                       recording, and its levelled copy gives other timings.
@@ -24,6 +25,7 @@ export const EPISODES = [
     composition: "Ep01-Deployments",
     output: "ep01-deployment-strategies",
     dir: "src/episodes/ep01-deployments",
+    audio: "public/audio.mp3",
     captionsAudio: "public/audio.mp3",
     // prettier-ignore
     regressionFrames: [
@@ -36,6 +38,7 @@ export const EPISODES = [
     composition: "Ep02-TestingPyramid",
     output: "ep02-testing-pyramid",
     dir: "src/episodes/ep02-testing-pyramid",
+    audio: "public/ep02-testing-pyramid-leveled.mp3",
     captionsAudio: "public/ep02-testing-pyramid.mp3",
     // prettier-ignore
     regressionFrames: [
@@ -49,6 +52,7 @@ export const EPISODES = [
     composition: "Ep03-GitWorkflow",
     output: "ep03-git-workflow",
     dir: "src/episodes/ep03-git-workflow",
+    audio: "public/ep03-git-workflow-leveled.mp3",
     captionsAudio: "public/ep03-git-workflow-leveled.mp3",
     regressionFrames: every(55, 1643),
   },
@@ -57,6 +61,7 @@ export const EPISODES = [
     composition: "Ep04-DevSecOps",
     output: "ep04-devsecops",
     dir: "src/episodes/ep04-devsecops",
+    audio: "public/ep04-devsecops-leveled.mp3",
     captionsAudio: "public/ep04-devsecops-leveled.mp3",
     regressionFrames: every(55, 1735),
   },
@@ -65,6 +70,7 @@ export const EPISODES = [
     composition: "Ep05-Kubernetes",
     output: "ep05-kubernetes",
     dir: "src/episodes/ep05-kubernetes",
+    audio: "public/ep05-kubernetes-leveled.mp3",
     captionsAudio: "public/ep05-kubernetes-leveled.mp3",
     regressionFrames: every(55, 1655),
   },
