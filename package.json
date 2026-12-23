@@ -2,7 +2,14 @@
   "name": "sebasn09-tech-videos",
   "version": "1.0.0",
   "description": "Vertical videos about software engineering, made as code with Remotion and React",
-  "repository": {},
+  "homepage": "https://github.com/sebasn09/sebasn09-tech-videos#readme",
+  "bugs": {
+    "url": "https://github.com/sebasn09/sebasn09-tech-videos/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sebasn09/sebasn09-tech-videos.git"
+  },
   "license": "MIT",
   "engines": {
     "node": "^20.19.0 || ^22.13.0 || >=24"

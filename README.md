@@ -1,5 +1,7 @@
 # SebasN09 Tech Videos
 
+[![CI](https://github.com/sebasn09/sebasn09-tech-videos/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/sebasn09/sebasn09-tech-videos/actions/workflows/ci.yml)
+
 Short vertical videos that explain software engineering concepts, written entirely
 as code with React, TypeScript and [Remotion](https://www.remotion.dev). Every
 diagram, transition and caption is a component, so an episode can be reviewed,
@@ -102,18 +104,18 @@ Requirements:
 - **ffmpeg** in the PATH, only to work with a narration: levelling and captions.
 - **Git** with the tags of the repository, only for the visual regression.
 
-From the root of the repository:
-
 ```console
+git clone https://github.com/sebasn09/sebasn09-tech-videos.git
+cd sebasn09-tech-videos
 npm ci
 npx remotion browser ensure
 npm run audio:setup
 npm run dev
 ```
 
-The second command downloads the headless browser that Remotion uses to render. The
-third makes silent files in place of the private narrations, and never replaces an
-existing one. The last opens Remotion Studio. To render a video with silence:
+`browser ensure` downloads the headless browser that Remotion uses to render.
+`audio:setup` makes silent files in place of the private narrations, and never replaces
+an existing one. `dev` opens Remotion Studio. To render a video with silence:
 
 ```console
 npm run render -- --demo ep01
@@ -156,11 +158,14 @@ npm ci --prefix tools/transcription
 
 ## Known limitations
 
-- **Continuous integration has not been validated yet.** The workflow in
-  `.github/workflows/ci.yml` has never run on GitHub Actions. Its steps have only been
-  run by hand on Windows.
-- **Tested on one system.** Everything was verified on Windows 11 with Node.js 26.14.
-  The other versions in the requirements, Linux and macOS have not been tested.
+- **Continuous integration covers the code, not the image.** The
+  [workflow](https://github.com/sebasn09/sebasn09-tech-videos/actions/workflows/ci.yml)
+  passes on Ubuntu with Node.js 24: clean install, ESLint, TypeScript, Prettier, captions
+  and bundle. It does not render.
+- **Rendering and visual regression are only validated on Windows 11,** with Node.js
+  26.14. macOS and the other versions in the requirements have not been tested.
+- **EP03 has a small render variation** in a few pixels of some frames. See
+  [Audio](docs/audio.md#render-variation-in-ep03).
 - **The transcription package has open advisories.** On 2026-12-22, `npm audit`
   reported none in the main install, and 5 in `tools/transcription` (4 high and 1
   moderate). They are isolated, not fixed. See
