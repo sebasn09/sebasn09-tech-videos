@@ -9,12 +9,10 @@
   },
   "private": true,
   "dependencies": {
-    "@huggingface/transformers": "4.2.0",
     "@remotion/captions": "4.0.551",
     "@remotion/cli": "4.0.551",
     "@remotion/fonts": "4.0.551",
     "@remotion/media": "4.0.551",
-    "@remotion/whisper-webgpu": "4.0.551",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "remotion": "4.0.551"
@@ -31,7 +29,11 @@
     "dev": "remotion studio",
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
-    "lint": "eslint src && tsc",
+    "lint": "eslint src scripts && tsc",
+    "format:check": "prettier --check .",
+    "render": "node scripts/render.mjs",
+    "audio:level": "node scripts/level-audio.mjs",
+    "transcribe": "node scripts/transcribe.mjs",
     "captions": "node scripts/build-captions.mjs",
     "captions:check": "node scripts/build-captions.mjs --check",
     "regression": "node scripts/visual-regression.mjs"

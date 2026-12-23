@@ -1,0 +1,12 @@
+{
+  "name": "transcription",
+  "description": "Optional: Whisper on the local GPU, kept out of the main install",
+  "engines": {
+    "node": "^22.15.0 || >=24"
+  },
+  "private": true,
+  "dependencies": {
+    "@huggingface/transformers": "4.2.0",
+    "@remotion/whisper-webgpu": "4.0.551"
+  }
+}

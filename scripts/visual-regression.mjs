@@ -10,7 +10,6 @@
  * Nothing is downloaded and no image is committed: everything goes to
  * .regression/, which is ignored by Git. See docs/visual-regression.md.
  */
-import { spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import {
   existsSync,
@@ -20,11 +19,10 @@ import {
   rmSync,
   writeFileSync,
 } from "node:fs";
-import { createRequire } from "node:module";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 import { selectEpisodes } from "./episodes.mjs";
+import { remotion, requireBrowser, root, run, stop } from "./remotion.mjs";
 
 const { values: options, positionals } = parseArgs({
   allowPositionals: true,
@@ -35,7 +33,6 @@ const { values: options, positionals } = parseArgs({
 });
 const episodes = selectEpisodes(positionals);
 
-const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const workDir = path.join(root, ".regression");
 
 // The temporary sources and bundles are removed even when something fails.
@@ -45,48 +42,12 @@ process.on("exit", () => {
   }
 });
 
-const stop = (message) => {
-  console.error(message);
-  process.exit(2);
-};
-
-/** Runs a command and returns its output, or stops with its error. */
-const run = (command, args, cwd = root) => {
-  const result = spawnSync(command, args, {
-    cwd,
-    encoding: "utf8",
-    maxBuffer: 64 * 1024 * 1024,
-  });
-  if (result.error || result.status !== 0) {
-    stop(
-      `Failed: ${path.basename(command)} ${args.join(" ")}\n${result.error ?? ""}${result.stdout ?? ""}${result.stderr ?? ""}`,
-    );
-  }
-  return result.stdout;
-};
-
-// The local Remotion and its browser. Never npx, which could download them.
-let cli;
-try {
-  const manifest = createRequire(import.meta.url).resolve(
-    "@remotion/cli/package.json",
-  );
-  cli = path.join(path.dirname(manifest), "remotion-cli.js");
-} catch {
-  stop("Remotion is not installed. Run `npm ci` first.");
-}
-const modules = path.dirname(path.dirname(path.dirname(cli)));
-if (!existsSync(path.join(modules, ".remotion", "chrome-headless-shell"))) {
-  stop(
-    "The browser of Remotion is missing. Run `npx remotion browser ensure` first: it downloads it.",
-  );
-}
-const remotion = (args, cwd) => run(process.execPath, [cli, ...args], cwd);
+requireBrowser();
 
 /** Bundles the sources of `source` and renders the frames into `target`. */
 const render = (source, target, name) => {
   const bundle = path.join(workDir, `bundle-${name}`);
-  remotion(["bundle", "--out-dir", bundle], source);
+  remotion(["bundle", "--out-dir", bundle], { cwd: source });
   const compositions = remotion(["compositions", bundle]);
   for (const { id, composition, regressionFrames } of episodes) {
     const output = path.join(target, id);
@@ -155,7 +116,7 @@ if (options.fresh || !ready) {
   const source = path.join(workDir, "source");
   rmSync(source, { recursive: true, force: true });
   run("git", ["clone", "--quiet", "--no-checkout", root, source]);
-  run("git", ["checkout", "--quiet", commit], source);
+  run("git", ["checkout", "--quiet", commit], { cwd: source });
   render(source, reference, "reference");
 } else {
   console.log(`Reusing the reference ${options.ref} (${commit.slice(0, 7)})`);
