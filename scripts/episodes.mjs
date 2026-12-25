@@ -17,7 +17,7 @@ const every = (step, last) => {
  *   - regressionFrames  frames compared by scripts/visual-regression.mjs. The
  *                       ones of EP01 and EP02 were chosen by hand; the others
  *                       are regular samples. All of them cover every scene.
- *                       Omit them until the episode is finished and tagged.
+ *                       Omit them until the episode is finished.
  */
 export const EPISODES = [
   {
@@ -82,6 +82,16 @@ export const EPISODES = [
     audio: "public/ep06-neural-networks-leveled.mp3",
     captionsAudio: "public/ep06-neural-networks-leveled.mp3",
     regressionFrames: every(55, 1671),
+  },
+  {
+    id: "ep07",
+    composition: "Ep07-Observability",
+    output: "ep07-observability",
+    dir: "src/episodes/ep07-observability",
+    audio: "public/ep07-observability-leveled.mp3",
+    captionsAudio: "public/ep07-observability-leveled.mp3",
+    // Every 40, not 55, so that its shortest scene also has two frames.
+    regressionFrames: every(40, 1806),
   },
 ];
 

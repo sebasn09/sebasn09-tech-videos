@@ -1,0 +1,981 @@
+[
+  {
+    "text": " Tu",
+    "startMs": 200,
+    "endMs": 362,
+    "timestampMs": 281,
+    "confidence": null
+  },
+  {
+    "text": " aplicación",
+    "startMs": 362,
+    "endMs": 912,
+    "timestampMs": 637,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " está",
+    "startMs": 912,
+    "endMs": 1122,
+    "timestampMs": 1017,
+    "confidence": null
+  },
+  {
+    "text": " fallando",
+    "startMs": 1122,
+    "endMs": 1446,
+    "timestampMs": 1284,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 1446,
+    "endMs": 1753,
+    "timestampMs": 1600,
+    "confidence": null
+  },
+  {
+    "text": " producción.",
+    "startMs": 1753,
+    "endMs": 2465,
+    "timestampMs": 2109,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " ¿Cómo",
+    "startMs": 3131,
+    "endMs": 3363,
+    "timestampMs": 3247,
+    "confidence": null
+  },
+  {
+    "text": " descubres",
+    "startMs": 3363,
+    "endMs": 3730,
+    "timestampMs": 3547,
+    "confidence": null
+  },
+  {
+    "text": " qué",
+    "startMs": 3730,
+    "endMs": 3921,
+    "timestampMs": 3826,
+    "confidence": null
+  },
+  {
+    "text": " está",
+    "startMs": 3921,
+    "endMs": 4111,
+    "timestampMs": 4016,
+    "confidence": null
+  },
+  {
+    "text": " pasando?",
+    "startMs": 4111,
+    "endMs": 5064,
+    "timestampMs": 4588,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Aquí",
+    "startMs": 6615,
+    "endMs": 6908,
+    "timestampMs": 6762,
+    "confidence": null
+  },
+  {
+    "text": " entra",
+    "startMs": 6908,
+    "endMs": 7038,
+    "timestampMs": 6973,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 7038,
+    "endMs": 7283,
+    "timestampMs": 7161,
+    "confidence": null
+  },
+  {
+    "text": " observabilidad.",
+    "startMs": 7283,
+    "endMs": 8455,
+    "timestampMs": 7869,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Las",
+    "startMs": 9324,
+    "endMs": 9545,
+    "timestampMs": 9435,
+    "confidence": null
+  },
+  {
+    "text": " métricas",
+    "startMs": 9545,
+    "endMs": 10210,
+    "timestampMs": 9878,
+    "confidence": null
+  },
+  {
+    "text": " son",
+    "startMs": 10210,
+    "endMs": 10492,
+    "timestampMs": 10351,
+    "confidence": null
+  },
+  {
+    "text": " valores",
+    "startMs": 10492,
+    "endMs": 10814,
+    "timestampMs": 10653,
+    "confidence": null
+  },
+  {
+    "text": " numéricos",
+    "startMs": 10814,
+    "endMs": 11518,
+    "timestampMs": 11166,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " que",
+    "startMs": 11518,
+    "endMs": 11679,
+    "timestampMs": 11599,
+    "confidence": null
+  },
+  {
+    "text": " nos",
+    "startMs": 11679,
+    "endMs": 11981,
+    "timestampMs": 11830,
+    "confidence": null
+  },
+  {
+    "text": " permiten",
+    "startMs": 11981,
+    "endMs": 12404,
+    "timestampMs": 12193,
+    "confidence": null
+  },
+  {
+    "text": " detectar",
+    "startMs": 12404,
+    "endMs": 13169,
+    "timestampMs": 12787,
+    "confidence": null
+  },
+  {
+    "text": " problemas",
+    "startMs": 13169,
+    "endMs": 13471,
+    "timestampMs": 13320,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " como",
+    "startMs": 13778,
+    "endMs": 14018,
+    "timestampMs": 13898,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 14018,
+    "endMs": 14313,
+    "timestampMs": 14166,
+    "confidence": null
+  },
+  {
+    "text": " aumento",
+    "startMs": 14313,
+    "endMs": 14571,
+    "timestampMs": 14442,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " en",
+    "startMs": 14571,
+    "endMs": 14682,
+    "timestampMs": 14627,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 14682,
+    "endMs": 14904,
+    "timestampMs": 14793,
+    "confidence": null
+  },
+  {
+    "text": " tiempo",
+    "startMs": 14904,
+    "endMs": 15070,
+    "timestampMs": 14987,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 15070,
+    "endMs": 15439,
+    "timestampMs": 15255,
+    "confidence": null
+  },
+  {
+    "text": " respuesta",
+    "startMs": 15439,
+    "endMs": 16011,
+    "timestampMs": 15725,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " o",
+    "startMs": 16262,
+    "endMs": 16372,
+    "timestampMs": 16317,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 16372,
+    "endMs": 16466,
+    "timestampMs": 16419,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 16466,
+    "endMs": 16638,
+    "timestampMs": 16552,
+    "confidence": null
+  },
+  {
+    "text": " tasa",
+    "startMs": 16638,
+    "endMs": 16857,
+    "timestampMs": 16748,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 16857,
+    "endMs": 17029,
+    "timestampMs": 16943,
+    "confidence": null
+  },
+  {
+    "text": " errores.",
+    "startMs": 17029,
+    "endMs": 17717,
+    "timestampMs": 17373,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Los",
+    "startMs": 18384,
+    "endMs": 18731,
+    "timestampMs": 18558,
+    "confidence": null
+  },
+  {
+    "text": " logs",
+    "startMs": 18731,
+    "endMs": 19330,
+    "timestampMs": 19031,
+    "confidence": null
+  },
+  {
+    "text": " registran",
+    "startMs": 19330,
+    "endMs": 19851,
+    "timestampMs": 19591,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " eventos",
+    "startMs": 19851,
+    "endMs": 20391,
+    "timestampMs": 20121,
+    "confidence": null
+  },
+  {
+    "text": " individuales",
+    "startMs": 20391,
+    "endMs": 21144,
+    "timestampMs": 20768,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " y",
+    "startMs": 21395,
+    "endMs": 21558,
+    "timestampMs": 21477,
+    "confidence": null
+  },
+  {
+    "text": " aportan",
+    "startMs": 21558,
+    "endMs": 21966,
+    "timestampMs": 21762,
+    "confidence": null
+  },
+  {
+    "text": " detalles",
+    "startMs": 21966,
+    "endMs": 22422,
+    "timestampMs": 22194,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " sobre",
+    "startMs": 22422,
+    "endMs": 22552,
+    "timestampMs": 22487,
+    "confidence": null
+  },
+  {
+    "text": " lo",
+    "startMs": 22552,
+    "endMs": 22650,
+    "timestampMs": 22601,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 22650,
+    "endMs": 22830,
+    "timestampMs": 22740,
+    "confidence": null
+  },
+  {
+    "text": " ocurrió.",
+    "startMs": 22830,
+    "endMs": 23547,
+    "timestampMs": 23189,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Las",
+    "startMs": 24248,
+    "endMs": 24455,
+    "timestampMs": 24352,
+    "confidence": null
+  },
+  {
+    "text": " trazas",
+    "startMs": 24455,
+    "endMs": 25151,
+    "timestampMs": 24803,
+    "confidence": null
+  },
+  {
+    "text": " permiten",
+    "startMs": 25151,
+    "endMs": 25584,
+    "timestampMs": 25368,
+    "confidence": null
+  },
+  {
+    "text": " seguir",
+    "startMs": 25584,
+    "endMs": 25810,
+    "timestampMs": 25697,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " el",
+    "startMs": 25810,
+    "endMs": 25999,
+    "timestampMs": 25905,
+    "confidence": null
+  },
+  {
+    "text": " recorrido",
+    "startMs": 25999,
+    "endMs": 26507,
+    "timestampMs": 26253,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 26507,
+    "endMs": 26695,
+    "timestampMs": 26601,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 26695,
+    "endMs": 26959,
+    "timestampMs": 26827,
+    "confidence": null
+  },
+  {
+    "text": " solicitud",
+    "startMs": 26959,
+    "endMs": 27693,
+    "timestampMs": 27326,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " a",
+    "startMs": 28002,
+    "endMs": 28206,
+    "timestampMs": 28104,
+    "confidence": null
+  },
+  {
+    "text": " través",
+    "startMs": 28206,
+    "endMs": 28301,
+    "timestampMs": 28254,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 28348,
+    "endMs": 28663,
+    "timestampMs": 28506,
+    "confidence": null
+  },
+  {
+    "text": " diferentes",
+    "startMs": 28663,
+    "endMs": 29167,
+    "timestampMs": 28915,
+    "confidence": null
+  },
+  {
+    "text": " servicios.",
+    "startMs": 29167,
+    "endMs": 29796,
+    "timestampMs": 29482,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Imagina",
+    "startMs": 30486,
+    "endMs": 30902,
+    "timestampMs": 30694,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 30902,
+    "endMs": 31072,
+    "timestampMs": 30987,
+    "confidence": null
+  },
+  {
+    "text": " tienda",
+    "startMs": 31072,
+    "endMs": 31564,
+    "timestampMs": 31318,
+    "confidence": null
+  },
+  {
+    "text": " virtual",
+    "startMs": 31564,
+    "endMs": 32094,
+    "timestampMs": 31829,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " donde",
+    "startMs": 32094,
+    "endMs": 32302,
+    "timestampMs": 32198,
+    "confidence": null
+  },
+  {
+    "text": " los",
+    "startMs": 32302,
+    "endMs": 32548,
+    "timestampMs": 32425,
+    "confidence": null
+  },
+  {
+    "text": " usuarios",
+    "startMs": 32548,
+    "endMs": 33078,
+    "timestampMs": 32813,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " no",
+    "startMs": 33078,
+    "endMs": 33361,
+    "timestampMs": 33220,
+    "confidence": null
+  },
+  {
+    "text": " pueden",
+    "startMs": 33361,
+    "endMs": 33456,
+    "timestampMs": 33409,
+    "confidence": null
+  },
+  {
+    "text": " completar",
+    "startMs": 33721,
+    "endMs": 34042,
+    "timestampMs": 33882,
+    "confidence": null
+  },
+  {
+    "text": " sus",
+    "startMs": 34042,
+    "endMs": 34345,
+    "timestampMs": 34194,
+    "confidence": null
+  },
+  {
+    "text": " compras.",
+    "startMs": 34345,
+    "endMs": 35102,
+    "timestampMs": 34724,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Las",
+    "startMs": 35756,
+    "endMs": 35943,
+    "timestampMs": 35850,
+    "confidence": null
+  },
+  {
+    "text": " métricas",
+    "startMs": 35943,
+    "endMs": 36521,
+    "timestampMs": 36232,
+    "confidence": null
+  },
+  {
+    "text": " revelan",
+    "startMs": 36521,
+    "endMs": 36827,
+    "timestampMs": 36674,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " un",
+    "startMs": 36827,
+    "endMs": 37099,
+    "timestampMs": 36963,
+    "confidence": null
+  },
+  {
+    "text": " aumento",
+    "startMs": 37099,
+    "endMs": 37321,
+    "timestampMs": 37210,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 37321,
+    "endMs": 37508,
+    "timestampMs": 37415,
+    "confidence": null
+  },
+  {
+    "text": " errores.",
+    "startMs": 37508,
+    "endMs": 38358,
+    "timestampMs": 37933,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Los",
+    "startMs": 38990,
+    "endMs": 39319,
+    "timestampMs": 39155,
+    "confidence": null
+  },
+  {
+    "text": " logs",
+    "startMs": 39319,
+    "endMs": 39714,
+    "timestampMs": 39517,
+    "confidence": null
+  },
+  {
+    "text": " muestran",
+    "startMs": 39714,
+    "endMs": 40092,
+    "timestampMs": 39903,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 40092,
+    "endMs": 40306,
+    "timestampMs": 40199,
+    "confidence": null
+  },
+  {
+    "text": " fallo",
+    "startMs": 40306,
+    "endMs": 40454,
+    "timestampMs": 40380,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " de",
+    "startMs": 40454,
+    "endMs": 40717,
+    "timestampMs": 40586,
+    "confidence": null
+  },
+  {
+    "text": " conexión.",
+    "startMs": 40717,
+    "endMs": 41655,
+    "timestampMs": 41186,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Y",
+    "startMs": 42471,
+    "endMs": 42595,
+    "timestampMs": 42533,
+    "confidence": null
+  },
+  {
+    "text": " las",
+    "startMs": 42595,
+    "endMs": 42807,
+    "timestampMs": 42701,
+    "confidence": null
+  },
+  {
+    "text": " trazas",
+    "startMs": 42807,
+    "endMs": 43373,
+    "timestampMs": 43090,
+    "confidence": null
+  },
+  {
+    "text": " nos",
+    "startMs": 43373,
+    "endMs": 43620,
+    "timestampMs": 43497,
+    "confidence": null
+  },
+  {
+    "text": " ayudan",
+    "startMs": 43620,
+    "endMs": 43850,
+    "timestampMs": 43735,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 43850,
+    "endMs": 44009,
+    "timestampMs": 43930,
+    "confidence": null
+  },
+  {
+    "text": " localizar",
+    "startMs": 44009,
+    "endMs": 44451,
+    "timestampMs": 44230,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " el",
+    "startMs": 44451,
+    "endMs": 44733,
+    "timestampMs": 44592,
+    "confidence": null
+  },
+  {
+    "text": " servicio",
+    "startMs": 44733,
+    "endMs": 44945,
+    "timestampMs": 44839,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 44945,
+    "endMs": 45175,
+    "timestampMs": 45060,
+    "confidence": null
+  },
+  {
+    "text": " pagos",
+    "startMs": 45175,
+    "endMs": 45352,
+    "timestampMs": 45264,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " como",
+    "startMs": 45546,
+    "endMs": 45847,
+    "timestampMs": 45697,
+    "confidence": null
+  },
+  {
+    "text": " origen",
+    "startMs": 45847,
+    "endMs": 46129,
+    "timestampMs": 45988,
+    "confidence": null
+  },
+  {
+    "text": " del",
+    "startMs": 46129,
+    "endMs": 46447,
+    "timestampMs": 46288,
+    "confidence": null
+  },
+  {
+    "text": " problema.",
+    "startMs": 46447,
+    "endMs": 47331,
+    "timestampMs": 46889,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Al",
+    "startMs": 48029,
+    "endMs": 48217,
+    "timestampMs": 48123,
+    "confidence": null
+  },
+  {
+    "text": " combinar",
+    "startMs": 48217,
+    "endMs": 48630,
+    "timestampMs": 48424,
+    "confidence": null
+  },
+  {
+    "text": " estas",
+    "startMs": 48630,
+    "endMs": 48911,
+    "timestampMs": 48771,
+    "confidence": null
+  },
+  {
+    "text": " señales,",
+    "startMs": 48911,
+    "endMs": 49418,
+    "timestampMs": 49165,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " podemos",
+    "startMs": 49768,
+    "endMs": 50185,
+    "timestampMs": 49977,
+    "confidence": null
+  },
+  {
+    "text": " investigar",
+    "startMs": 50185,
+    "endMs": 50474,
+    "timestampMs": 50330,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 50474,
+    "endMs": 50511,
+    "timestampMs": 50493,
+    "confidence": null
+  },
+  {
+    "text": " comportamiento",
+    "startMs": 50692,
+    "endMs": 51289,
+    "timestampMs": 50991,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " de",
+    "startMs": 51289,
+    "endMs": 51615,
+    "timestampMs": 51452,
+    "confidence": null
+  },
+  {
+    "text": " sistemas",
+    "startMs": 51615,
+    "endMs": 51995,
+    "timestampMs": 51805,
+    "confidence": null
+  },
+  {
+    "text": " complejos.",
+    "startMs": 51995,
+    "endMs": 52900,
+    "timestampMs": 52448,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Eso",
+    "startMs": 53488,
+    "endMs": 53723,
+    "timestampMs": 53606,
+    "confidence": null
+  },
+  {
+    "text": " es",
+    "startMs": 53723,
+    "endMs": 53958,
+    "timestampMs": 53841,
+    "confidence": null
+  },
+  {
+    "text": " observabilidad:",
+    "startMs": 53958,
+    "endMs": 54959,
+    "timestampMs": 54459,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " entender",
+    "startMs": 55334,
+    "endMs": 55620,
+    "timestampMs": 55477,
+    "confidence": null
+  },
+  {
+    "text": " lo",
+    "startMs": 55620,
+    "endMs": 55722,
+    "timestampMs": 55671,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 55722,
+    "endMs": 55946,
+    "timestampMs": 55834,
+    "confidence": null
+  },
+  {
+    "text": " sucede",
+    "startMs": 55946,
+    "endMs": 56558,
+    "timestampMs": 56252,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " dentro",
+    "startMs": 56558,
+    "endMs": 56823,
+    "timestampMs": 56691,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 56823,
+    "endMs": 56945,
+    "timestampMs": 56884,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 56945,
+    "endMs": 57027,
+    "timestampMs": 56986,
+    "confidence": null
+  },
+  {
+    "text": " sistema",
+    "startMs": 57475,
+    "endMs": 57802,
+    "timestampMs": 57639,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " a",
+    "startMs": 57802,
+    "endMs": 58087,
+    "timestampMs": 57945,
+    "confidence": null
+  },
+  {
+    "text": " partir",
+    "startMs": 58087,
+    "endMs": 58291,
+    "timestampMs": 58189,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 58291,
+    "endMs": 58434,
+    "timestampMs": 58363,
+    "confidence": null
+  },
+  {
+    "text": " las",
+    "startMs": 58434,
+    "endMs": 58719,
+    "timestampMs": 58577,
+    "confidence": null
+  },
+  {
+    "text": " señales",
+    "startMs": 58719,
+    "endMs": 59106,
+    "timestampMs": 58913,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " que",
+    "startMs": 59106,
+    "endMs": 59412,
+    "timestampMs": 59259,
+    "confidence": null
+  },
+  {
+    "text": " genera.",
+    "startMs": 59412,
+    "endMs": 59934,
+    "timestampMs": 59673,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]
