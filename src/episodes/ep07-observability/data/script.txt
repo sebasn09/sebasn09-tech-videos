@@ -1,0 +1,18 @@
+Tu aplicación| está fallando en producción.
+¿Cómo descubres qué está pasando?
+Aquí entra la observabilidad.
+Las métricas son valores numéricos que nos permiten detectar problemas
+como un aumento| en el tiempo de respuesta
+o en la tasa de errores.
+Los logs registran eventos individuales
+y aportan detalles sobre lo que ocurrió.
+Las trazas permiten seguir el recorrido de una solicitud
+a través de diferentes servicios.
+Imagina una tienda virtual donde los usuarios| no pueden completar sus compras.
+Las métricas revelan un aumento de errores.
+Los logs muestran un fallo de conexión.
+Y las trazas nos ayudan a localizar el servicio de pagos como origen del problema.
+Al combinar estas señales,
+podemos investigar el comportamiento de sistemas complejos.
+Eso es observabilidad:
+entender lo que sucede| dentro de un sistema| a partir de las señales| que genera.
