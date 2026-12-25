@@ -56,7 +56,7 @@ yourself first.
 | ----------------------------------------------------- | ------------ | ---------------------------- |
 | Install, ESLint, TypeScript, Prettier and bundle      | Yes          | No                           |
 | Remotion Studio and demo render                       | Yes          | No                           |
-| Visual regression, 151 frames                         | Yes          | No                           |
+| Visual regression, 183 frames                         | Yes          | No                           |
 | Captions, from the pauses saved in `data/pauses.json` | Yes          | No                           |
 | Pauses, measured again from the voice                 | No           | Yes                          |
 | Transcription identical to `data/whisper-raw.json`    | No           | Yes, and a GPU               |

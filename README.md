@@ -136,7 +136,7 @@ Whisper is not installed: it is only needed to transcribe a new narration.
 | `npm run transcribe -- ep01`          | Transcribes a narration on the GPU (optional package)          |
 | `npm run captions -- ep01`            | Builds the captions of an episode                              |
 | `npm run captions:check`              | Fails if any captions would change                             |
-| `npm run regression`                  | Compares the episodes with `v0.5.0`                            |
+| `npm run regression`                  | Compares the episodes with `v1.1.0`                            |
 | `npm run lint`                        | ESLint and TypeScript                                          |
 | `npm run format:check`                | Prettier                                                       |
 | `npm run build`                       | Bundles the project, without rendering                         |
@@ -174,7 +174,6 @@ npm ci --prefix tools/transcription
 - **Transcription has stricter requirements:** a GPU with WebGPU support, and Node.js
   `^22.15.0` or `>=24`. It was tested on an NVIDIA GeForce RTX 5060.
 - **The regression is a sample.** It covers 183 of 9,843 frames, and not the audio.
-  The 32 of EP06 are only compared once a tag contains it.
 
 ## Credits
 

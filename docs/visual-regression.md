@@ -1,7 +1,7 @@
 # Visual regression
 
 Checks that a change in the code does not alter the finished episodes. It
-renders the same frames from a Git reference (`v0.5.0` by default) and from the
+renders the same frames from a Git reference (`v1.1.0` by default) and from the
 working tree, on the same machine, and compares the images byte by byte.
 
 ## Usage
@@ -43,15 +43,14 @@ The lists are in `scripts/episodes.mjs`. Every scene has at least two frames.
 | EP05    | 31     | Every 55 frames from 10, plus the last one    |
 | EP06    | 32     | Every 55 frames from 10, plus the last one    |
 
-EP06 does not exist in `v0.5.0`. The script skips it, and says so, until a tag that
-contains it becomes the default of `--ref`. Meanwhile, compare it with a commit:
-`npm run regression -- --ref <commit> ep06`. A new episode has no list until it is
-finished. See [New episode](new-episode.md#7-protect-it).
+A new episode has no list until it is finished. After that, the script skips it, and says
+so, until a tag that contains it becomes the default of `--ref`. Meanwhile, compare it
+with a commit: `npm run regression -- --ref <commit> ep07`. See [New episode](new-episode.md#7-protect-it).
 
 ## Limits
 
-- It is a sample: 183 of 9,843 frames, 151 of them in `v0.5.0`. A change that
-  only affects other frames is not detected.
+- It is a sample: 183 of 9,843 frames. A change that only affects other frames is
+  not detected.
 - It does not check the audio or the encoding of the final MP4. The frames are the same
   with the narrations or with silence, so it works in a clone without them.
 - Both sides use the installed dependencies. To see the effect of an upgrade,
