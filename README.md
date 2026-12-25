@@ -137,7 +137,7 @@ Whisper is not installed: it is only needed to transcribe a new narration.
 | `npm run transcribe -- ep01`          | Transcribes a narration on the GPU (optional package)          |
 | `npm run captions -- ep01`            | Builds the captions of an episode                              |
 | `npm run captions:check`              | Fails if any captions would change                             |
-| `npm run regression`                  | Compares the episodes with `v1.1.0`                            |
+| `npm run regression`                  | Compares the episodes with `v1.2.0`                            |
 | `npm run lint`                        | ESLint and TypeScript                                          |
 | `npm run format:check`                | Prettier                                                       |
 | `npm run build`                       | Bundles the project, without rendering                         |
