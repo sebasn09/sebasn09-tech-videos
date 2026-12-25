@@ -4,7 +4,7 @@
  * the working tree, on this machine, and compares the images byte by byte.
  *
  * Usage: node scripts/visual-regression.mjs [options] [episode-id ...]
- *   --ref <tag|commit>  what to compare against (default: v1.1.0)
+ *   --ref <tag|commit>  what to compare against (default: v1.2.0)
  *   --fresh             renders the reference again
  *
  * An episode that does not exist in the reference is skipped, and says so.
@@ -30,7 +30,7 @@ import { remotion, requireBrowser, root, run, stop } from "./remotion.mjs";
 const { values: options, positionals } = parseArgs({
   allowPositionals: true,
   options: {
-    ref: { type: "string", default: "v1.1.0" },
+    ref: { type: "string", default: "v1.2.0" },
     fresh: { type: "boolean", default: false },
   },
 });
