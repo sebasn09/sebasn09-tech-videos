@@ -1,0 +1,23 @@
+¿Cómo aprende| una inteligencia artificial?
+Una red neuronal está formada por pequeñas unidades de cálculo,
+organizadas en capas.
+La primera capa recibe información,
+como los píxeles de una imagen.
+Las capas ocultas
+procesan esos datos mediante conexiones con diferentes pesos y funciones de activación.
+Finalmente, la capa de salida genera una predicción.
+Pero
+¿qué ocurre cuando se equivoca?
+Durante el entrenamiento,
+un algoritmo calcula el error
+y ajusta los pesos de las conexiones para reducirlo.
+Este proceso se repite muchas veces,
+permitiendo que la red aprenda a reconocer patrones.
+Así,
+una red neuronal
+puede aprender a clasificar imágenes,
+reconocer sonidos
+o procesar lenguaje.
+No es magia,
+son matemáticas,
+datos y aprendizaje.

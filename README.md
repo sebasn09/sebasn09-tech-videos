@@ -9,7 +9,7 @@ versioned and rendered again like any other software.
 
 The narration and the text on screen are in Spanish.
 
-![One frame of each of the five episodes](docs/images/episodes.jpg)
+![One frame of each of the six episodes](docs/images/episodes.jpg)
 
 ## Episodes
 
@@ -22,6 +22,7 @@ All of them are 1080x1920 at 30 fps.
 | 03  | `Ep03-GitWorkflow`    | Git workflows         | Git Flow and Trunk-Based Development, pull requests and reviews          | 55 s   |
 | 04  | `Ep04-DevSecOps`      | DevSecOps             | SAST, SCA, image scanning, secret detection and the security gate        | 58 s   |
 | 05  | `Ep05-Kubernetes`     | Kubernetes            | Containers, pods, services, autoscaling, recovery and observability      | 55 s   |
+| 06  | `Ep06-NeuralNetworks` | Neural networks       | Layers, weights, activation, prediction, training and applications       | 56 s   |
 
 The narrations and the finished videos are not in the repository. Without them the
 project still opens, and renders the same images with silence: see
@@ -35,8 +36,8 @@ project still opens, and renders the same images with silence: see
   script gives the exact wording, and the pauses of the audio keep both in place.
 - **Safe layout.** Diagrams and captions stay clear of the interface of TikTok,
   Reels and Shorts.
-- **Visual regression.** 151 frames of the five episodes are compared, byte by byte,
-  with a tagged version.
+- **Visual regression.** Frames of the finished episodes are compared, byte by byte, with a
+  tagged version.
 - **Works without the private audio.** A clone makes its own silent placeholders, and
   demo renders are kept apart from production ones.
 - **Reproducible output.** The render settings, the audio filters and the
@@ -172,7 +173,8 @@ npm ci --prefix tools/transcription
   [its README](tools/transcription/README.md#known-security-advisories).
 - **Transcription has stricter requirements:** a GPU with WebGPU support, and Node.js
   `^22.15.0` or `>=24`. It was tested on an NVIDIA GeForce RTX 5060.
-- **The regression is a sample.** It covers 151 of 8,171 frames, and not the audio.
+- **The regression is a sample.** It covers 183 of 9,843 frames, and not the audio.
+  The 32 of EP06 are only compared once a tag contains it.
 
 ## Credits
 

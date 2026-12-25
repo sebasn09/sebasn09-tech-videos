@@ -74,6 +74,15 @@ export const EPISODES = [
     captionsAudio: "public/ep05-kubernetes-leveled.mp3",
     regressionFrames: every(55, 1655),
   },
+  {
+    id: "ep06",
+    composition: "Ep06-NeuralNetworks",
+    output: "ep06-neural-networks",
+    dir: "src/episodes/ep06-neural-networks",
+    audio: "public/ep06-neural-networks-leveled.mp3",
+    captionsAudio: "public/ep06-neural-networks-leveled.mp3",
+    regressionFrames: every(55, 1671),
+  },
 ];
 
 /** Episodes with the given ids, or all of them when there are none. */

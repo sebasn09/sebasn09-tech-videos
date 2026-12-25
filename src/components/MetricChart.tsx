@@ -5,7 +5,7 @@ const SAMPLES = 160;
 
 /**
  * Metric over time with an alert threshold. The part above the threshold is
- * drawn in amber. Render inside an <svg>.
+ * drawn in amber. Without a threshold, all of it uses `limitColor`. Render inside an <svg>.
  */
 export const MetricChart: React.FC<{
   readonly x: number;
@@ -15,7 +15,7 @@ export const MetricChart: React.FC<{
   readonly label: string;
   /** Metric value (0-1) at a given second. */
   readonly value: (time: number) => number;
-  readonly threshold: number;
+  readonly threshold?: number;
   /** Seconds covered by the horizontal axis. */
   readonly range: readonly [number, number];
   readonly now: number;
@@ -37,14 +37,14 @@ export const MetricChart: React.FC<{
   const [start, end] = range;
   const toX = (time: number) => ((time - start) / (end - start)) * width;
   const toY = (v: number) => height * (1 - v);
-  const limit = toY(threshold);
+  const limit = toY(threshold ?? 0);
   const last = Math.min(Math.max(now, start), end);
   const points = new Array(SAMPLES + 1)
     .fill(0)
     .map((_, i) => start + ((last - start) * i) / SAMPLES)
     .map((time) => `${toX(time).toFixed(2)},${toY(value(time)).toFixed(2)}`)
     .join(" ");
-  const failing = value(last) > threshold;
+  const failing = value(last) > (threshold ?? 0);
 
   return (
     <g transform={`translate(${x} ${y})`}>
@@ -66,13 +66,15 @@ export const MetricChart: React.FC<{
       >
         {label}
       </text>
-      <path
-        d={`M 0 ${limit} H ${width}`}
-        stroke={limitColor}
-        strokeWidth={3}
-        strokeDasharray="12 12"
-        opacity={0.7}
-      />
+      {threshold === undefined ? null : (
+        <path
+          d={`M 0 ${limit} H ${width}`}
+          stroke={limitColor}
+          strokeWidth={3}
+          strokeDasharray="12 12"
+          opacity={0.7}
+        />
+      )}
       <clipPath id={`${clipId}-ok`}>
         <rect y={limit} width={width} height={height - limit} />
       </clipPath>

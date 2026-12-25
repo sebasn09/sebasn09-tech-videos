@@ -4,6 +4,7 @@ import { Episode as Ep02 } from "./episodes/ep02-testing-pyramid/Episode";
 import { Episode as Ep03 } from "./episodes/ep03-git-workflow/Episode";
 import { Episode as Ep04 } from "./episodes/ep04-devsecops/Episode";
 import { Episode as Ep05 } from "./episodes/ep05-kubernetes/Episode";
+import { Episode as Ep06 } from "./episodes/ep06-neural-networks/Episode";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -44,6 +45,14 @@ export const RemotionRoot: React.FC = () => {
         id="Ep05-Kubernetes"
         component={Ep05}
         durationInFrames={1656}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Ep06-NeuralNetworks"
+        component={Ep06}
+        durationInFrames={1672}
         fps={30}
         width={1080}
         height={1920}

@@ -1,0 +1,809 @@
+[
+  {
+    "text": " ¿Cómo",
+    "startMs": 160,
+    "endMs": 501,
+    "timestampMs": 331,
+    "confidence": null
+  },
+  {
+    "text": " aprende",
+    "startMs": 501,
+    "endMs": 754,
+    "timestampMs": 628,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " una",
+    "startMs": 754,
+    "endMs": 917,
+    "timestampMs": 836,
+    "confidence": null
+  },
+  {
+    "text": " inteligencia",
+    "startMs": 917,
+    "endMs": 1570,
+    "timestampMs": 1244,
+    "confidence": null
+  },
+  {
+    "text": " artificial?",
+    "startMs": 1570,
+    "endMs": 2475,
+    "timestampMs": 2023,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Una",
+    "startMs": 3379,
+    "endMs": 3613,
+    "timestampMs": 3496,
+    "confidence": null
+  },
+  {
+    "text": " red",
+    "startMs": 3613,
+    "endMs": 3827,
+    "timestampMs": 3720,
+    "confidence": null
+  },
+  {
+    "text": " neuronal",
+    "startMs": 3827,
+    "endMs": 4605,
+    "timestampMs": 4216,
+    "confidence": null
+  },
+  {
+    "text": " está",
+    "startMs": 4605,
+    "endMs": 4858,
+    "timestampMs": 4732,
+    "confidence": null
+  },
+  {
+    "text": " formada",
+    "startMs": 4858,
+    "endMs": 5267,
+    "timestampMs": 5063,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " por",
+    "startMs": 5267,
+    "endMs": 5520,
+    "timestampMs": 5394,
+    "confidence": null
+  },
+  {
+    "text": " pequeñas",
+    "startMs": 5520,
+    "endMs": 5929,
+    "timestampMs": 5725,
+    "confidence": null
+  },
+  {
+    "text": " unidades",
+    "startMs": 5929,
+    "endMs": 6396,
+    "timestampMs": 6163,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 6396,
+    "endMs": 6610,
+    "timestampMs": 6503,
+    "confidence": null
+  },
+  {
+    "text": " cálculo,",
+    "startMs": 6610,
+    "endMs": 7291,
+    "timestampMs": 6951,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " organizadas",
+    "startMs": 7601,
+    "endMs": 8058,
+    "timestampMs": 7830,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 8058,
+    "endMs": 8257,
+    "timestampMs": 8158,
+    "confidence": null
+  },
+  {
+    "text": " capas.",
+    "startMs": 8257,
+    "endMs": 8958,
+    "timestampMs": 8608,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " La",
+    "startMs": 9760,
+    "endMs": 10016,
+    "timestampMs": 9888,
+    "confidence": null
+  },
+  {
+    "text": " primera",
+    "startMs": 10016,
+    "endMs": 10389,
+    "timestampMs": 10203,
+    "confidence": null
+  },
+  {
+    "text": " capa",
+    "startMs": 10389,
+    "endMs": 10762,
+    "timestampMs": 10576,
+    "confidence": null
+  },
+  {
+    "text": " recibe",
+    "startMs": 10762,
+    "endMs": 11351,
+    "timestampMs": 11057,
+    "confidence": null
+  },
+  {
+    "text": " información,",
+    "startMs": 11351,
+    "endMs": 11842,
+    "timestampMs": 11597,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " como",
+    "startMs": 12166,
+    "endMs": 12314,
+    "timestampMs": 12240,
+    "confidence": null
+  },
+  {
+    "text": " los",
+    "startMs": 12314,
+    "endMs": 12479,
+    "timestampMs": 12397,
+    "confidence": null
+  },
+  {
+    "text": " píxeles",
+    "startMs": 12479,
+    "endMs": 12842,
+    "timestampMs": 12661,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 12842,
+    "endMs": 13007,
+    "timestampMs": 12925,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 13007,
+    "endMs": 13336,
+    "timestampMs": 13172,
+    "confidence": null
+  },
+  {
+    "text": " imagen.",
+    "startMs": 13336,
+    "endMs": 13929,
+    "timestampMs": 13633,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Las",
+    "startMs": 14558,
+    "endMs": 14773,
+    "timestampMs": 14666,
+    "confidence": null
+  },
+  {
+    "text": " capas",
+    "startMs": 14773,
+    "endMs": 15003,
+    "timestampMs": 14888,
+    "confidence": null
+  },
+  {
+    "text": " ocultas",
+    "startMs": 15003,
+    "endMs": 15709,
+    "timestampMs": 15356,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " procesan",
+    "startMs": 15987,
+    "endMs": 16386,
+    "timestampMs": 16187,
+    "confidence": null
+  },
+  {
+    "text": " esos",
+    "startMs": 16386,
+    "endMs": 16728,
+    "timestampMs": 16557,
+    "confidence": null
+  },
+  {
+    "text": " datos",
+    "startMs": 16728,
+    "endMs": 17031,
+    "timestampMs": 16880,
+    "confidence": null
+  },
+  {
+    "text": " mediante",
+    "startMs": 17031,
+    "endMs": 17525,
+    "timestampMs": 17278,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " conexiones",
+    "startMs": 17525,
+    "endMs": 18018,
+    "timestampMs": 17772,
+    "confidence": null
+  },
+  {
+    "text": " con",
+    "startMs": 18018,
+    "endMs": 18360,
+    "timestampMs": 18189,
+    "confidence": null
+  },
+  {
+    "text": " diferentes",
+    "startMs": 18360,
+    "endMs": 18892,
+    "timestampMs": 18626,
+    "confidence": null
+  },
+  {
+    "text": " pesos",
+    "startMs": 18892,
+    "endMs": 19214,
+    "timestampMs": 19053,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " y",
+    "startMs": 19214,
+    "endMs": 19442,
+    "timestampMs": 19328,
+    "confidence": null
+  },
+  {
+    "text": " funciones",
+    "startMs": 19442,
+    "endMs": 19841,
+    "timestampMs": 19642,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 19841,
+    "endMs": 20030,
+    "timestampMs": 19936,
+    "confidence": null
+  },
+  {
+    "text": " activación.",
+    "startMs": 20030,
+    "endMs": 20960,
+    "timestampMs": 20495,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Finalmente,",
+    "startMs": 21549,
+    "endMs": 22254,
+    "timestampMs": 21902,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 22402,
+    "endMs": 22680,
+    "timestampMs": 22541,
+    "confidence": null
+  },
+  {
+    "text": " capa",
+    "startMs": 22680,
+    "endMs": 22847,
+    "timestampMs": 22764,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 22847,
+    "endMs": 23032,
+    "timestampMs": 22940,
+    "confidence": null
+  },
+  {
+    "text": " salida",
+    "startMs": 23032,
+    "endMs": 23737,
+    "timestampMs": 23385,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " genera",
+    "startMs": 23737,
+    "endMs": 24126,
+    "timestampMs": 23932,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 24126,
+    "endMs": 24441,
+    "timestampMs": 24284,
+    "confidence": null
+  },
+  {
+    "text": " predicción.",
+    "startMs": 24441,
+    "endMs": 25443,
+    "timestampMs": 24942,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Pero",
+    "startMs": 26117,
+    "endMs": 26510,
+    "timestampMs": 26314,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " ¿qué",
+    "startMs": 26776,
+    "endMs": 27081,
+    "timestampMs": 26929,
+    "confidence": null
+  },
+  {
+    "text": " ocurre",
+    "startMs": 27081,
+    "endMs": 27356,
+    "timestampMs": 27219,
+    "confidence": null
+  },
+  {
+    "text": " cuando",
+    "startMs": 27356,
+    "endMs": 27400,
+    "timestampMs": 27378,
+    "confidence": null
+  },
+  {
+    "text": " se",
+    "startMs": 27559,
+    "endMs": 27705,
+    "timestampMs": 27632,
+    "confidence": null
+  },
+  {
+    "text": " equivoca?",
+    "startMs": 27705,
+    "endMs": 28532,
+    "timestampMs": 28119,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Durante",
+    "startMs": 29264,
+    "endMs": 29540,
+    "timestampMs": 29402,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 29540,
+    "endMs": 29706,
+    "timestampMs": 29623,
+    "confidence": null
+  },
+  {
+    "text": " entrenamiento,",
+    "startMs": 29706,
+    "endMs": 30608,
+    "timestampMs": 30157,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " un",
+    "startMs": 30877,
+    "endMs": 31038,
+    "timestampMs": 30958,
+    "confidence": null
+  },
+  {
+    "text": " algoritmo",
+    "startMs": 31038,
+    "endMs": 31592,
+    "timestampMs": 31315,
+    "confidence": null
+  },
+  {
+    "text": " calcula",
+    "startMs": 31592,
+    "endMs": 32039,
+    "timestampMs": 31816,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 32039,
+    "endMs": 32236,
+    "timestampMs": 32138,
+    "confidence": null
+  },
+  {
+    "text": " error",
+    "startMs": 32236,
+    "endMs": 32701,
+    "timestampMs": 32469,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " y",
+    "startMs": 32972,
+    "endMs": 33190,
+    "timestampMs": 33081,
+    "confidence": null
+  },
+  {
+    "text": " ajusta",
+    "startMs": 33190,
+    "endMs": 33458,
+    "timestampMs": 33324,
+    "confidence": null
+  },
+  {
+    "text": " los",
+    "startMs": 33458,
+    "endMs": 33693,
+    "timestampMs": 33576,
+    "confidence": null
+  },
+  {
+    "text": " pesos",
+    "startMs": 33693,
+    "endMs": 33877,
+    "timestampMs": 33785,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 33877,
+    "endMs": 33977,
+    "timestampMs": 33927,
+    "confidence": null
+  },
+  {
+    "text": " las",
+    "startMs": 33977,
+    "endMs": 34162,
+    "timestampMs": 34070,
+    "confidence": null
+  },
+  {
+    "text": " conexiones",
+    "startMs": 34162,
+    "endMs": 34497,
+    "timestampMs": 34330,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " para",
+    "startMs": 34714,
+    "endMs": 34966,
+    "timestampMs": 34840,
+    "confidence": null
+  },
+  {
+    "text": " reducirlo.",
+    "startMs": 34966,
+    "endMs": 35988,
+    "timestampMs": 35477,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Este",
+    "startMs": 36734,
+    "endMs": 37218,
+    "timestampMs": 36976,
+    "confidence": null
+  },
+  {
+    "text": " proceso",
+    "startMs": 37218,
+    "endMs": 37605,
+    "timestampMs": 37412,
+    "confidence": null
+  },
+  {
+    "text": " se",
+    "startMs": 37605,
+    "endMs": 37818,
+    "timestampMs": 37712,
+    "confidence": null
+  },
+  {
+    "text": " repite",
+    "startMs": 37818,
+    "endMs": 38361,
+    "timestampMs": 38090,
+    "confidence": null
+  },
+  {
+    "text": " muchas",
+    "startMs": 38361,
+    "endMs": 38845,
+    "timestampMs": 38603,
+    "confidence": null
+  },
+  {
+    "text": " veces,",
+    "startMs": 38845,
+    "endMs": 39271,
+    "timestampMs": 39058,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " permitiendo",
+    "startMs": 39577,
+    "endMs": 40006,
+    "timestampMs": 39792,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 40006,
+    "endMs": 40136,
+    "timestampMs": 40071,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 40136,
+    "endMs": 40360,
+    "timestampMs": 40248,
+    "confidence": null
+  },
+  {
+    "text": " red",
+    "startMs": 40360,
+    "endMs": 40826,
+    "timestampMs": 40593,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " aprenda",
+    "startMs": 40826,
+    "endMs": 41124,
+    "timestampMs": 40975,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 41124,
+    "endMs": 41329,
+    "timestampMs": 41227,
+    "confidence": null
+  },
+  {
+    "text": " reconocer",
+    "startMs": 41329,
+    "endMs": 41571,
+    "timestampMs": 41450,
+    "confidence": null
+  },
+  {
+    "text": " patrones.",
+    "startMs": 41907,
+    "endMs": 42652,
+    "timestampMs": 42280,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Así,",
+    "startMs": 43074,
+    "endMs": 43484,
+    "timestampMs": 43279,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " una",
+    "startMs": 43799,
+    "endMs": 44023,
+    "timestampMs": 43911,
+    "confidence": null
+  },
+  {
+    "text": " red",
+    "startMs": 44005,
+    "endMs": 44195,
+    "timestampMs": 44100,
+    "confidence": null
+  },
+  {
+    "text": " neuronal",
+    "startMs": 44195,
+    "endMs": 44883,
+    "timestampMs": 44539,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " puede",
+    "startMs": 45157,
+    "endMs": 45552,
+    "timestampMs": 45355,
+    "confidence": null
+  },
+  {
+    "text": " aprender",
+    "startMs": 45552,
+    "endMs": 45683,
+    "timestampMs": 45618,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 45721,
+    "endMs": 45853,
+    "timestampMs": 45787,
+    "confidence": null
+  },
+  {
+    "text": " clasificar",
+    "startMs": 45853,
+    "endMs": 46454,
+    "timestampMs": 46154,
+    "confidence": null
+  },
+  {
+    "text": " imágenes,",
+    "startMs": 46454,
+    "endMs": 47225,
+    "timestampMs": 46840,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " reconocer",
+    "startMs": 47525,
+    "endMs": 47978,
+    "timestampMs": 47752,
+    "confidence": null
+  },
+  {
+    "text": " sonidos",
+    "startMs": 47978,
+    "endMs": 48733,
+    "timestampMs": 48356,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " o",
+    "startMs": 49010,
+    "endMs": 49277,
+    "timestampMs": 49144,
+    "confidence": null
+  },
+  {
+    "text": " procesar",
+    "startMs": 49277,
+    "endMs": 49694,
+    "timestampMs": 49486,
+    "confidence": null
+  },
+  {
+    "text": " lenguaje.",
+    "startMs": 49694,
+    "endMs": 50395,
+    "timestampMs": 50045,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " No",
+    "startMs": 50965,
+    "endMs": 51203,
+    "timestampMs": 51084,
+    "confidence": null
+  },
+  {
+    "text": " es",
+    "startMs": 51203,
+    "endMs": 51461,
+    "timestampMs": 51332,
+    "confidence": null
+  },
+  {
+    "text": " magia,",
+    "startMs": 51461,
+    "endMs": 51920,
+    "timestampMs": 51691,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " son",
+    "startMs": 52182,
+    "endMs": 52203,
+    "timestampMs": 52193,
+    "confidence": null
+  },
+  {
+    "text": " matemáticas,",
+    "startMs": 52406,
+    "endMs": 53342,
+    "timestampMs": 52874,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " datos",
+    "startMs": 53608,
+    "endMs": 54090,
+    "timestampMs": 53849,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 54090,
+    "endMs": 54331,
+    "timestampMs": 54211,
+    "confidence": null
+  },
+  {
+    "text": " aprendizaje.",
+    "startMs": 54331,
+    "endMs": 55354,
+    "timestampMs": 54843,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

@@ -7,6 +7,7 @@
  *   --ref <tag|commit>  what to compare against (default: v0.5.0)
  *   --fresh             renders the reference again
  *
+ * An episode that does not exist in the reference is skipped, and says so.
  * Nothing is downloaded and no image is committed: everything goes to
  * .regression/, which is ignored by Git. See docs/visual-regression.md.
  */
@@ -33,10 +34,24 @@ const { values: options, positionals } = parseArgs({
     fresh: { type: "boolean", default: false },
   },
 });
-// A new episode has no frames until it is finished and tagged.
-const episodes = selectEpisodes(positionals).filter((e) => e.regressionFrames);
-if (episodes.length === 0) {
+// A new episode has no frames until it is finished.
+const listed = selectEpisodes(positionals).filter((e) => e.regressionFrames);
+if (listed.length === 0) {
   stop(`${positionals.join(", ")}: without regressionFrames in episodes.mjs.`);
+}
+
+// Until its tag is the reference, a finished episode has nothing to compare to.
+const commit = run("git", ["rev-parse", `${options.ref}^{commit}`]).trim();
+const rootInReference = run("git", ["show", `${commit}:src/Root.tsx`]);
+const episodes = listed.filter(({ id, composition }) => {
+  const exists = rootInReference.includes(`id="${composition}"`);
+  if (!exists) {
+    console.log(`${id}: SKIPPED, it does not exist in ${options.ref}`);
+  }
+  return exists;
+});
+if (episodes.length === 0) {
+  stop(`Nothing to compare with ${options.ref}. Use --ref.`);
 }
 
 const workDir = path.join(root, ".regression");
@@ -112,7 +127,6 @@ const readInfo = (dir) => {
   return existsSync(file) ? JSON.parse(readFileSync(file, "utf8")) : null;
 };
 
-const commit = run("git", ["rev-parse", `${options.ref}^{commit}`]).trim();
 const reference = path.join(workDir, `reference-${commit.slice(0, 12)}`);
 const current = path.join(workDir, "current");
 mkdirSync(workDir, { recursive: true });
