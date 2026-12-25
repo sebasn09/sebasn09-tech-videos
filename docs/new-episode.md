@@ -119,4 +119,5 @@ regressionFrames: every(55, 1649),
 ```
 
 Commit, create the tag, and set it as the default of `--ref` in
-`scripts/visual-regression.mjs`. From then on, the new episode is also compared.
+`scripts/visual-regression.mjs`. From then on, the new episode is also compared. Until
+then the regression skips it, and says so.

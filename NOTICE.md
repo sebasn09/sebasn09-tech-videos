@@ -12,7 +12,7 @@ project locally, but not reuse or redistribute them in other works.
 | --------------------------------- | ------------------------------------------------------------------------------------------------------ |
 | Logo                              | `public/brand/`                                                                                        |
 | SebasN09 name and visual identity | Wherever they appear, including `docs/images/`                                                         |
-| Scripts of the episodes           | `script.txt`, `captions.json` and `whisper-raw.json` in `src/episodes/ep01-*` to `src/episodes/ep05-*` |
+| Scripts of the episodes           | `script.txt`, `captions.json` and `whisper-raw.json` in `src/episodes/ep01-*` to `src/episodes/ep06-*` |
 | Narrations and finished videos    | Not included in the repository                                                                         |
 
 The code that draws the visual identity, such as the colours in `src/brand`, is under
