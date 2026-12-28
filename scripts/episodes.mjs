@@ -93,6 +93,15 @@ export const EPISODES = [
     // Every 40, not 55, so that its shortest scene also has two frames.
     regressionFrames: every(40, 1806),
   },
+  {
+    id: "ep08",
+    composition: "Ep08-FeatureFlags",
+    output: "ep08-feature-flags",
+    dir: "src/episodes/ep08-feature-flags",
+    audio: "public/ep08-feature-flags-leveled.mp3",
+    captionsAudio: "public/ep08-feature-flags-leveled.mp3",
+    regressionFrames: every(55, 1657),
+  },
 ];
 
 /** Episodes with the given ids, or all of them when there are none. */

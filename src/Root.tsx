@@ -6,6 +6,7 @@ import { Episode as Ep04 } from "./episodes/ep04-devsecops/Episode";
 import { Episode as Ep05 } from "./episodes/ep05-kubernetes/Episode";
 import { Episode as Ep06 } from "./episodes/ep06-neural-networks/Episode";
 import { Episode as Ep07 } from "./episodes/ep07-observability/Episode";
+import { Episode as Ep08 } from "./episodes/ep08-feature-flags/Episode";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -62,6 +63,14 @@ export const RemotionRoot: React.FC = () => {
         id="Ep07-Observability"
         component={Ep07}
         durationInFrames={1807}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Ep08-FeatureFlags"
+        component={Ep08}
+        durationInFrames={1658}
         fps={30}
         width={1080}
         height={1920}
