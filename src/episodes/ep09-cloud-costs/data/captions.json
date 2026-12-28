@@ -1,0 +1,859 @@
+[
+  {
+    "text": " ¿Por",
+    "startMs": 140,
+    "endMs": 424,
+    "timestampMs": 282,
+    "confidence": null
+  },
+  {
+    "text": " qué",
+    "startMs": 424,
+    "endMs": 625,
+    "timestampMs": 525,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 625,
+    "endMs": 876,
+    "timestampMs": 751,
+    "confidence": null
+  },
+  {
+    "text": " aplicación",
+    "startMs": 876,
+    "endMs": 1360,
+    "timestampMs": 1118,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 1360,
+    "endMs": 1444,
+    "timestampMs": 1402,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 1444,
+    "endMs": 1611,
+    "timestampMs": 1528,
+    "confidence": null
+  },
+  {
+    "text": " nube",
+    "startMs": 1611,
+    "endMs": 2129,
+    "timestampMs": 1870,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " puede",
+    "startMs": 2129,
+    "endMs": 2313,
+    "timestampMs": 2221,
+    "confidence": null
+  },
+  {
+    "text": " volverse",
+    "startMs": 2313,
+    "endMs": 2765,
+    "timestampMs": 2539,
+    "confidence": null
+  },
+  {
+    "text": " tan",
+    "startMs": 2765,
+    "endMs": 2982,
+    "timestampMs": 2874,
+    "confidence": null
+  },
+  {
+    "text": " costosa?",
+    "startMs": 2982,
+    "endMs": 3951,
+    "timestampMs": 3467,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Cuando",
+    "startMs": 4959,
+    "endMs": 5213,
+    "timestampMs": 5086,
+    "confidence": null
+  },
+  {
+    "text": " desplegamos",
+    "startMs": 5213,
+    "endMs": 5897,
+    "timestampMs": 5555,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 5897,
+    "endMs": 6210,
+    "timestampMs": 6054,
+    "confidence": null
+  },
+  {
+    "text": " aplicación,",
+    "startMs": 6210,
+    "endMs": 6894,
+    "timestampMs": 6552,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " necesitamos",
+    "startMs": 7181,
+    "endMs": 8069,
+    "timestampMs": 7625,
+    "confidence": null
+  },
+  {
+    "text": " recursos",
+    "startMs": 8069,
+    "endMs": 8417,
+    "timestampMs": 8243,
+    "confidence": null
+  },
+  {
+    "text": " como",
+    "startMs": 8417,
+    "endMs": 8783,
+    "timestampMs": 8600,
+    "confidence": null
+  },
+  {
+    "text": " servidores,",
+    "startMs": 8783,
+    "endMs": 9671,
+    "timestampMs": 9227,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " almacenamiento,",
+    "startMs": 9983,
+    "endMs": 11030,
+    "timestampMs": 10507,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " bases",
+    "startMs": 11366,
+    "endMs": 11586,
+    "timestampMs": 11476,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 11586,
+    "endMs": 11841,
+    "timestampMs": 11714,
+    "confidence": null
+  },
+  {
+    "text": " datos",
+    "startMs": 11841,
+    "endMs": 12181,
+    "timestampMs": 12011,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 12181,
+    "endMs": 12402,
+    "timestampMs": 12292,
+    "confidence": null
+  },
+  {
+    "text": " conexiones",
+    "startMs": 12402,
+    "endMs": 12860,
+    "timestampMs": 12631,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 12860,
+    "endMs": 13098,
+    "timestampMs": 12979,
+    "confidence": null
+  },
+  {
+    "text": " red.",
+    "startMs": 13098,
+    "endMs": 13777,
+    "timestampMs": 13438,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " En",
+    "startMs": 14687,
+    "endMs": 14893,
+    "timestampMs": 14790,
+    "confidence": null
+  },
+  {
+    "text": " muchos",
+    "startMs": 14893,
+    "endMs": 15341,
+    "timestampMs": 15117,
+    "confidence": null
+  },
+  {
+    "text": " servicios",
+    "startMs": 15341,
+    "endMs": 15513,
+    "timestampMs": 15427,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 15513,
+    "endMs": 15634,
+    "timestampMs": 15574,
+    "confidence": null
+  },
+  {
+    "text": " nube",
+    "startMs": 15634,
+    "endMs": 16202,
+    "timestampMs": 15918,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " pagamos",
+    "startMs": 16483,
+    "endMs": 16960,
+    "timestampMs": 16722,
+    "confidence": null
+  },
+  {
+    "text": " según",
+    "startMs": 16960,
+    "endMs": 17161,
+    "timestampMs": 17061,
+    "confidence": null
+  },
+  {
+    "text": " los",
+    "startMs": 17161,
+    "endMs": 17583,
+    "timestampMs": 17372,
+    "confidence": null
+  },
+  {
+    "text": " recursos",
+    "startMs": 17583,
+    "endMs": 18005,
+    "timestampMs": 17794,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " contratados",
+    "startMs": 18005,
+    "endMs": 18592,
+    "timestampMs": 18299,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 18592,
+    "endMs": 18867,
+    "timestampMs": 18730,
+    "confidence": null
+  },
+  {
+    "text": " consumidos.",
+    "startMs": 18867,
+    "endMs": 19692,
+    "timestampMs": 19280,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Cuando",
+    "startMs": 20238,
+    "endMs": 20642,
+    "timestampMs": 20440,
+    "confidence": null
+  },
+  {
+    "text": " aumenta",
+    "startMs": 20642,
+    "endMs": 20873,
+    "timestampMs": 20758,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 20873,
+    "endMs": 21046,
+    "timestampMs": 20960,
+    "confidence": null
+  },
+  {
+    "text": " tráfico,",
+    "startMs": 21046,
+    "endMs": 21642,
+    "timestampMs": 21344,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " también",
+    "startMs": 21934,
+    "endMs": 22214,
+    "timestampMs": 22074,
+    "confidence": null
+  },
+  {
+    "text": " puede",
+    "startMs": 22214,
+    "endMs": 22675,
+    "timestampMs": 22445,
+    "confidence": null
+  },
+  {
+    "text": " aumentar",
+    "startMs": 22675,
+    "endMs": 22915,
+    "timestampMs": 22795,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " la",
+    "startMs": 22915,
+    "endMs": 23135,
+    "timestampMs": 23025,
+    "confidence": null
+  },
+  {
+    "text": " infraestructura",
+    "startMs": 23115,
+    "endMs": 23936,
+    "timestampMs": 23526,
+    "confidence": null
+  },
+  {
+    "text": " necesaria",
+    "startMs": 23936,
+    "endMs": 24797,
+    "timestampMs": 24367,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " para",
+    "startMs": 24797,
+    "endMs": 25017,
+    "timestampMs": 24907,
+    "confidence": null
+  },
+  {
+    "text": " atender",
+    "startMs": 25017,
+    "endMs": 25497,
+    "timestampMs": 25257,
+    "confidence": null
+  },
+  {
+    "text": " las",
+    "startMs": 25497,
+    "endMs": 25757,
+    "timestampMs": 25627,
+    "confidence": null
+  },
+  {
+    "text": " solicitudes.",
+    "startMs": 25757,
+    "endMs": 26658,
+    "timestampMs": 26208,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Pero",
+    "startMs": 27154,
+    "endMs": 27408,
+    "timestampMs": 27281,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 27408,
+    "endMs": 27661,
+    "timestampMs": 27535,
+    "confidence": null
+  },
+  {
+    "text": " todos",
+    "startMs": 27661,
+    "endMs": 27915,
+    "timestampMs": 27788,
+    "confidence": null
+  },
+  {
+    "text": " los",
+    "startMs": 27915,
+    "endMs": 28169,
+    "timestampMs": 28042,
+    "confidence": null
+  },
+  {
+    "text": " gastos",
+    "startMs": 28169,
+    "endMs": 28773,
+    "timestampMs": 28471,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " provienen",
+    "startMs": 28773,
+    "endMs": 29183,
+    "timestampMs": 28978,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 29183,
+    "endMs": 29300,
+    "timestampMs": 29242,
+    "confidence": null
+  },
+  {
+    "text": " los",
+    "startMs": 29300,
+    "endMs": 29554,
+    "timestampMs": 29427,
+    "confidence": null
+  },
+  {
+    "text": " usuarios.",
+    "startMs": 29554,
+    "endMs": 30256,
+    "timestampMs": 29905,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Servidores",
+    "startMs": 30738,
+    "endMs": 31348,
+    "timestampMs": 31043,
+    "confidence": null
+  },
+  {
+    "text": " sobredimensionados,",
+    "startMs": 31348,
+    "endMs": 32568,
+    "timestampMs": 31958,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " recursos",
+    "startMs": 32830,
+    "endMs": 33232,
+    "timestampMs": 33031,
+    "confidence": null
+  },
+  {
+    "text": " olvidados",
+    "startMs": 33232,
+    "endMs": 33825,
+    "timestampMs": 33529,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " y",
+    "startMs": 33825,
+    "endMs": 34151,
+    "timestampMs": 33988,
+    "confidence": null
+  },
+  {
+    "text": " transferencias",
+    "startMs": 34151,
+    "endMs": 34630,
+    "timestampMs": 34391,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 34630,
+    "endMs": 34936,
+    "timestampMs": 34783,
+    "confidence": null
+  },
+  {
+    "text": " datos",
+    "startMs": 34936,
+    "endMs": 35626,
+    "timestampMs": 35281,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " también",
+    "startMs": 35954,
+    "endMs": 36381,
+    "timestampMs": 36168,
+    "confidence": null
+  },
+  {
+    "text": " pueden",
+    "startMs": 36381,
+    "endMs": 36710,
+    "timestampMs": 36546,
+    "confidence": null
+  },
+  {
+    "text": " incrementar",
+    "startMs": 36710,
+    "endMs": 37137,
+    "timestampMs": 36924,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 37137,
+    "endMs": 37331,
+    "timestampMs": 37234,
+    "confidence": null
+  },
+  {
+    "text": " factura.",
+    "startMs": 37331,
+    "endMs": 38009,
+    "timestampMs": 37670,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Para",
+    "startMs": 38604,
+    "endMs": 38856,
+    "timestampMs": 38730,
+    "confidence": null
+  },
+  {
+    "text": " optimizar",
+    "startMs": 38856,
+    "endMs": 39325,
+    "timestampMs": 39091,
+    "confidence": null
+  },
+  {
+    "text": " estos",
+    "startMs": 39325,
+    "endMs": 39614,
+    "timestampMs": 39470,
+    "confidence": null
+  },
+  {
+    "text": " costos,",
+    "startMs": 39614,
+    "endMs": 40118,
+    "timestampMs": 39866,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " podemos",
+    "startMs": 40384,
+    "endMs": 40770,
+    "timestampMs": 40577,
+    "confidence": null
+  },
+  {
+    "text": " ajustar",
+    "startMs": 40770,
+    "endMs": 41046,
+    "timestampMs": 40908,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 41046,
+    "endMs": 41468,
+    "timestampMs": 41257,
+    "confidence": null
+  },
+  {
+    "text": " capacidad,",
+    "startMs": 41468,
+    "endMs": 42001,
+    "timestampMs": 41735,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " automatizar",
+    "startMs": 42322,
+    "endMs": 42889,
+    "timestampMs": 42606,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 42889,
+    "endMs": 43135,
+    "timestampMs": 43012,
+    "confidence": null
+  },
+  {
+    "text": " escalado",
+    "startMs": 43135,
+    "endMs": 43834,
+    "timestampMs": 43485,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " y",
+    "startMs": 44140,
+    "endMs": 44364,
+    "timestampMs": 44252,
+    "confidence": null
+  },
+  {
+    "text": " monitorear",
+    "startMs": 44364,
+    "endMs": 45053,
+    "timestampMs": 44709,
+    "confidence": null
+  },
+  {
+    "text": " continuamente",
+    "startMs": 45053,
+    "endMs": 45587,
+    "timestampMs": 45320,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 45587,
+    "endMs": 45932,
+    "timestampMs": 45760,
+    "confidence": null
+  },
+  {
+    "text": " consumo.",
+    "startMs": 45932,
+    "endMs": 46535,
+    "timestampMs": 46234,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " El",
+    "startMs": 47254,
+    "endMs": 47465,
+    "timestampMs": 47360,
+    "confidence": null
+  },
+  {
+    "text": " objetivo",
+    "startMs": 47465,
+    "endMs": 47941,
+    "timestampMs": 47703,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " no",
+    "startMs": 48235,
+    "endMs": 48420,
+    "timestampMs": 48328,
+    "confidence": null
+  },
+  {
+    "text": " es",
+    "startMs": 48420,
+    "endMs": 48882,
+    "timestampMs": 48651,
+    "confidence": null
+  },
+  {
+    "text": " simplemente",
+    "startMs": 48882,
+    "endMs": 49438,
+    "timestampMs": 49160,
+    "confidence": null
+  },
+  {
+    "text": " tener",
+    "startMs": 49438,
+    "endMs": 49692,
+    "timestampMs": 49565,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " la",
+    "startMs": 49692,
+    "endMs": 49947,
+    "timestampMs": 49820,
+    "confidence": null
+  },
+  {
+    "text": " infraestructura",
+    "startMs": 49947,
+    "endMs": 50896,
+    "timestampMs": 50422,
+    "confidence": null
+  },
+  {
+    "text": " más",
+    "startMs": 50896,
+    "endMs": 51127,
+    "timestampMs": 51012,
+    "confidence": null
+  },
+  {
+    "text": " barata,",
+    "startMs": 51127,
+    "endMs": 51243,
+    "timestampMs": 51185,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " sino",
+    "startMs": 51705,
+    "endMs": 52135,
+    "timestampMs": 51920,
+    "confidence": null
+  },
+  {
+    "text": " encontrar",
+    "startMs": 52135,
+    "endMs": 52330,
+    "timestampMs": 52233,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 52330,
+    "endMs": 52603,
+    "timestampMs": 52467,
+    "confidence": null
+  },
+  {
+    "text": " equilibrio",
+    "startMs": 52603,
+    "endMs": 53248,
+    "timestampMs": 52926,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " entre",
+    "startMs": 53248,
+    "endMs": 53560,
+    "timestampMs": 53404,
+    "confidence": null
+  },
+  {
+    "text": " rendimiento,",
+    "startMs": 53560,
+    "endMs": 54341,
+    "timestampMs": 53951,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " disponibilidad",
+    "startMs": 54602,
+    "endMs": 55506,
+    "timestampMs": 55054,
+    "confidence": null
+  },
+  {
+    "text": " y",
+    "startMs": 55506,
+    "endMs": 55653,
+    "timestampMs": 55580,
+    "confidence": null
+  },
+  {
+    "text": " costo.",
+    "startMs": 55783,
+    "endMs": 56410,
+    "timestampMs": 56097,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Una",
+    "startMs": 56872,
+    "endMs": 57056,
+    "timestampMs": 56964,
+    "confidence": null
+  },
+  {
+    "text": " buena",
+    "startMs": 57056,
+    "endMs": 57240,
+    "timestampMs": 57148,
+    "confidence": null
+  },
+  {
+    "text": " arquitectura",
+    "startMs": 57240,
+    "endMs": 58084,
+    "timestampMs": 57662,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " también",
+    "startMs": 58378,
+    "endMs": 58976,
+    "timestampMs": 58677,
+    "confidence": null
+  },
+  {
+    "text": " es",
+    "startMs": 58976,
+    "endMs": 59245,
+    "timestampMs": 59111,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 59245,
+    "endMs": 59575,
+    "timestampMs": 59410,
+    "confidence": null
+  },
+  {
+    "text": " decisión",
+    "startMs": 59575,
+    "endMs": 59960,
+    "timestampMs": 59768,
+    "confidence": null
+  },
+  {
+    "text": " económica.",
+    "startMs": 59960,
+    "endMs": 60442,
+    "timestampMs": 60201,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

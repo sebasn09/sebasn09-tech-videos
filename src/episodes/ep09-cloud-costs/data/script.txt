@@ -1,0 +1,23 @@
+¿Por qué una aplicación en la nube| puede volverse tan costosa?
+Cuando desplegamos una aplicación,
+necesitamos recursos como servidores,
+almacenamiento,
+bases de datos y conexiones de red.
+En muchos servicios de nube
+pagamos según los recursos| contratados o consumidos.
+Cuando aumenta el tráfico,
+también puede aumentar| la infraestructura necesaria| para atender las solicitudes.
+Pero no todos los gastos| provienen de los usuarios.
+Servidores sobredimensionados,
+recursos olvidados| y transferencias de datos
+también pueden incrementar la factura.
+Para optimizar estos costos,
+podemos ajustar la capacidad,
+automatizar el escalado
+y monitorear continuamente el consumo.
+El objetivo
+no es simplemente tener| la infraestructura más barata,
+sino encontrar un equilibrio| entre rendimiento,
+disponibilidad y costo.
+Una buena arquitectura
+también es una decisión económica.

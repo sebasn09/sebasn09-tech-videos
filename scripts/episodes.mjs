@@ -102,6 +102,15 @@ export const EPISODES = [
     captionsAudio: "public/ep08-feature-flags-leveled.mp3",
     regressionFrames: every(55, 1657),
   },
+  {
+    id: "ep09",
+    composition: "Ep09-CloudCosts",
+    output: "ep09-cloud-costs",
+    dir: "src/episodes/ep09-cloud-costs",
+    audio: "public/ep09-cloud-costs-leveled.mp3",
+    captionsAudio: "public/ep09-cloud-costs-leveled.mp3",
+    regressionFrames: every(55, 1822),
+  },
 ];
 
 /** Episodes with the given ids, or all of them when there are none. */
