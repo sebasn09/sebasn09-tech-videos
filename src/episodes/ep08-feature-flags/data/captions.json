@@ -1,0 +1,845 @@
+[
+  {
+    "text": " ¿Sabías",
+    "startMs": 140,
+    "endMs": 568,
+    "timestampMs": 354,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 568,
+    "endMs": 781,
+    "timestampMs": 675,
+    "confidence": null
+  },
+  {
+    "text": " puedes",
+    "startMs": 781,
+    "endMs": 1084,
+    "timestampMs": 933,
+    "confidence": null
+  },
+  {
+    "text": " activar",
+    "startMs": 1084,
+    "endMs": 1476,
+    "timestampMs": 1280,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " nuevas",
+    "startMs": 1476,
+    "endMs": 1779,
+    "timestampMs": 1628,
+    "confidence": null
+  },
+  {
+    "text": " funcionalidades",
+    "startMs": 1779,
+    "endMs": 2795,
+    "timestampMs": 2287,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " sin",
+    "startMs": 2795,
+    "endMs": 3062,
+    "timestampMs": 2929,
+    "confidence": null
+  },
+  {
+    "text": " volver",
+    "startMs": 3062,
+    "endMs": 3258,
+    "timestampMs": 3160,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 3258,
+    "endMs": 3418,
+    "timestampMs": 3338,
+    "confidence": null
+  },
+  {
+    "text": " desplegar",
+    "startMs": 3418,
+    "endMs": 3828,
+    "timestampMs": 3623,
+    "confidence": null
+  },
+  {
+    "text": " tu",
+    "startMs": 3828,
+    "endMs": 3971,
+    "timestampMs": 3900,
+    "confidence": null
+  },
+  {
+    "text": " aplicación?",
+    "startMs": 3971,
+    "endMs": 4951,
+    "timestampMs": 4461,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Esto",
+    "startMs": 5621,
+    "endMs": 5846,
+    "timestampMs": 5734,
+    "confidence": null
+  },
+  {
+    "text": " es",
+    "startMs": 5846,
+    "endMs": 6357,
+    "timestampMs": 6102,
+    "confidence": null
+  },
+  {
+    "text": " posible",
+    "startMs": 6357,
+    "endMs": 6909,
+    "timestampMs": 6633,
+    "confidence": null
+  },
+  {
+    "text": " gracias",
+    "startMs": 6909,
+    "endMs": 7236,
+    "timestampMs": 7073,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " a",
+    "startMs": 7236,
+    "endMs": 7359,
+    "timestampMs": 7298,
+    "confidence": null
+  },
+  {
+    "text": " las",
+    "startMs": 7359,
+    "endMs": 7604,
+    "timestampMs": 7482,
+    "confidence": null
+  },
+  {
+    "text": " Feature",
+    "startMs": 7604,
+    "endMs": 8013,
+    "timestampMs": 7809,
+    "confidence": null
+  },
+  {
+    "text": " Flags.",
+    "startMs": 8013,
+    "endMs": 8565,
+    "timestampMs": 8289,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Imagina",
+    "startMs": 9119,
+    "endMs": 9497,
+    "timestampMs": 9308,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 9497,
+    "endMs": 9917,
+    "timestampMs": 9707,
+    "confidence": null
+  },
+  {
+    "text": " desarrollas",
+    "startMs": 9917,
+    "endMs": 10443,
+    "timestampMs": 10180,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " un",
+    "startMs": 10443,
+    "endMs": 10653,
+    "timestampMs": 10548,
+    "confidence": null
+  },
+  {
+    "text": " nuevo",
+    "startMs": 10653,
+    "endMs": 11094,
+    "timestampMs": 10874,
+    "confidence": null
+  },
+  {
+    "text": " sistema",
+    "startMs": 11094,
+    "endMs": 11325,
+    "timestampMs": 11210,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 11325,
+    "endMs": 11577,
+    "timestampMs": 11451,
+    "confidence": null
+  },
+  {
+    "text": " pagos,",
+    "startMs": 11577,
+    "endMs": 11998,
+    "timestampMs": 11788,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " pero",
+    "startMs": 12422,
+    "endMs": 13051,
+    "timestampMs": 12737,
+    "confidence": null
+  },
+  {
+    "text": " todavía",
+    "startMs": 13051,
+    "endMs": 13500,
+    "timestampMs": 13276,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 13500,
+    "endMs": 13806,
+    "timestampMs": 13653,
+    "confidence": null
+  },
+  {
+    "text": " quieres",
+    "startMs": 13806,
+    "endMs": 14111,
+    "timestampMs": 13959,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " habilitarlo",
+    "startMs": 14111,
+    "endMs": 14632,
+    "timestampMs": 14372,
+    "confidence": null
+  },
+  {
+    "text": " para",
+    "startMs": 14632,
+    "endMs": 14920,
+    "timestampMs": 14776,
+    "confidence": null
+  },
+  {
+    "text": " todos.",
+    "startMs": 14920,
+    "endMs": 15567,
+    "timestampMs": 15244,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Con",
+    "startMs": 16151,
+    "endMs": 16318,
+    "timestampMs": 16235,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 16318,
+    "endMs": 16502,
+    "timestampMs": 16410,
+    "confidence": null
+  },
+  {
+    "text": " bandera",
+    "startMs": 16502,
+    "endMs": 16786,
+    "timestampMs": 16644,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 16786,
+    "endMs": 16920,
+    "timestampMs": 16853,
+    "confidence": null
+  },
+  {
+    "text": " funcionalidad",
+    "startMs": 16920,
+    "endMs": 17940,
+    "timestampMs": 17430,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " puedes",
+    "startMs": 18272,
+    "endMs": 18752,
+    "timestampMs": 18512,
+    "confidence": null
+  },
+  {
+    "text": " mantener",
+    "startMs": 18752,
+    "endMs": 18981,
+    "timestampMs": 18867,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 18981,
+    "endMs": 19252,
+    "timestampMs": 19117,
+    "confidence": null
+  },
+  {
+    "text": " código",
+    "startMs": 19252,
+    "endMs": 19523,
+    "timestampMs": 19388,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " en",
+    "startMs": 19523,
+    "endMs": 19920,
+    "timestampMs": 19722,
+    "confidence": null
+  },
+  {
+    "text": " producción",
+    "startMs": 19920,
+    "endMs": 20253,
+    "timestampMs": 20087,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " y",
+    "startMs": 20552,
+    "endMs": 20919,
+    "timestampMs": 20736,
+    "confidence": null
+  },
+  {
+    "text": " controlar",
+    "startMs": 20919,
+    "endMs": 21374,
+    "timestampMs": 21147,
+    "confidence": null
+  },
+  {
+    "text": " quién",
+    "startMs": 21374,
+    "endMs": 21741,
+    "timestampMs": 21558,
+    "confidence": null
+  },
+  {
+    "text": " tiene",
+    "startMs": 21741,
+    "endMs": 22056,
+    "timestampMs": 21899,
+    "confidence": null
+  },
+  {
+    "text": " acceso.",
+    "startMs": 22056,
+    "endMs": 22581,
+    "timestampMs": 22319,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Puedes",
+    "startMs": 23016,
+    "endMs": 23460,
+    "timestampMs": 23238,
+    "confidence": null
+  },
+  {
+    "text": " activarlo",
+    "startMs": 23460,
+    "endMs": 24086,
+    "timestampMs": 23773,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " primero",
+    "startMs": 24106,
+    "endMs": 24449,
+    "timestampMs": 24278,
+    "confidence": null
+  },
+  {
+    "text": " para",
+    "startMs": 24449,
+    "endMs": 24610,
+    "timestampMs": 24530,
+    "confidence": null
+  },
+  {
+    "text": " tu",
+    "startMs": 24610,
+    "endMs": 24933,
+    "timestampMs": 24772,
+    "confidence": null
+  },
+  {
+    "text": " equipo.",
+    "startMs": 24933,
+    "endMs": 25095,
+    "timestampMs": 25014,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Después,",
+    "startMs": 25428,
+    "endMs": 25943,
+    "timestampMs": 25686,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " para",
+    "startMs": 26240,
+    "endMs": 26435,
+    "timestampMs": 26338,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 26435,
+    "endMs": 26717,
+    "timestampMs": 26576,
+    "confidence": null
+  },
+  {
+    "text": " pequeño",
+    "startMs": 26717,
+    "endMs": 27129,
+    "timestampMs": 26923,
+    "confidence": null
+  },
+  {
+    "text": " porcentaje",
+    "startMs": 27129,
+    "endMs": 27779,
+    "timestampMs": 27454,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 27779,
+    "endMs": 28017,
+    "timestampMs": 27898,
+    "confidence": null
+  },
+  {
+    "text": " usuarios",
+    "startMs": 28017,
+    "endMs": 28451,
+    "timestampMs": 28234,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " y",
+    "startMs": 28795,
+    "endMs": 29258,
+    "timestampMs": 29027,
+    "confidence": null
+  },
+  {
+    "text": " aumentar",
+    "startMs": 29258,
+    "endMs": 29500,
+    "timestampMs": 29379,
+    "confidence": null
+  },
+  {
+    "text": " su",
+    "startMs": 29500,
+    "endMs": 29722,
+    "timestampMs": 29611,
+    "confidence": null
+  },
+  {
+    "text": " disponibilidad",
+    "startMs": 29722,
+    "endMs": 30649,
+    "timestampMs": 30186,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " progresivamente.",
+    "startMs": 30649,
+    "endMs": 31616,
+    "timestampMs": 31133,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Si",
+    "startMs": 32169,
+    "endMs": 32450,
+    "timestampMs": 32310,
+    "confidence": null
+  },
+  {
+    "text": " detectas",
+    "startMs": 32450,
+    "endMs": 33067,
+    "timestampMs": 32759,
+    "confidence": null
+  },
+  {
+    "text": " problemas,",
+    "startMs": 33067,
+    "endMs": 33554,
+    "timestampMs": 33311,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " puedes",
+    "startMs": 33831,
+    "endMs": 34079,
+    "timestampMs": 33955,
+    "confidence": null
+  },
+  {
+    "text": " desactivarlo",
+    "startMs": 34079,
+    "endMs": 34742,
+    "timestampMs": 34411,
+    "confidence": null
+  },
+  {
+    "text": " sin",
+    "startMs": 35156,
+    "endMs": 35404,
+    "timestampMs": 35280,
+    "confidence": null
+  },
+  {
+    "text": " necesidad",
+    "startMs": 35404,
+    "endMs": 36004,
+    "timestampMs": 35704,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " de",
+    "startMs": 36004,
+    "endMs": 36439,
+    "timestampMs": 36222,
+    "confidence": null
+  },
+  {
+    "text": " realizar",
+    "startMs": 36439,
+    "endMs": 36708,
+    "timestampMs": 36574,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 36708,
+    "endMs": 36935,
+    "timestampMs": 36822,
+    "confidence": null
+  },
+  {
+    "text": " nuevo",
+    "startMs": 36935,
+    "endMs": 37225,
+    "timestampMs": 37080,
+    "confidence": null
+  },
+  {
+    "text": " despliegue.",
+    "startMs": 37225,
+    "endMs": 37743,
+    "timestampMs": 37484,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Las",
+    "startMs": 38289,
+    "endMs": 38498,
+    "timestampMs": 38394,
+    "confidence": null
+  },
+  {
+    "text": " Feature",
+    "startMs": 38498,
+    "endMs": 38938,
+    "timestampMs": 38718,
+    "confidence": null
+  },
+  {
+    "text": " Flags",
+    "startMs": 38938,
+    "endMs": 39671,
+    "timestampMs": 39305,
+    "confidence": null
+  },
+  {
+    "text": " permiten",
+    "startMs": 39671,
+    "endMs": 40153,
+    "timestampMs": 39912,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " separar",
+    "startMs": 40153,
+    "endMs": 40551,
+    "timestampMs": 40352,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 40551,
+    "endMs": 40760,
+    "timestampMs": 40656,
+    "confidence": null
+  },
+  {
+    "text": " despliegue",
+    "startMs": 40760,
+    "endMs": 41054,
+    "timestampMs": 40907,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " del",
+    "startMs": 41326,
+    "endMs": 41514,
+    "timestampMs": 41420,
+    "confidence": null
+  },
+  {
+    "text": " lanzamiento",
+    "startMs": 41514,
+    "endMs": 42143,
+    "timestampMs": 41829,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 42143,
+    "endMs": 42373,
+    "timestampMs": 42258,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 42373,
+    "endMs": 42666,
+    "timestampMs": 42520,
+    "confidence": null
+  },
+  {
+    "text": " funcionalidad.",
+    "startMs": 42666,
+    "endMs": 43462,
+    "timestampMs": 43064,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " También",
+    "startMs": 44042,
+    "endMs": 44320,
+    "timestampMs": 44181,
+    "confidence": null
+  },
+  {
+    "text": " facilitan",
+    "startMs": 44619,
+    "endMs": 45047,
+    "timestampMs": 44833,
+    "confidence": null
+  },
+  {
+    "text": " la",
+    "startMs": 45047,
+    "endMs": 45410,
+    "timestampMs": 45229,
+    "confidence": null
+  },
+  {
+    "text": " experimentación",
+    "startMs": 45410,
+    "endMs": 46350,
+    "timestampMs": 45880,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " y",
+    "startMs": 46629,
+    "endMs": 46878,
+    "timestampMs": 46754,
+    "confidence": null
+  },
+  {
+    "text": " reducen",
+    "startMs": 46878,
+    "endMs": 47251,
+    "timestampMs": 47065,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 47251,
+    "endMs": 47479,
+    "timestampMs": 47365,
+    "confidence": null
+  },
+  {
+    "text": " riesgo",
+    "startMs": 47479,
+    "endMs": 47769,
+    "timestampMs": 47624,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " de",
+    "startMs": 47769,
+    "endMs": 48080,
+    "timestampMs": 47925,
+    "confidence": null
+  },
+  {
+    "text": " introducir",
+    "startMs": 48080,
+    "endMs": 48722,
+    "timestampMs": 48401,
+    "confidence": null
+  },
+  {
+    "text": " cambios.",
+    "startMs": 48722,
+    "endMs": 48992,
+    "timestampMs": 48857,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Pero",
+    "startMs": 49379,
+    "endMs": 49599,
+    "timestampMs": 49489,
+    "confidence": null
+  },
+  {
+    "text": " recuerda:",
+    "startMs": 49599,
+    "endMs": 50182,
+    "timestampMs": 49891,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " las",
+    "startMs": 50511,
+    "endMs": 50730,
+    "timestampMs": 50621,
+    "confidence": null
+  },
+  {
+    "text": " banderas",
+    "startMs": 50730,
+    "endMs": 51128,
+    "timestampMs": 50929,
+    "confidence": null
+  },
+  {
+    "text": " temporales",
+    "startMs": 51128,
+    "endMs": 52082,
+    "timestampMs": 51605,
+    "confidence": null
+  },
+  {
+    "text": " deben",
+    "startMs": 52082,
+    "endMs": 52439,
+    "timestampMs": 52261,
+    "confidence": null
+  },
+  {
+    "text": " eliminarse",
+    "startMs": 52439,
+    "endMs": 53055,
+    "timestampMs": 52747,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " cuando",
+    "startMs": 53055,
+    "endMs": 53373,
+    "timestampMs": 53214,
+    "confidence": null
+  },
+  {
+    "text": " dejan",
+    "startMs": 53373,
+    "endMs": 53652,
+    "timestampMs": 53513,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 53652,
+    "endMs": 53831,
+    "timestampMs": 53742,
+    "confidence": null
+  },
+  {
+    "text": " ser",
+    "startMs": 53831,
+    "endMs": 54109,
+    "timestampMs": 53970,
+    "confidence": null
+  },
+  {
+    "text": " necesarias.",
+    "startMs": 54109,
+    "endMs": 54824,
+    "timestampMs": 54467,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

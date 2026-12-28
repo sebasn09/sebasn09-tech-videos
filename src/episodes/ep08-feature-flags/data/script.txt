@@ -1,0 +1,18 @@
+¿Sabías que puedes activar nuevas funcionalidades| sin volver a desplegar tu aplicación?
+Esto es posible gracias a las Feature Flags.
+Imagina que desarrollas un nuevo sistema de pagos,
+pero todavía no quieres habilitarlo para todos.
+Con una bandera de funcionalidad
+puedes mantener el código en producción
+y controlar quién tiene acceso.
+Puedes activarlo primero para tu equipo.
+Después,
+para un pequeño porcentaje de usuarios
+y aumentar su disponibilidad progresivamente.
+Si detectas problemas,
+puedes desactivarlo sin necesidad de realizar un nuevo despliegue.
+Las Feature Flags permiten separar el despliegue| del lanzamiento de una funcionalidad.
+También facilitan la experimentación
+y reducen el riesgo de introducir cambios.
+Pero recuerda:
+las banderas temporales deben eliminarse| cuando dejan de ser necesarias.
