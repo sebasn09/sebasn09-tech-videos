@@ -29,6 +29,8 @@ import { EPISODES, selectEpisodes } from "./episodes.mjs";
 import { root } from "./remotion.mjs";
 
 const MAX_CHARS_PER_PAGE = 38;
+/** Below it, Whisper did not really measure the last word of a line. */
+const MIN_LAST_WORD_MS = 50;
 /** Words that should not be left hanging at the end of a page. */
 const NO_BREAK_AFTER = new Set(
   "a al antes cuando de del el en hacia la las los nueva para pequeño se sin sus un una y".split(
@@ -175,13 +177,14 @@ const captions = lines.flatMap((source) => {
     }
   }
 
-  // A last word without duration shares the time given to the previous one.
+  // A last word with (almost) no duration shares the time of the previous one.
   const [previous, final] = words.slice(-2);
-  if (final && final.pieces.at(-1).endMs === final.pieces[0].startMs) {
+  const lastEnd = words.at(-1).pieces.at(-1).endMs;
+  if (final && lastEnd - final.pieces[0].startMs < MIN_LAST_WORD_MS) {
     const from = previous.pieces.at(-1).startMs;
     const { length } = previous.text;
     const share = length / (length + final.text.length);
-    const cut = Math.round(from + (final.pieces[0].startMs - from) * share);
+    const cut = Math.round(from + (lastEnd - from) * share);
     previous.pieces.at(-1).endMs = cut;
     final.pieces[0].startMs = cut;
   }

@@ -1,26 +1,26 @@
 # New episode
 
 How to add an episode from the template in `src/episodes/_template`. The examples
-use `ep09` and the name `ep09-topic`.
+use `ep10` and the name `ep10-topic`.
 
 You need the main install, ffmpeg in the PATH and, for step 3, the optional
 [transcription package](../tools/transcription/README.md).
 
 ## 1. Copy the template
 
-Copy `src/episodes/_template` to `src/episodes/ep09-topic`. It has two scenes, the
+Copy `src/episodes/_template` to `src/episodes/ep10-topic`. It has two scenes, the
 timing, the script and empty captions. The template itself is not registered, so
 it never shows up in Remotion Studio.
 
 ## 2. Add the narration
 
-Save the recording as `public/ep09-topic.mp3` and make the levelled copy:
+Save the recording as `public/ep10-topic.mp3` and make the levelled copy:
 
 ```console
-npm run audio:level -- public/ep09-topic.mp3
+npm run audio:level -- public/ep10-topic.mp3
 ```
 
-It creates `public/ep09-topic-leveled.mp3` and does not touch the original. Git ignores
+It creates `public/ep10-topic-leveled.mp3` and does not touch the original. Git ignores
 both: keep your own backup. Write
 that name in the `audio` prop of `Episode.tsx`.
 
@@ -28,33 +28,36 @@ Register the episode in `scripts/episodes.mjs`:
 
 ```js
 {
-  id: "ep09",
-  composition: "Ep09-Topic",
-  output: "ep09-topic",
-  dir: "src/episodes/ep09-topic",
-  audio: "public/ep09-topic-leveled.mp3",
-  captionsAudio: "public/ep09-topic-leveled.mp3",
+  id: "ep10",
+  composition: "Ep10-Topic",
+  output: "ep10-topic",
+  dir: "src/episodes/ep10-topic",
+  audio: "public/ep10-topic-leveled.mp3",
+  captionsAudio: "public/ep10-topic-leveled.mp3",
 },
 ```
 
 ## 3. Make the captions
 
 ```console
-npm run transcribe -- ep09
+npm run transcribe -- ep10
 ```
 
 Then write the exact words of the narration in `data/script.txt`, with one line for
 each segment between pauses, and build the captions:
 
 ```console
-npm run captions -- ep09
+npm run captions -- ep10
 ```
 
 It also saves the pauses of the voice in `data/pauses.json`, so the captions can be
 checked without the audio.
 
 The script corrects the wording of Whisper with yours. If it stops, the number of
-lines or words does not match what it heard. These marks help:
+lines or words does not match what it heard. If Whisper gives the last
+word of a line less than 50 ms, that word shares the time of the previous one.
+
+These marks help:
 
 | Mark                 | Use                                                      |
 | -------------------- | -------------------------------------------------------- |
@@ -68,15 +71,15 @@ lines or words does not match what it heard. These marks help:
 Get the length of the audio in seconds:
 
 ```console
-ffprobe -v error -show_entries format=duration -of csv=p=0 public/ep09-topic-leveled.mp3
+ffprobe -v error -show_entries format=duration -of csv=p=0 public/ep10-topic-leveled.mp3
 ```
 
 Multiply it by 30, round it up, and add the composition to `src/Root.tsx`:
 
 ```tsx
 <Composition
-  id="Ep09-Topic"
-  component={Ep09}
+  id="Ep10-Topic"
+  component={Ep10}
   durationInFrames={1650}
   fps={30}
   width={1080}
@@ -103,11 +106,11 @@ npm run lint
 npm run format:check
 npm run captions:check
 npm run regression
-npm run render -- ep09
+npm run render -- ep10
 ```
 
 `regression` confirms that the earlier episodes did not change. The video goes to
-`out/ep09-topic.mp4`.
+`out/ep10-topic.mp4`.
 
 ## 7. Protect it
 
