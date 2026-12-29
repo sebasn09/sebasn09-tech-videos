@@ -1,7 +1,7 @@
 # Visual regression
 
 Checks that a change in the code does not alter the finished episodes. It
-renders the same frames from a Git reference (`v1.5.0` by default) and from the
+renders the same frames from a Git reference (`v1.6.0` by default) and from the
 working tree, on the same machine, and compares the images byte by byte.
 
 ## Usage
