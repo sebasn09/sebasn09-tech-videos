@@ -1,0 +1,885 @@
+[
+  {
+    "text": " ¿Cómo",
+    "startMs": 120,
+    "endMs": 539,
+    "timestampMs": 330,
+    "confidence": null
+  },
+  {
+    "text": " puede",
+    "startMs": 539,
+    "endMs": 758,
+    "timestampMs": 649,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " una",
+    "startMs": 758,
+    "endMs": 977,
+    "timestampMs": 868,
+    "confidence": null
+  },
+  {
+    "text": " inteligencia",
+    "startMs": 977,
+    "endMs": 1889,
+    "timestampMs": 1433,
+    "confidence": null
+  },
+  {
+    "text": " artificial",
+    "startMs": 1889,
+    "endMs": 2545,
+    "timestampMs": 2217,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " responder",
+    "startMs": 2545,
+    "endMs": 3001,
+    "timestampMs": 2773,
+    "confidence": null
+  },
+  {
+    "text": " preguntas",
+    "startMs": 3001,
+    "endMs": 3366,
+    "timestampMs": 3184,
+    "confidence": null
+  },
+  {
+    "text": " sobre",
+    "startMs": 3366,
+    "endMs": 3694,
+    "timestampMs": 3530,
+    "confidence": null
+  },
+  {
+    "text": " documentos",
+    "startMs": 3694,
+    "endMs": 4223,
+    "timestampMs": 3959,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " que",
+    "startMs": 4223,
+    "endMs": 4496,
+    "timestampMs": 4360,
+    "confidence": null
+  },
+  {
+    "text": " nunca",
+    "startMs": 4496,
+    "endMs": 4879,
+    "timestampMs": 4688,
+    "confidence": null
+  },
+  {
+    "text": " utilizó",
+    "startMs": 4879,
+    "endMs": 5390,
+    "timestampMs": 5135,
+    "confidence": null
+  },
+  {
+    "text": " durante",
+    "startMs": 5390,
+    "endMs": 5608,
+    "timestampMs": 5499,
+    "confidence": null
+  },
+  {
+    "text": " su",
+    "startMs": 5608,
+    "endMs": 5791,
+    "timestampMs": 5700,
+    "confidence": null
+  },
+  {
+    "text": " entrenamiento?",
+    "startMs": 5791,
+    "endMs": 6976,
+    "timestampMs": 6384,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Una",
+    "startMs": 7803,
+    "endMs": 8183,
+    "timestampMs": 7993,
+    "confidence": null
+  },
+  {
+    "text": " posible",
+    "startMs": 8183,
+    "endMs": 8483,
+    "timestampMs": 8333,
+    "confidence": null
+  },
+  {
+    "text": " solución",
+    "startMs": 8483,
+    "endMs": 9203,
+    "timestampMs": 8843,
+    "confidence": null
+  },
+  {
+    "text": " es",
+    "startMs": 9203,
+    "endMs": 9483,
+    "timestampMs": 9343,
+    "confidence": null
+  },
+  {
+    "text": " RAG,",
+    "startMs": 9483,
+    "endMs": 9823,
+    "timestampMs": 9653,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " o",
+    "startMs": 10168,
+    "endMs": 10466,
+    "timestampMs": 10317,
+    "confidence": null
+  },
+  {
+    "text": " generación",
+    "startMs": 10466,
+    "endMs": 11028,
+    "timestampMs": 10747,
+    "confidence": null
+  },
+  {
+    "text": " aumentada",
+    "startMs": 11028,
+    "endMs": 11523,
+    "timestampMs": 11276,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " por",
+    "startMs": 11523,
+    "endMs": 11771,
+    "timestampMs": 11647,
+    "confidence": null
+  },
+  {
+    "text": " recuperación.",
+    "startMs": 11771,
+    "endMs": 12813,
+    "timestampMs": 12292,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Imagina",
+    "startMs": 13580,
+    "endMs": 13870,
+    "timestampMs": 13725,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 13870,
+    "endMs": 14178,
+    "timestampMs": 14024,
+    "confidence": null
+  },
+  {
+    "text": " tienes",
+    "startMs": 14178,
+    "endMs": 14468,
+    "timestampMs": 14323,
+    "confidence": null
+  },
+  {
+    "text": " cientos",
+    "startMs": 14468,
+    "endMs": 14854,
+    "timestampMs": 14661,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " de",
+    "startMs": 14854,
+    "endMs": 15125,
+    "timestampMs": 14990,
+    "confidence": null
+  },
+  {
+    "text": " documentos",
+    "startMs": 15125,
+    "endMs": 15665,
+    "timestampMs": 15395,
+    "confidence": null
+  },
+  {
+    "text": " técnicos",
+    "startMs": 15665,
+    "endMs": 16341,
+    "timestampMs": 16003,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " y",
+    "startMs": 16627,
+    "endMs": 16817,
+    "timestampMs": 16722,
+    "confidence": null
+  },
+  {
+    "text": " necesitas",
+    "startMs": 16817,
+    "endMs": 17489,
+    "timestampMs": 17153,
+    "confidence": null
+  },
+  {
+    "text": " encontrar",
+    "startMs": 17489,
+    "endMs": 17868,
+    "timestampMs": 17679,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " una",
+    "startMs": 17868,
+    "endMs": 18265,
+    "timestampMs": 18067,
+    "confidence": null
+  },
+  {
+    "text": " respuesta",
+    "startMs": 18265,
+    "endMs": 18678,
+    "timestampMs": 18472,
+    "confidence": null
+  },
+  {
+    "text": " específica.",
+    "startMs": 18678,
+    "endMs": 19557,
+    "timestampMs": 19118,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " El",
+    "startMs": 20191,
+    "endMs": 20558,
+    "timestampMs": 20375,
+    "confidence": null
+  },
+  {
+    "text": " sistema",
+    "startMs": 20558,
+    "endMs": 21034,
+    "timestampMs": 20796,
+    "confidence": null
+  },
+  {
+    "text": " divide",
+    "startMs": 21034,
+    "endMs": 21346,
+    "timestampMs": 21190,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " los",
+    "startMs": 21346,
+    "endMs": 21639,
+    "timestampMs": 21493,
+    "confidence": null
+  },
+  {
+    "text": " documentos",
+    "startMs": 21639,
+    "endMs": 22061,
+    "timestampMs": 21850,
+    "confidence": null
+  },
+  {
+    "text": " en",
+    "startMs": 22061,
+    "endMs": 22262,
+    "timestampMs": 22162,
+    "confidence": null
+  },
+  {
+    "text": " fragmentos",
+    "startMs": 22262,
+    "endMs": 23032,
+    "timestampMs": 22647,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " y",
+    "startMs": 23358,
+    "endMs": 23498,
+    "timestampMs": 23428,
+    "confidence": null
+  },
+  {
+    "text": " los",
+    "startMs": 23498,
+    "endMs": 23708,
+    "timestampMs": 23603,
+    "confidence": null
+  },
+  {
+    "text": " convierte",
+    "startMs": 23708,
+    "endMs": 24198,
+    "timestampMs": 23953,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " en",
+    "startMs": 24198,
+    "endMs": 24478,
+    "timestampMs": 24338,
+    "confidence": null
+  },
+  {
+    "text": " representaciones",
+    "startMs": 24478,
+    "endMs": 25195,
+    "timestampMs": 24837,
+    "confidence": null
+  },
+  {
+    "text": " numéricas",
+    "startMs": 25195,
+    "endMs": 26000,
+    "timestampMs": 25598,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " llamadas",
+    "startMs": 26263,
+    "endMs": 27234,
+    "timestampMs": 26749,
+    "confidence": null
+  },
+  {
+    "text": " embeddings.",
+    "startMs": 27234,
+    "endMs": 27847,
+    "timestampMs": 27541,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Cuando",
+    "startMs": 28522,
+    "endMs": 28847,
+    "timestampMs": 28685,
+    "confidence": null
+  },
+  {
+    "text": " realizas",
+    "startMs": 28847,
+    "endMs": 29210,
+    "timestampMs": 29029,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 29210,
+    "endMs": 29649,
+    "timestampMs": 29430,
+    "confidence": null
+  },
+  {
+    "text": " pregunta,",
+    "startMs": 29649,
+    "endMs": 30031,
+    "timestampMs": 29840,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " busca",
+    "startMs": 30295,
+    "endMs": 30526,
+    "timestampMs": 30411,
+    "confidence": null
+  },
+  {
+    "text": " los",
+    "startMs": 30526,
+    "endMs": 30776,
+    "timestampMs": 30651,
+    "confidence": null
+  },
+  {
+    "text": " fragmentos",
+    "startMs": 30776,
+    "endMs": 31374,
+    "timestampMs": 31075,
+    "confidence": null
+  },
+  {
+    "text": " más",
+    "startMs": 31374,
+    "endMs": 31778,
+    "timestampMs": 31576,
+    "confidence": null
+  },
+  {
+    "text": " relevantes",
+    "startMs": 31778,
+    "endMs": 32491,
+    "timestampMs": 32135,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " y",
+    "startMs": 32744,
+    "endMs": 32862,
+    "timestampMs": 32803,
+    "confidence": null
+  },
+  {
+    "text": " los",
+    "startMs": 32862,
+    "endMs": 33199,
+    "timestampMs": 33031,
+    "confidence": null
+  },
+  {
+    "text": " incorpora",
+    "startMs": 33199,
+    "endMs": 33614,
+    "timestampMs": 33407,
+    "confidence": null
+  },
+  {
+    "text": " al",
+    "startMs": 33614,
+    "endMs": 33990,
+    "timestampMs": 33802,
+    "confidence": null
+  },
+  {
+    "text": " contexto",
+    "startMs": 33990,
+    "endMs": 34327,
+    "timestampMs": 34159,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " del",
+    "startMs": 34327,
+    "endMs": 34663,
+    "timestampMs": 34495,
+    "confidence": null
+  },
+  {
+    "text": " modelo",
+    "startMs": 34663,
+    "endMs": 34802,
+    "timestampMs": 34733,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 34802,
+    "endMs": 35019,
+    "timestampMs": 34911,
+    "confidence": null
+  },
+  {
+    "text": " lenguaje.",
+    "startMs": 35019,
+    "endMs": 35553,
+    "timestampMs": 35286,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Con",
+    "startMs": 36188,
+    "endMs": 36354,
+    "timestampMs": 36271,
+    "confidence": null
+  },
+  {
+    "text": " esa",
+    "startMs": 36354,
+    "endMs": 36719,
+    "timestampMs": 36537,
+    "confidence": null
+  },
+  {
+    "text": " información,",
+    "startMs": 36719,
+    "endMs": 37250,
+    "timestampMs": 36985,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " la",
+    "startMs": 37547,
+    "endMs": 37728,
+    "timestampMs": 37638,
+    "confidence": null
+  },
+  {
+    "text": " inteligencia",
+    "startMs": 37728,
+    "endMs": 38650,
+    "timestampMs": 38189,
+    "confidence": null
+  },
+  {
+    "text": " artificial",
+    "startMs": 38650,
+    "endMs": 39373,
+    "timestampMs": 39012,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " genera",
+    "startMs": 39373,
+    "endMs": 39714,
+    "timestampMs": 39544,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 39714,
+    "endMs": 40155,
+    "timestampMs": 39935,
+    "confidence": null
+  },
+  {
+    "text": " respuesta.",
+    "startMs": 40155,
+    "endMs": 40617,
+    "timestampMs": 40386,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Este",
+    "startMs": 41323,
+    "endMs": 41740,
+    "timestampMs": 41532,
+    "confidence": null
+  },
+  {
+    "text": " proceso",
+    "startMs": 41740,
+    "endMs": 42220,
+    "timestampMs": 41980,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " permite",
+    "startMs": 42493,
+    "endMs": 42986,
+    "timestampMs": 42740,
+    "confidence": null
+  },
+  {
+    "text": " utilizar",
+    "startMs": 42986,
+    "endMs": 43215,
+    "timestampMs": 43101,
+    "confidence": null
+  },
+  {
+    "text": " conocimiento",
+    "startMs": 43215,
+    "endMs": 43814,
+    "timestampMs": 43515,
+    "confidence": null
+  },
+  {
+    "text": " externo",
+    "startMs": 43814,
+    "endMs": 44589,
+    "timestampMs": 44202,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " sin",
+    "startMs": 44846,
+    "endMs": 45093,
+    "timestampMs": 44970,
+    "confidence": null
+  },
+  {
+    "text": " necesidad",
+    "startMs": 45076,
+    "endMs": 45535,
+    "timestampMs": 45306,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 45535,
+    "endMs": 45711,
+    "timestampMs": 45623,
+    "confidence": null
+  },
+  {
+    "text": " volver",
+    "startMs": 45711,
+    "endMs": 45888,
+    "timestampMs": 45800,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " a",
+    "startMs": 45888,
+    "endMs": 46064,
+    "timestampMs": 45976,
+    "confidence": null
+  },
+  {
+    "text": " entrenar",
+    "startMs": 46064,
+    "endMs": 46364,
+    "timestampMs": 46214,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 46364,
+    "endMs": 46558,
+    "timestampMs": 46461,
+    "confidence": null
+  },
+  {
+    "text": " modelo.",
+    "startMs": 46558,
+    "endMs": 47370,
+    "timestampMs": 46964,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " RAG puede",
+    "startMs": 47974,
+    "endMs": 48959,
+    "timestampMs": 48467,
+    "confidence": null
+  },
+  {
+    "text": " aplicarse",
+    "startMs": 48959,
+    "endMs": 49400,
+    "timestampMs": 49180,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " en",
+    "startMs": 49400,
+    "endMs": 49477,
+    "timestampMs": 49439,
+    "confidence": null
+  },
+  {
+    "text": " asistentes",
+    "startMs": 49477,
+    "endMs": 50149,
+    "timestampMs": 49813,
+    "confidence": null
+  },
+  {
+    "text": " empresariales,",
+    "startMs": 50149,
+    "endMs": 51031,
+    "timestampMs": 50590,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " soporte",
+    "startMs": 51319,
+    "endMs": 51856,
+    "timestampMs": 51588,
+    "confidence": null
+  },
+  {
+    "text": " técnico",
+    "startMs": 51856,
+    "endMs": 52429,
+    "timestampMs": 52143,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " y",
+    "startMs": 52683,
+    "endMs": 53032,
+    "timestampMs": 52858,
+    "confidence": null
+  },
+  {
+    "text": " sistemas",
+    "startMs": 53032,
+    "endMs": 53271,
+    "timestampMs": 53152,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 53271,
+    "endMs": 53584,
+    "timestampMs": 53428,
+    "confidence": null
+  },
+  {
+    "text": " consulta",
+    "startMs": 53584,
+    "endMs": 54043,
+    "timestampMs": 53814,
+    "confidence": null
+  },
+  {
+    "text": " documental.",
+    "startMs": 54043,
+    "endMs": 54741,
+    "timestampMs": 54392,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Aunque",
+    "startMs": 55426,
+    "endMs": 55743,
+    "timestampMs": 55585,
+    "confidence": null
+  },
+  {
+    "text": " no",
+    "startMs": 55743,
+    "endMs": 56020,
+    "timestampMs": 55882,
+    "confidence": null
+  },
+  {
+    "text": " garantiza",
+    "startMs": 56020,
+    "endMs": 56634,
+    "timestampMs": 56327,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " respuestas",
+    "startMs": 56634,
+    "endMs": 57228,
+    "timestampMs": 56931,
+    "confidence": null
+  },
+  {
+    "text": " perfectas,",
+    "startMs": 57228,
+    "endMs": 57902,
+    "timestampMs": 57565,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " puede",
+    "startMs": 58264,
+    "endMs": 58644,
+    "timestampMs": 58454,
+    "confidence": null
+  },
+  {
+    "text": " ayudar",
+    "startMs": 58644,
+    "endMs": 58770,
+    "timestampMs": 58707,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 58770,
+    "endMs": 58969,
+    "timestampMs": 58870,
+    "confidence": null
+  },
+  {
+    "text": " reducir",
+    "startMs": 58969,
+    "endMs": 59385,
+    "timestampMs": 59177,
+    "confidence": null
+  },
+  {
+    "text": " errores",
+    "startMs": 59385,
+    "endMs": 60000,
+    "timestampMs": 59693,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " y",
+    "startMs": 60293,
+    "endMs": 60548,
+    "timestampMs": 60421,
+    "confidence": null
+  },
+  {
+    "text": " generar",
+    "startMs": 60548,
+    "endMs": 60978,
+    "timestampMs": 60763,
+    "confidence": null
+  },
+  {
+    "text": " respuestas",
+    "startMs": 60978,
+    "endMs": 61664,
+    "timestampMs": 61321,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " mejor",
+    "startMs": 61664,
+    "endMs": 62094,
+    "timestampMs": 61879,
+    "confidence": null
+  },
+  {
+    "text": " fundamentadas.",
+    "startMs": 62094,
+    "endMs": 62877,
+    "timestampMs": 62486,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

@@ -9,6 +9,7 @@ import { Episode as Ep07 } from "./episodes/ep07-observability/Episode";
 import { Episode as Ep08 } from "./episodes/ep08-feature-flags/Episode";
 import { Episode as Ep09 } from "./episodes/ep09-cloud-costs/Episode";
 import { Episode as Ep10 } from "./episodes/ep10-rest-api/Episode";
+import { Episode as Ep11 } from "./episodes/ep11-rag/Episode";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -89,6 +90,14 @@ export const RemotionRoot: React.FC = () => {
         id="Ep10-RestApi"
         component={Ep10}
         durationInFrames={1968}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Ep11-Rag"
+        component={Ep11}
+        durationInFrames={1898}
         fps={30}
         width={1080}
         height={1920}

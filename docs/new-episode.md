@@ -1,26 +1,26 @@
 # New episode
 
 How to add an episode from the template in `src/episodes/_template`. The examples
-use `ep11` and the name `ep11-topic`.
+use `ep12` and the name `ep12-topic`.
 
 You need the main install, ffmpeg in the PATH and, for step 3, the optional
 [transcription package](../tools/transcription/README.md).
 
 ## 1. Copy the template
 
-Copy `src/episodes/_template` to `src/episodes/ep11-topic`. It has two scenes, the
+Copy `src/episodes/_template` to `src/episodes/ep12-topic`. It has two scenes, the
 timing, the script and empty captions. The template itself is not registered, so
 it never shows up in Remotion Studio.
 
 ## 2. Add the narration
 
-Save the recording as `public/ep11-topic.mp3` and make the levelled copy:
+Save the recording as `public/ep12-topic.mp3` and make the levelled copy:
 
 ```console
-npm run audio:level -- public/ep11-topic.mp3
+npm run audio:level -- public/ep12-topic.mp3
 ```
 
-It creates `public/ep11-topic-leveled.mp3` and does not touch the original. Git ignores
+It creates `public/ep12-topic-leveled.mp3` and does not touch the original. Git ignores
 both: keep your own backup. Write
 that name in the `audio` prop of `Episode.tsx`.
 
@@ -28,26 +28,26 @@ Register the episode in `scripts/episodes.mjs`:
 
 ```js
 {
-  id: "ep11",
-  composition: "Ep11-Topic",
-  output: "ep11-topic",
-  dir: "src/episodes/ep11-topic",
-  audio: "public/ep11-topic-leveled.mp3",
-  captionsAudio: "public/ep11-topic-leveled.mp3",
+  id: "ep12",
+  composition: "Ep12-Topic",
+  output: "ep12-topic",
+  dir: "src/episodes/ep12-topic",
+  audio: "public/ep12-topic-leveled.mp3",
+  captionsAudio: "public/ep12-topic-leveled.mp3",
 },
 ```
 
 ## 3. Make the captions
 
 ```console
-npm run transcribe -- ep11
+npm run transcribe -- ep12
 ```
 
 Then write the exact words of the narration in `data/script.txt`, with one line for
 each segment between pauses, and build the captions:
 
 ```console
-npm run captions -- ep11
+npm run captions -- ep12
 ```
 
 It also saves the pauses of the voice in `data/pauses.json`, so the captions can be
@@ -71,15 +71,15 @@ These marks help:
 Get the length of the audio in seconds:
 
 ```console
-ffprobe -v error -show_entries format=duration -of csv=p=0 public/ep11-topic-leveled.mp3
+ffprobe -v error -show_entries format=duration -of csv=p=0 public/ep12-topic-leveled.mp3
 ```
 
 Multiply it by 30, round it up, and add the composition to `src/Root.tsx`:
 
 ```tsx
 <Composition
-  id="Ep11-Topic"
-  component={Ep11}
+  id="Ep12-Topic"
+  component={Ep12}
   durationInFrames={1650}
   fps={30}
   width={1080}
@@ -106,11 +106,11 @@ npm run lint
 npm run format:check
 npm run captions:check
 npm run regression
-npm run render -- ep11
+npm run render -- ep12
 ```
 
 `regression` confirms that the earlier episodes did not change. The video goes to
-`out/ep11-topic.mp4`.
+`out/ep12-topic.mp4`.
 
 ## 7. Protect it
 

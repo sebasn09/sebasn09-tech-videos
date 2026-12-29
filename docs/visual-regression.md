@@ -46,14 +46,15 @@ The lists are in `scripts/episodes.mjs`. Every scene has at least two frames.
 | EP08    | 31     | Every 55 frames from 10, plus the last one    |
 | EP09    | 34     | Every 55 frames from 10, plus the last one    |
 | EP10    | 37     | Every 55 frames from 10, plus the last one    |
+| EP11    | 36     | Every 55 frames from 10, plus the last one    |
 
 A new episode has no list until it is finished. After that, the script skips it, and says
 so, until a tag that contains it becomes the default of `--ref`. Meanwhile, compare it
-with a commit: `npm run regression -- --ref <commit> ep11`. See [New episode](new-episode.md#7-protect-it).
+with a commit: `npm run regression -- --ref <commit> ep12`. See [New episode](new-episode.md#7-protect-it).
 
 ## Limits
 
-- It is a sample: 331 of 17,099 frames. A change that only affects other frames is
+- It is a sample: 367 of 18,997 frames. A change that only affects other frames is
   not detected.
 - It does not check the audio or the encoding of the final MP4. The frames are the same
   with the narrations or with silence, so it works in a clone without them.

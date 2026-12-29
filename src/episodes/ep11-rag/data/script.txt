@@ -1,0 +1,22 @@
+¿Cómo puede| una inteligencia artificial| responder preguntas sobre documentos| que nunca utilizó durante su entrenamiento?
+Una posible solución es RAG,
+o generación aumentada| por recuperación.
+Imagina que tienes cientos| de documentos técnicos
+y necesitas encontrar| una respuesta específica.
+El sistema divide| los documentos en fragmentos
+y los convierte| en representaciones numéricas
+llamadas embeddings.
+Cuando realizas una pregunta,
+busca los fragmentos más relevantes
+y los incorpora al contexto| del modelo de lenguaje.
+Con esa información,
+la inteligencia artificial| genera una respuesta.
+Este proceso
+permite utilizar conocimiento externo
+sin necesidad de volver| a entrenar el modelo.
+RAG_puede<RAG/puede> aplicarse| en asistentes empresariales,
+soporte técnico
+y sistemas de consulta documental.
+Aunque no garantiza| respuestas perfectas,
+puede ayudar a reducir errores
+y generar respuestas| mejor fundamentadas.

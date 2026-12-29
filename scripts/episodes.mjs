@@ -120,6 +120,15 @@ export const EPISODES = [
     captionsAudio: "public/ep10-rest-api-leveled.mp3",
     regressionFrames: every(55, 1967),
   },
+  {
+    id: "ep11",
+    composition: "Ep11-Rag",
+    output: "ep11-rag",
+    dir: "src/episodes/ep11-rag",
+    audio: "public/ep11-rag-leveled.mp3",
+    captionsAudio: "public/ep11-rag-leveled.mp3",
+    regressionFrames: every(55, 1897),
+  },
 ];
 
 /** Episodes with the given ids, or all of them when there are none. */
