@@ -1,0 +1,22 @@
+¿Cómo se comunican| dos aplicaciones a través de Internet?
+Una de las formas más comunes| es mediante una API REST.
+Imagina una aplicación| para gestionar órdenes de servicio.
+Cuando un usuario necesita| consultar sus órdenes,
+el cliente envía| una solicitud GET al servidor.
+Para crear una nueva orden,
+puede utilizar POST.
+Para reemplazar o actualizar| completamente una orden,
+puede utilizar PUT
+y para eliminarla, DELETE.
+El servidor
+procesa cada solicitud| y devuelve una respuesta,
+normalmente con datos| en formato JSON
+y un código de estado_HTTP.<estado/HTTP>
+Por ejemplo,
+200 indica una operación exitosa,
+mientras que 404
+indica que el recurso| no fue encontrado.
+REST permite diseñar| interfaces de comunicación
+entre sistemas utilizando recursos| y operaciones bien definidas.
+Así pueden trabajar juntas,
+aplicaciones construidas| con tecnologías_diferentes.<tecnologías+diferentes>

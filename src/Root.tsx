@@ -8,6 +8,7 @@ import { Episode as Ep06 } from "./episodes/ep06-neural-networks/Episode";
 import { Episode as Ep07 } from "./episodes/ep07-observability/Episode";
 import { Episode as Ep08 } from "./episodes/ep08-feature-flags/Episode";
 import { Episode as Ep09 } from "./episodes/ep09-cloud-costs/Episode";
+import { Episode as Ep10 } from "./episodes/ep10-rest-api/Episode";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -80,6 +81,14 @@ export const RemotionRoot: React.FC = () => {
         id="Ep09-CloudCosts"
         component={Ep09}
         durationInFrames={1823}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Ep10-RestApi"
+        component={Ep10}
+        durationInFrames={1968}
         fps={30}
         width={1080}
         height={1920}

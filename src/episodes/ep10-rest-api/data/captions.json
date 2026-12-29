@@ -1,0 +1,904 @@
+[
+  {
+    "text": " ¿Cómo",
+    "startMs": 160,
+    "endMs": 366,
+    "timestampMs": 263,
+    "confidence": null
+  },
+  {
+    "text": " se",
+    "startMs": 366,
+    "endMs": 554,
+    "timestampMs": 460,
+    "confidence": null
+  },
+  {
+    "text": " comunican",
+    "startMs": 554,
+    "endMs": 1017,
+    "timestampMs": 786,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " dos",
+    "startMs": 1017,
+    "endMs": 1240,
+    "timestampMs": 1129,
+    "confidence": null
+  },
+  {
+    "text": " aplicaciones",
+    "startMs": 1240,
+    "endMs": 1754,
+    "timestampMs": 1497,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 1754,
+    "endMs": 1960,
+    "timestampMs": 1857,
+    "confidence": null
+  },
+  {
+    "text": " través",
+    "startMs": 1960,
+    "endMs": 2097,
+    "timestampMs": 2029,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 2097,
+    "endMs": 2388,
+    "timestampMs": 2243,
+    "confidence": null
+  },
+  {
+    "text": " Internet?",
+    "startMs": 2388,
+    "endMs": 3022,
+    "timestampMs": 2705,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Una",
+    "startMs": 3669,
+    "endMs": 3815,
+    "timestampMs": 3742,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 3815,
+    "endMs": 3925,
+    "timestampMs": 3870,
+    "confidence": null
+  },
+  {
+    "text": " las",
+    "startMs": 3925,
+    "endMs": 4199,
+    "timestampMs": 4062,
+    "confidence": null
+  },
+  {
+    "text": " formas",
+    "startMs": 4199,
+    "endMs": 4546,
+    "timestampMs": 4373,
+    "confidence": null
+  },
+  {
+    "text": " más",
+    "startMs": 4546,
+    "endMs": 4783,
+    "timestampMs": 4665,
+    "confidence": null
+  },
+  {
+    "text": " comunes",
+    "startMs": 4783,
+    "endMs": 5350,
+    "timestampMs": 5067,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " es",
+    "startMs": 5350,
+    "endMs": 5551,
+    "timestampMs": 5451,
+    "confidence": null
+  },
+  {
+    "text": " mediante",
+    "startMs": 5551,
+    "endMs": 5952,
+    "timestampMs": 5752,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 5952,
+    "endMs": 6500,
+    "timestampMs": 6226,
+    "confidence": null
+  },
+  {
+    "text": " API",
+    "startMs": 6500,
+    "endMs": 6975,
+    "timestampMs": 6738,
+    "confidence": null
+  },
+  {
+    "text": " REST.",
+    "startMs": 6975,
+    "endMs": 7761,
+    "timestampMs": 7368,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Imagina",
+    "startMs": 8451,
+    "endMs": 8827,
+    "timestampMs": 8639,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 8827,
+    "endMs": 9090,
+    "timestampMs": 8959,
+    "confidence": null
+  },
+  {
+    "text": " aplicación",
+    "startMs": 9090,
+    "endMs": 9597,
+    "timestampMs": 9344,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " para",
+    "startMs": 9597,
+    "endMs": 9841,
+    "timestampMs": 9719,
+    "confidence": null
+  },
+  {
+    "text": " gestionar",
+    "startMs": 9841,
+    "endMs": 10555,
+    "timestampMs": 10198,
+    "confidence": null
+  },
+  {
+    "text": " órdenes",
+    "startMs": 10555,
+    "endMs": 10893,
+    "timestampMs": 10724,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 10893,
+    "endMs": 11288,
+    "timestampMs": 11091,
+    "confidence": null
+  },
+  {
+    "text": " servicio.",
+    "startMs": 11288,
+    "endMs": 11983,
+    "timestampMs": 11636,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Cuando",
+    "startMs": 12652,
+    "endMs": 12870,
+    "timestampMs": 12761,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 12870,
+    "endMs": 13069,
+    "timestampMs": 12970,
+    "confidence": null
+  },
+  {
+    "text": " usuario",
+    "startMs": 13069,
+    "endMs": 13605,
+    "timestampMs": 13337,
+    "confidence": null
+  },
+  {
+    "text": " necesita",
+    "startMs": 13605,
+    "endMs": 14182,
+    "timestampMs": 13894,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " consultar",
+    "startMs": 14182,
+    "endMs": 14599,
+    "timestampMs": 14391,
+    "confidence": null
+  },
+  {
+    "text": " sus",
+    "startMs": 14599,
+    "endMs": 14877,
+    "timestampMs": 14738,
+    "confidence": null
+  },
+  {
+    "text": " órdenes,",
+    "startMs": 14877,
+    "endMs": 15414,
+    "timestampMs": 15146,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " el",
+    "startMs": 15766,
+    "endMs": 16021,
+    "timestampMs": 15894,
+    "confidence": null
+  },
+  {
+    "text": " cliente",
+    "startMs": 16021,
+    "endMs": 16514,
+    "timestampMs": 16268,
+    "confidence": null
+  },
+  {
+    "text": " envía",
+    "startMs": 16514,
+    "endMs": 16878,
+    "timestampMs": 16696,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " una",
+    "startMs": 16878,
+    "endMs": 17152,
+    "timestampMs": 17015,
+    "confidence": null
+  },
+  {
+    "text": " solicitud",
+    "startMs": 17152,
+    "endMs": 17699,
+    "timestampMs": 17426,
+    "confidence": null
+  },
+  {
+    "text": " GET",
+    "startMs": 17699,
+    "endMs": 18082,
+    "timestampMs": 17891,
+    "confidence": null
+  },
+  {
+    "text": " al",
+    "startMs": 18082,
+    "endMs": 18282,
+    "timestampMs": 18182,
+    "confidence": null
+  },
+  {
+    "text": " servidor.",
+    "startMs": 18282,
+    "endMs": 19066,
+    "timestampMs": 18674,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Para",
+    "startMs": 19687,
+    "endMs": 19955,
+    "timestampMs": 19821,
+    "confidence": null
+  },
+  {
+    "text": " crear",
+    "startMs": 19955,
+    "endMs": 20165,
+    "timestampMs": 20060,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 20165,
+    "endMs": 20375,
+    "timestampMs": 20270,
+    "confidence": null
+  },
+  {
+    "text": " nueva",
+    "startMs": 20375,
+    "endMs": 20795,
+    "timestampMs": 20585,
+    "confidence": null
+  },
+  {
+    "text": " orden,",
+    "startMs": 20795,
+    "endMs": 21082,
+    "timestampMs": 20939,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " puede",
+    "startMs": 21388,
+    "endMs": 21794,
+    "timestampMs": 21591,
+    "confidence": null
+  },
+  {
+    "text": " utilizar",
+    "startMs": 21794,
+    "endMs": 22107,
+    "timestampMs": 21951,
+    "confidence": null
+  },
+  {
+    "text": " POST.",
+    "startMs": 22107,
+    "endMs": 22779,
+    "timestampMs": 22443,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Para",
+    "startMs": 23751,
+    "endMs": 23969,
+    "timestampMs": 23860,
+    "confidence": null
+  },
+  {
+    "text": " reemplazar",
+    "startMs": 23969,
+    "endMs": 24761,
+    "timestampMs": 24365,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 24761,
+    "endMs": 24979,
+    "timestampMs": 24870,
+    "confidence": null
+  },
+  {
+    "text": " actualizar",
+    "startMs": 24979,
+    "endMs": 25850,
+    "timestampMs": 25415,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " completamente",
+    "startMs": 25731,
+    "endMs": 26286,
+    "timestampMs": 26009,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 26286,
+    "endMs": 26702,
+    "timestampMs": 26494,
+    "confidence": null
+  },
+  {
+    "text": " orden,",
+    "startMs": 26702,
+    "endMs": 26979,
+    "timestampMs": 26841,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " puede",
+    "startMs": 27422,
+    "endMs": 27902,
+    "timestampMs": 27662,
+    "confidence": null
+  },
+  {
+    "text": " utilizar",
+    "startMs": 27902,
+    "endMs": 28326,
+    "timestampMs": 28114,
+    "confidence": null
+  },
+  {
+    "text": " PUT",
+    "startMs": 28326,
+    "endMs": 28750,
+    "timestampMs": 28538,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " y",
+    "startMs": 29469,
+    "endMs": 29610,
+    "timestampMs": 29540,
+    "confidence": null
+  },
+  {
+    "text": " para",
+    "startMs": 29610,
+    "endMs": 29829,
+    "timestampMs": 29720,
+    "confidence": null
+  },
+  {
+    "text": " eliminarla,",
+    "startMs": 29829,
+    "endMs": 30456,
+    "timestampMs": 30143,
+    "confidence": null
+  },
+  {
+    "text": " DELETE.",
+    "startMs": 30503,
+    "endMs": 31287,
+    "timestampMs": 30895,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " El",
+    "startMs": 31963,
+    "endMs": 32098,
+    "timestampMs": 32031,
+    "confidence": null
+  },
+  {
+    "text": " servidor",
+    "startMs": 32098,
+    "endMs": 32638,
+    "timestampMs": 32368,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " procesa",
+    "startMs": 32890,
+    "endMs": 33342,
+    "timestampMs": 33116,
+    "confidence": null
+  },
+  {
+    "text": " cada",
+    "startMs": 33342,
+    "endMs": 33691,
+    "timestampMs": 33517,
+    "confidence": null
+  },
+  {
+    "text": " solicitud",
+    "startMs": 33691,
+    "endMs": 34349,
+    "timestampMs": 34020,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " y",
+    "startMs": 34349,
+    "endMs": 34493,
+    "timestampMs": 34421,
+    "confidence": null
+  },
+  {
+    "text": " devuelve",
+    "startMs": 34493,
+    "endMs": 35007,
+    "timestampMs": 34750,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 35007,
+    "endMs": 35438,
+    "timestampMs": 35223,
+    "confidence": null
+  },
+  {
+    "text": " respuesta,",
+    "startMs": 35438,
+    "endMs": 35890,
+    "timestampMs": 35664,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " normalmente",
+    "startMs": 36245,
+    "endMs": 36717,
+    "timestampMs": 36481,
+    "confidence": null
+  },
+  {
+    "text": " con",
+    "startMs": 36717,
+    "endMs": 36972,
+    "timestampMs": 36845,
+    "confidence": null
+  },
+  {
+    "text": " datos",
+    "startMs": 36972,
+    "endMs": 37227,
+    "timestampMs": 37100,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " en",
+    "startMs": 37227,
+    "endMs": 37384,
+    "timestampMs": 37306,
+    "confidence": null
+  },
+  {
+    "text": " formato",
+    "startMs": 37384,
+    "endMs": 37796,
+    "timestampMs": 37590,
+    "confidence": null
+  },
+  {
+    "text": " JSON",
+    "startMs": 37796,
+    "endMs": 38700,
+    "timestampMs": 38248,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " y",
+    "startMs": 39049,
+    "endMs": 39221,
+    "timestampMs": 39135,
+    "confidence": null
+  },
+  {
+    "text": " un",
+    "startMs": 39221,
+    "endMs": 39413,
+    "timestampMs": 39317,
+    "confidence": null
+  },
+  {
+    "text": " código",
+    "startMs": 39413,
+    "endMs": 39700,
+    "timestampMs": 39557,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 39700,
+    "endMs": 39969,
+    "timestampMs": 39835,
+    "confidence": null
+  },
+  {
+    "text": " estado HTTP.",
+    "startMs": 39969,
+    "endMs": 41784,
+    "timestampMs": 40877,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Por",
+    "startMs": 42261,
+    "endMs": 42556,
+    "timestampMs": 42409,
+    "confidence": null
+  },
+  {
+    "text": " ejemplo,",
+    "startMs": 42556,
+    "endMs": 42940,
+    "timestampMs": 42748,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " 200",
+    "startMs": 43200,
+    "endMs": 43906,
+    "timestampMs": 43553,
+    "confidence": null
+  },
+  {
+    "text": " indica",
+    "startMs": 43906,
+    "endMs": 44377,
+    "timestampMs": 44142,
+    "confidence": null
+  },
+  {
+    "text": " una",
+    "startMs": 44377,
+    "endMs": 44651,
+    "timestampMs": 44514,
+    "confidence": null
+  },
+  {
+    "text": " operación",
+    "startMs": 44651,
+    "endMs": 45220,
+    "timestampMs": 44936,
+    "confidence": null
+  },
+  {
+    "text": " exitosa,",
+    "startMs": 45220,
+    "endMs": 46082,
+    "timestampMs": 45651,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " mientras",
+    "startMs": 46603,
+    "endMs": 46805,
+    "timestampMs": 46704,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 46805,
+    "endMs": 47154,
+    "timestampMs": 46980,
+    "confidence": null
+  },
+  {
+    "text": " 404",
+    "startMs": 47154,
+    "endMs": 48439,
+    "timestampMs": 47797,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " indica",
+    "startMs": 48736,
+    "endMs": 49058,
+    "timestampMs": 48897,
+    "confidence": null
+  },
+  {
+    "text": " que",
+    "startMs": 49058,
+    "endMs": 49177,
+    "timestampMs": 49118,
+    "confidence": null
+  },
+  {
+    "text": " el",
+    "startMs": 49177,
+    "endMs": 49364,
+    "timestampMs": 49271,
+    "confidence": null
+  },
+  {
+    "text": " recurso",
+    "startMs": 49364,
+    "endMs": 49805,
+    "timestampMs": 49585,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " no",
+    "startMs": 49805,
+    "endMs": 50009,
+    "timestampMs": 49907,
+    "confidence": null
+  },
+  {
+    "text": " fue",
+    "startMs": 50009,
+    "endMs": 50247,
+    "timestampMs": 50128,
+    "confidence": null
+  },
+  {
+    "text": " encontrado.",
+    "startMs": 50247,
+    "endMs": 51214,
+    "timestampMs": 50731,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " REST",
+    "startMs": 51905,
+    "endMs": 52364,
+    "timestampMs": 52135,
+    "confidence": null
+  },
+  {
+    "text": " permite",
+    "startMs": 52364,
+    "endMs": 52695,
+    "timestampMs": 52530,
+    "confidence": null
+  },
+  {
+    "text": " diseñar",
+    "startMs": 52695,
+    "endMs": 53375,
+    "timestampMs": 53035,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " interfaces",
+    "startMs": 53375,
+    "endMs": 53632,
+    "timestampMs": 53504,
+    "confidence": null
+  },
+  {
+    "text": " de",
+    "startMs": 53632,
+    "endMs": 53871,
+    "timestampMs": 53752,
+    "confidence": null
+  },
+  {
+    "text": " comunicación",
+    "startMs": 53871,
+    "endMs": 54918,
+    "timestampMs": 54395,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " entre",
+    "startMs": 55208,
+    "endMs": 55682,
+    "timestampMs": 55445,
+    "confidence": null
+  },
+  {
+    "text": " sistemas",
+    "startMs": 55682,
+    "endMs": 55956,
+    "timestampMs": 55819,
+    "confidence": null
+  },
+  {
+    "text": " utilizando",
+    "startMs": 55956,
+    "endMs": 56669,
+    "timestampMs": 56313,
+    "confidence": null
+  },
+  {
+    "text": " recursos",
+    "startMs": 56669,
+    "endMs": 56870,
+    "timestampMs": 56770,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " y",
+    "startMs": 57271,
+    "endMs": 57472,
+    "timestampMs": 57372,
+    "confidence": null
+  },
+  {
+    "text": " operaciones",
+    "startMs": 57472,
+    "endMs": 58166,
+    "timestampMs": 57819,
+    "confidence": null
+  },
+  {
+    "text": " bien",
+    "startMs": 58166,
+    "endMs": 58404,
+    "timestampMs": 58285,
+    "confidence": null
+  },
+  {
+    "text": " definidas.",
+    "startMs": 58404,
+    "endMs": 59500,
+    "timestampMs": 58952,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Así",
+    "startMs": 60186,
+    "endMs": 60445,
+    "timestampMs": 60316,
+    "confidence": null
+  },
+  {
+    "text": " pueden",
+    "startMs": 60445,
+    "endMs": 60779,
+    "timestampMs": 60612,
+    "confidence": null
+  },
+  {
+    "text": " trabajar",
+    "startMs": 60779,
+    "endMs": 61223,
+    "timestampMs": 61001,
+    "confidence": null
+  },
+  {
+    "text": " juntas,",
+    "startMs": 61223,
+    "endMs": 61761,
+    "timestampMs": 61492,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " aplicaciones",
+    "startMs": 62020,
+    "endMs": 62964,
+    "timestampMs": 62492,
+    "confidence": null
+  },
+  {
+    "text": " construidas",
+    "startMs": 62964,
+    "endMs": 63500,
+    "timestampMs": 63232,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " con",
+    "startMs": 63500,
+    "endMs": 63735,
+    "timestampMs": 63618,
+    "confidence": null
+  },
+  {
+    "text": " tecnologías diferentes.",
+    "startMs": 63735,
+    "endMs": 65172,
+    "timestampMs": 64454,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]
